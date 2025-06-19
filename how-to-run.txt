@@ -1,0 +1,4 @@
+
+
+##To run the pdf_loader
+python3 -m loaders.pdf_loader

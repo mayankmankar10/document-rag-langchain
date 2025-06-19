@@ -1,0 +1,1291 @@
+{
+  "master": {
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Setup Project Repository",
+        "description": "Initialize the project repository with the suggested directory structure.",
+        "details": "Create a new Git repository and set up the directory structure as outlined in the PRD. Ensure all necessary folders are created: loaders, embed, db, llm, ui, config, analytics, and main.py.",
+        "testStrategy": "Verify that the directory structure matches the PRD specification and all folders are accessible.",
+        "priority": "medium",
+        "dependencies": [],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Initialize Git Repository with Production-Ready Settings",
+            "description": "Set up a new Git repository using best practices for RAG systems and modern AI projects. This includes initializing the repository, configuring .gitignore for Python, LangChain, and document processing artifacts, and setting up branch protection or pre-commit hooks for code quality and security.",
+            "dependencies": [],
+            "details": "Use 'git init' to start the repository. Add a .gitignore file that excludes environment files, data, logs, and model artifacts. Optionally, configure pre-commit hooks for linting and formatting using tools like 'make lint' and 'make format' as recommended by LangChain documentation. Ensure the repository is ready for collaborative, production-grade development.",
+            "status": "pending"
+          },
+          {
+            "id": 2,
+            "title": "Create Directory Structure According to PRD and RAG/LangChain Best Practices",
+            "description": "Design and implement a scalable directory structure that aligns with the Product Requirements Document (PRD) and supports modular RAG, LangChain, and document processing workflows.",
+            "dependencies": [
+              1
+            ],
+            "details": "Include top-level folders such as 'src' for source code, 'data' for raw and processed documents, 'configs' for environment and pipeline settings, 'notebooks' for experiments, 'tests' for unit/integration tests, and 'docs' for documentation. Follow LangChain's monorepo conventions where applicable, such as separating core logic, integrations, and experimental features. Ensure the structure supports future scalability and maintainability.",
+            "status": "done"
+          },
+          {
+            "id": 3,
+            "title": "Verify Folder Accessibility and Implement Error Handling",
+            "description": "Programmatically verify that all required directories are accessible and writable, implementing robust error handling to ensure production readiness.",
+            "dependencies": [
+              2
+            ],
+            "details": "Write a Python script or use shell commands to check the existence and permissions of each directory. If a folder is missing or inaccessible, the script should log a clear error and attempt to create the folder if possible. Integrate this check into the repository's CI/CD pipeline to ensure ongoing compliance. Follow modern error handling patterns to avoid silent failures and ensure reliability.",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Implement Document Loaders",
+        "description": "Develop loaders to ingest and parse documents from Google Drive.",
+        "details": "Use LangChain loaders to ingest documents in various formats (PDF, DOCX, PPTX, CSV, TXT, HTML, EPUB). Ensure metadata retention and smart chunking for semantic understanding.",
+        "testStrategy": "Test with sample documents of each format to ensure they are correctly ingested and parsed with metadata retained.",
+        "priority": "high",
+        "dependencies": [
+          1
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Implement Format-Specific Document Loaders",
+            "description": "Develop robust ingestion logic for each required document format (PDF, DOCX, PPTX, CSV, TXT, HTML, EPUB) using LangChain's specialized loaders and fallback to UnstructuredFileLoader for unsupported types.",
+            "dependencies": [],
+            "details": "Ensure each loader is configured for production use, with error handling for corrupted or malformed files. Integrate with LangChain's community and official loaders (e.g., PyPDFLoader, Docx2txtLoader, CSVLoader, etc.) and validate successful extraction of text and basic metadata.\n<info added on 2025-06-19T07:35:44.422Z>\nCompleted major components:\n1. Developed a modular vision model architecture with an abstract VisionModel base class supporting pluggable providers, including an OpenAIVisionModel implementation, and designed for easy extension to additional models.\n2. Implemented generic image extraction in image_extractor.py, enabling document-agnostic image extraction with robust file naming and conflict prevention; currently supports PDF and is extensible to other formats.\n3. Built LangChain integration by creating a vision analysis pipeline as a LangChain Tool, supporting pluggable models via the VisionModel interface, and enabling structured extraction of image metadata and content.\n\nNext steps:\n- Extend image extraction support to additional document types such as DOCX, PPTX, and HTML.\n- Implement further vision model providers.\n- Add image caching and cleanup mechanisms.\n- Enhance error handling and introduce retry logic.\n</info added on 2025-06-19T07:35:44.422Z>\n<info added on 2025-06-19T07:39:07.650Z>\nAdded DOCX loader implementation with support for both text and image extraction. The generic image extraction utility now handles PDF and DOCX formats. Introduced docx_loader.py, which uses UnstructuredWordDocumentLoader for text extraction and docx2txt for image extraction, fully integrated with the vision model pipeline and supporting robust metadata handling. The modular design enables straightforward extension to additional document types, and error handling has been enhanced to ensure reliable file naming and prevent conflicts.\n\nNext steps include expanding support to PPTX, CSV, TXT, HTML, and EPUB formats, improving metadata extraction across all loaders, and implementing comprehensive validation and error recovery mechanisms.\n</info added on 2025-06-19T07:39:07.650Z>",
+            "status": "done"
+          },
+          {
+            "id": 2,
+            "title": "Design Metadata Extraction and Retention Pipeline",
+            "description": "Create a unified metadata extraction layer that captures and retains relevant metadata (e.g., file name, author, creation date, page numbers, section headers) for all supported formats.",
+            "dependencies": [
+              1
+            ],
+            "details": "Standardize metadata fields across formats and ensure they are attached to each document or chunk. Implement error handling for missing or malformed metadata and provide fallbacks or warnings as needed.",
+            "status": "pending"
+          },
+          {
+            "id": 3,
+            "title": "Develop Smart Chunking Strategy",
+            "description": "Implement advanced chunking logic using best practices (e.g., RecursiveCharacterTextSplitter, semantic chunking) to split documents into contextually meaningful segments while preserving metadata associations.",
+            "dependencies": [
+              2
+            ],
+            "details": "Optimize chunk size for downstream RAG performance, handle edge cases (e.g., tables in PDFs, slides in PPTX), and ensure scalability for large documents. Include error handling for chunking failures.",
+            "status": "pending"
+          },
+          {
+            "id": 4,
+            "title": "Integrate with RAG Pipeline Using LangChain",
+            "description": "Connect the processed and chunked documents with metadata into a scalable RAG pipeline using LangChain, ensuring compatibility with vector stores and embedding models.",
+            "dependencies": [
+              3
+            ],
+            "details": "Implement batch processing, parallelization, and robust error handling for ingestion at scale. Validate that all document types and metadata are correctly indexed and retrievable.",
+            "status": "pending"
+          },
+          {
+            "id": 5,
+            "title": "Productionize and Monitor Document Processing Workflow",
+            "description": "Deploy the end-to-end document processing pipeline with monitoring, logging, and alerting for failures or anomalies. Ensure scalability and maintainability for production workloads.",
+            "dependencies": [
+              4
+            ],
+            "details": "Set up automated tests, logging of errors and processing stats, and monitoring dashboards. Document operational procedures and provide mechanisms for retrying failed ingestions or chunking operations.",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Develop Chunking and Tagging System",
+        "description": "Create a system to chunk documents and auto-generate tags from content.",
+        "details": "Implement a chunking mechanism that divides documents into semantically meaningful parts. Use NLP techniques to auto-generate tags based on document content.",
+        "testStrategy": "Validate chunking accuracy and tag relevance with a diverse set of documents.",
+        "priority": "high",
+        "dependencies": [
+          2
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Implement Robust Chunking Logic for Document Processing",
+            "description": "Design and implement scalable, production-ready chunking logic that supports both syntactic and semantic chunking, leveraging best practices for RAG systems. Ensure chunk boundaries preserve context and optimize for downstream retrieval and generation tasks.",
+            "dependencies": [],
+            "details": "Use modern document processing libraries and consider contextual headers, semantic chunking, and hybrid approaches as recommended in recent RAG best practices. Incorporate error handling for malformed or edge-case documents and ensure the logic is modular for future extensibility.",
+            "status": "pending"
+          },
+          {
+            "id": 2,
+            "title": "Develop Semantic Analysis Pipeline Using NLP",
+            "description": "Build a semantic analysis pipeline that processes document chunks to extract key concepts, relationships, and metadata using state-of-the-art NLP models and techniques.",
+            "dependencies": [
+              1
+            ],
+            "details": "Integrate with modern NLP frameworks (e.g., spaCy, HuggingFace Transformers) to perform entity recognition, topic modeling, and relationship extraction. Ensure the pipeline is optimized for scalability and can handle large volumes of data efficiently.",
+            "status": "pending"
+          },
+          {
+            "id": 3,
+            "title": "Generate and Assign Tags Using NLP Techniques",
+            "description": "Implement an automated tag generation system that assigns relevant, context-aware tags to each chunk based on semantic analysis results, supporting advanced retrieval and filtering in RAG workflows.",
+            "dependencies": [
+              2
+            ],
+            "details": "Leverage NLP-based keyword extraction, clustering, and classification methods to generate tags. Ensure tags are consistent, meaningful, and support downstream hybrid search and retrieval. Include error handling for ambiguous or low-confidence tagging scenarios.",
+            "status": "pending"
+          },
+          {
+            "id": 4,
+            "title": "Validation and Testing for Production-Readiness",
+            "description": "Design and execute comprehensive validation and testing protocols to ensure the chunking, semantic analysis, and tag generation components meet production standards for accuracy, scalability, and robustness.",
+            "dependencies": [
+              1,
+              2,
+              3
+            ],
+            "details": "Develop automated tests for edge cases, load testing for scalability, and continuous evaluation metrics as recommended in RAG best practices. Include error reporting, monitoring hooks, and feedback loops for ongoing improvement.",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Set Up Vector Database",
+        "description": "Configure a vector database to store embedded document chunks.",
+        "details": "Choose between FAISS or Chroma for the vector database. Set up the database to store embeddings of document chunks for efficient retrieval.",
+        "testStrategy": "Ensure that embeddings can be stored and retrieved efficiently. Test retrieval speed and accuracy.",
+        "priority": "high",
+        "dependencies": [
+          3
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Select and Configure the Vector Database",
+            "description": "Evaluate and choose between FAISS, Chroma, or other modern vector databases based on scalability, performance, and integration with LangChain. Configure the selected database for production use, ensuring support for efficient indexing, retrieval, and horizontal scaling.",
+            "dependencies": [],
+            "details": "Consider factors such as hybrid search support, semantic chunking, and compatibility with your infrastructure. Apply best practices for production RAG systems, including error handling and monitoring.",
+            "status": "pending"
+          },
+          {
+            "id": 2,
+            "title": "Set Up Storage and Document Processing Pipeline",
+            "description": "Implement robust storage for documents and embeddings, ensuring data integrity and efficient access. Integrate modern document processing techniques, such as contextual chunking and metadata enrichment, to optimize retrieval quality.",
+            "dependencies": [
+              1
+            ],
+            "details": "Leverage data-centric approaches and holistic pipeline design. Prepare the knowledge base with semantic chunking and contextual headers to maximize retrieval accuracy and relevance.",
+            "status": "pending"
+          },
+          {
+            "id": 3,
+            "title": "Implement Embedding Storage and Retrieval with LangChain",
+            "description": "Develop and test embedding storage and retrieval logic using LangChain, ensuring seamless integration with the chosen vector database. Incorporate robust error handling, logging, and scalability features for production readiness.",
+            "dependencies": [
+              2
+            ],
+            "details": "Follow best practices for RAG pipelines, including continuous evaluation, feedback loops, and use-case-specific optimizations. Validate the implementation with a minimum viable pipeline and establish protocols for ongoing improvement.",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Implement Query Embedding and Optimization",
+        "description": "Develop a system to embed and optimize user queries.",
+        "details": "Use Sentence Transformers or OpenAI to embed user queries. Implement query optimization techniques such as paraphrasing and context detection.",
+        "testStrategy": "Test query embedding and optimization with various user inputs to ensure accuracy and relevance.",
+        "priority": "medium",
+        "dependencies": [
+          4
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Implement Query Embedding with Error Handling and Scalability",
+            "description": "Integrate state-of-the-art embedding models (e.g., OpenAI, Cohere, or local alternatives) for transforming user queries into vector representations. Ensure robust error handling for model failures, input anomalies, and API rate limits. Design the embedding service to scale horizontally for production workloads.",
+            "dependencies": [],
+            "details": "Use batching and async processing for throughput. Log embedding errors and fallback gracefully. Support model versioning and hot-swapping for minimal downtime.",
+            "status": "pending"
+          },
+          {
+            "id": 2,
+            "title": "Develop Advanced Paraphrasing and Query Expansion Module",
+            "description": "Build a paraphrasing pipeline that rewrites user queries to improve recall and coverage, leveraging transformer-based models. Integrate query expansion techniques to capture synonyms and related concepts, enhancing retrieval effectiveness.",
+            "dependencies": [
+              1
+            ],
+            "details": "Apply paraphrasing before embedding. Use prompt engineering and model constraints to avoid semantic drift. Log paraphrase variants for traceability.",
+            "status": "pending"
+          },
+          {
+            "id": 3,
+            "title": "Context Detection and Adaptive Retrieval Pipeline",
+            "description": "Implement context detection to identify user intent, session history, and domain-specific cues. Adapt retrieval strategies (e.g., hybrid search, semantic chunking, GraphRAG) based on detected context for improved relevance and accuracy.",
+            "dependencies": [
+              2
+            ],
+            "details": "Leverage contextual headers and semantic chunking as per best practices. Use knowledge graphs for entity-aware retrieval when applicable. Ensure pipeline modularity for easy adaptation to new domains.",
+            "status": "pending"
+          },
+          {
+            "id": 4,
+            "title": "Optimization Testing and Continuous Evaluation Framework",
+            "description": "Establish a robust evaluation framework to test and optimize the end-to-end pipeline. Include metrics for retrieval accuracy, latency, paraphrase quality, and context relevance. Automate regression tests and feedback loops for continuous improvement.",
+            "dependencies": [
+              3
+            ],
+            "details": "Use real-world and synthetic queries for benchmarking. Integrate with LangChain evaluation tools and support A/B testing. Monitor system health and performance at scale.",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Develop Semantic Search Functionality",
+        "description": "Implement top-k semantic search using the vector database.",
+        "details": "Develop a search mechanism that retrieves the top-k most relevant document chunks based on the embedded query.",
+        "testStrategy": "Validate search results for accuracy and relevance with test queries.",
+        "priority": "high",
+        "dependencies": [
+          5
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Design and Implement Scalable Search Algorithm",
+            "description": "Develop a robust and scalable semantic search algorithm suitable for production RAG systems, incorporating hybrid retrieval (dense + sparse) and query classification modules. Ensure the design supports efficient indexing, sharding, and error handling for large-scale document collections.",
+            "dependencies": [],
+            "details": "Use best practices such as Hybrid with HyDE for retrieval, and ensure the architecture can handle increased data volume and user load. Integrate regular data refresh schedules and support for multimodal retrieval if required.",
+            "status": "pending"
+          },
+          {
+            "id": 2,
+            "title": "Implement Top-K Retrieval and Result Ranking Pipeline",
+            "description": "Build a top-k retrieval pipeline that efficiently fetches the most relevant documents and applies advanced reranking (e.g., monoT5 or TILDEv2) to optimize result quality. Ensure the pipeline is modular and supports fallback/error recovery mechanisms.",
+            "dependencies": [
+              1
+            ],
+            "details": "Incorporate reranking models for improved relevance, and design the pipeline to allow easy swapping of ranking modules. Ensure latency is minimized and retrieval quality is monitored.",
+            "status": "pending"
+          },
+          {
+            "id": 3,
+            "title": "Integrate with LangChain and Modern Document Processing",
+            "description": "Connect the retrieval and ranking components with LangChain for orchestration, and implement modern document processing workflows (chunking, metadata enrichment, multimodal support). Ensure compatibility with production data pipelines and robust error handling.",
+            "dependencies": [
+              2
+            ],
+            "details": "Leverage LangChain's modularity for chaining retrieval, ranking, and generation steps. Implement document chunking, metadata tagging, and support for text/image modalities as needed.",
+            "status": "pending"
+          },
+          {
+            "id": 4,
+            "title": "Validation, Testing, and Continuous Evaluation",
+            "description": "Establish automated validation and evaluation frameworks to test retrieval relevance, ranking accuracy, and system reliability. Integrate feedback loops, monitoring, and continuous improvement mechanisms for production readiness.",
+            "dependencies": [
+              3
+            ],
+            "details": "Set up metrics for accuracy, latency, and bias. Implement real-world scenario testing, user feedback integration, and regular retraining/refresh cycles. Ensure compliance with data privacy and ethical standards.",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Integrate LLM for Answer Generation",
+        "description": "Integrate a language model to generate answers based on retrieved documents.",
+        "details": "Use a suitable LLM to generate answers grounded in the content of retrieved document chunks. Ensure citations and preview links are included for traceability.",
+        "testStrategy": "Test answer generation with various queries to ensure accuracy and proper citation.",
+        "priority": "high",
+        "dependencies": [
+          6
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Integrate LLM with RAG Pipeline",
+            "description": "Set up and integrate a production-ready large language model (LLM) within a Retrieval-Augmented Generation (RAG) pipeline using LangChain and modern orchestration tools. Ensure the architecture supports scalability and efficient resource management.",
+            "dependencies": [],
+            "details": "Use best practices such as hybrid search, semantic chunking, and modular pipeline design. Incorporate error handling for model timeouts, API failures, and fallback mechanisms.",
+            "status": "pending"
+          },
+          {
+            "id": 2,
+            "title": "Implement Answer Generation Logic",
+            "description": "Develop robust logic for generating grounded, contextually relevant answers from retrieved documents. Ensure the system can handle complex queries and synthesize information accurately.",
+            "dependencies": [
+              1
+            ],
+            "details": "Leverage re-ranking strategies (e.g., cross-encoder reordering) and context-aware answer synthesis. Optimize for latency and throughput in production environments.",
+            "status": "pending"
+          },
+          {
+            "id": 3,
+            "title": "Develop Citation Handling Mechanism",
+            "description": "Design and implement a mechanism to trace and attach precise citations to each answer segment, ensuring transparency and traceability of information sources.",
+            "dependencies": [
+              2
+            ],
+            "details": "Adopt citation best practices such as inline source tagging and mapping answer spans to retrieved document passages. Handle edge cases like overlapping or ambiguous sources.",
+            "status": "pending"
+          },
+          {
+            "id": 4,
+            "title": "Generate Preview Links for Sources",
+            "description": "Create a system to generate and validate preview links for all cited sources, enabling users to quickly access and verify referenced materials.",
+            "dependencies": [
+              3
+            ],
+            "details": "Ensure links are robust, handle redirects or dead links gracefully, and provide fallback previews if the original source is unavailable.",
+            "status": "pending"
+          },
+          {
+            "id": 5,
+            "title": "Comprehensive Testing and Validation",
+            "description": "Establish a thorough testing framework covering unit, integration, and end-to-end tests for all pipeline components, with a focus on answer accuracy, citation correctness, and system reliability.",
+            "dependencies": [
+              4
+            ],
+            "details": "Include automated regression tests, stress tests for scalability, and continuous evaluation protocols. Integrate feedback loops for ongoing improvement.",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Design User Interface",
+        "description": "Create an intuitive chat interface for user interaction.",
+        "details": "Design a chat interface inspired by existing UIs like Hugging Face or oobabooga. Include features like document previews, tag and folder filters, and mobile responsiveness.",
+        "testStrategy": "Conduct usability testing to ensure the interface is intuitive and meets user needs.",
+        "priority": "medium",
+        "dependencies": [
+          7
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "UI Wireframing with Mobile-First and Responsive Design",
+            "description": "Create clear, annotated wireframes for the main dashboard, chat interface, document preview, and filter components. Use a grid-based, mobile-first approach to ensure scalability and responsiveness across devices. Prioritize content hierarchy and user flow, and annotate for clarity.",
+            "dependencies": [],
+            "details": "Utilize leading wireframing tools (e.g., Figma, Sketch) and follow best practices: keep wireframes simple, focus on layout and navigation, and design for multiple screen sizes from the outset. Include placeholders for chat, document preview, and filters. Annotate interactions and error states.",
+            "status": "pending"
+          },
+          {
+            "id": 2,
+            "title": "Chat Interface Development with RAG and LangChain Integration",
+            "description": "Develop a scalable, production-ready chat interface that integrates with a Retrieval-Augmented Generation (RAG) backend using LangChain. Ensure robust error handling and support for streaming responses.",
+            "dependencies": [
+              1
+            ],
+            "details": "Implement chat UI components with real-time updates, loading indicators, and error messages. Connect to LangChain-powered RAG backend for document-grounded responses. Ensure modularity for future feature expansion.",
+            "status": "pending"
+          },
+          {
+            "id": 3,
+            "title": "Document Preview Component with Modern Processing",
+            "description": "Build a document preview module that supports various formats (PDF, DOCX, images) and integrates with the RAG pipeline for context-aware highlighting and navigation.",
+            "dependencies": [
+              1
+            ],
+            "details": "Use modern document processing libraries to extract and render content efficiently. Implement error handling for unsupported or corrupted files. Enable users to preview, scroll, and interact with document sections referenced in chat.",
+            "status": "pending"
+          },
+          {
+            "id": 4,
+            "title": "Filter Implementation for Document and Chat Results",
+            "description": "Develop robust filtering options for both document lists and chat results, allowing users to refine by metadata, content type, date, and relevance.",
+            "dependencies": [
+              1,
+              2,
+              3
+            ],
+            "details": "Design and implement filter UI components that are intuitive and responsive. Ensure filters interact seamlessly with backend queries and update results in real time. Include error handling for invalid or conflicting filter states.",
+            "status": "pending"
+          },
+          {
+            "id": 5,
+            "title": "Mobile Responsiveness and Scalability Testing",
+            "description": "Test and optimize all UI components (chat, document preview, filters) for mobile and tablet devices, ensuring consistent performance and usability.",
+            "dependencies": [
+              2,
+              3,
+              4
+            ],
+            "details": "Conduct thorough testing across device sizes and browsers. Address layout issues, touch interactions, and performance bottlenecks. Implement responsive breakpoints and adaptive UI patterns as needed.",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Implement Advanced User Controls",
+        "description": "Add advanced controls for query customization.",
+        "details": "Implement controls for temperature, top-k, top-p, max tokens, and prompt format to allow users to customize their queries.",
+        "testStrategy": "Test each control to ensure it functions correctly and affects query results as expected.",
+        "priority": "medium",
+        "dependencies": [
+          8
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Implement Advanced Generation Controls (temperature, top-k, top-p, max tokens, prompt format)",
+            "description": "Develop backend and UI components to allow users to configure temperature, top-k, top-p, max tokens, and prompt format for RAG system queries. Ensure robust validation, error handling, and scalability for production use.",
+            "dependencies": [],
+            "details": "Follow best practices for parameter exposure in production RAG systems. Use LangChain's configuration patterns and ensure that all controls are documented and tested for edge cases. Integrate with modern document processing pipelines.",
+            "status": "pending"
+          },
+          {
+            "id": 2,
+            "title": "Integrate Controls with LangChain and Document Processing Pipeline",
+            "description": "Connect the advanced controls to the LangChain-based RAG pipeline and ensure seamless interaction with modern document processing modules. Implement error handling and logging for all integration points.",
+            "dependencies": [
+              1
+            ],
+            "details": "Utilize LangChain's modular architecture to inject control parameters into the generation and retrieval steps. Ensure compatibility with scalable document loaders, chunkers, and retrievers. Handle exceptions gracefully and log errors for monitoring.",
+            "status": "pending"
+          },
+          {
+            "id": 3,
+            "title": "Develop Automated Integration and Regression Tests",
+            "description": "Create a comprehensive suite of integration and regression tests for the RAG system, covering all advanced controls and their interactions. Use best practices for RAG testing, including test data setup and metric-based evaluation.",
+            "dependencies": [
+              2
+            ],
+            "details": "Leverage frameworks like DeepEval or Pytest for automated testing. Prepare dynamic test datasets and expected outputs. Ensure tests cover edge cases, error scenarios, and performance under load. Integrate tests into CI/CD pipelines for continuous validation.",
+            "status": "pending"
+          },
+          {
+            "id": 4,
+            "title": "Conduct Complexity and Scalability Analysis",
+            "description": "Analyze the complexity and scalability of the implemented controls and integrations. Identify bottlenecks, document findings, and recommend optimizations for production readiness.",
+            "dependencies": [
+              3
+            ],
+            "details": "Profile system performance with various control settings and document processing loads. Use root cause analysis techniques to isolate issues. Recommend architectural or code changes to improve scalability and maintainability.",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Develop Chat Session Management",
+        "description": "Implement chat session features including history and persistence.",
+        "details": "Develop features to maintain chat history and session persistence. Include feedback options for users to rate responses.",
+        "testStrategy": "Test session management features to ensure chat history is preserved and feedback is recorded.",
+        "priority": "medium",
+        "dependencies": [
+          9
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Implement Robust Session Persistence",
+            "description": "Design and implement session management using persistent storage to ensure user sessions and context are reliably maintained across interactions and application restarts. Use production-ready databases (e.g., PostgreSQL, MySQL) and LangChain's persistent memory abstractions, ensuring proper error handling and scalability.",
+            "dependencies": [],
+            "details": "Leverage LangChain's persistent memory modules (e.g., SQLChatMessageHistory) to store session data. Integrate with user/session identifiers and ensure ACID compliance. Implement retry logic and monitoring for database operations.",
+            "status": "pending"
+          },
+          {
+            "id": 2,
+            "title": "Develop Scalable Chat History Management",
+            "description": "Build a chat history management system that stores, retrieves, and manages conversation logs efficiently for each session. Ensure compatibility with RAG workflows and support for long-term, user-specific context.",
+            "dependencies": [
+              1
+            ],
+            "details": "Utilize LangChain's ChatMessageHistory interface with a scalable backend. Implement efficient querying, pagination, and retention policies. Ensure chat logs are accessible for RAG context retrieval and comply with privacy requirements.",
+            "status": "pending"
+          },
+          {
+            "id": 3,
+            "title": "Integrate Feedback Collection Mechanism",
+            "description": "Implement a feedback collection system that allows users to rate or comment on responses, storing feedback persistently and associating it with relevant sessions and messages.",
+            "dependencies": [
+              1,
+              2
+            ],
+            "details": "Design feedback schema linked to session/message IDs. Store feedback in a durable database. Provide APIs or UI hooks for feedback submission. Ensure error handling and data validation.",
+            "status": "pending"
+          },
+          {
+            "id": 4,
+            "title": "Comprehensive Testing and Scalability Validation",
+            "description": "Develop and execute tests covering session persistence, chat history, and feedback features. Validate error handling, data integrity, and system scalability under production-like loads.",
+            "dependencies": [
+              1,
+              2,
+              3
+            ],
+            "details": "Write unit, integration, and load tests. Simulate concurrent sessions and long-running conversations. Test recovery from failures and database outages. Ensure all components meet production standards.",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Implement Tagging and Filtering",
+        "description": "Enable tagging and filtering of documents and queries.",
+        "details": "Allow users to filter queries by tags, file type, folder, date, and keyword. Support custom tag assignment.",
+        "testStrategy": "Test filtering functionality to ensure it accurately narrows down search results.",
+        "priority": "medium",
+        "dependencies": [
+          10
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Implement Tag Assignment Logic",
+            "description": "Design and implement a robust tag assignment system for documents, ensuring tags are consistently applied and stored as metadata. Incorporate error handling for missing or malformed tags and ensure scalability for large document sets.",
+            "dependencies": [],
+            "details": "Use LangChain's document metadata schema to store tags. Integrate with the ingestion pipeline so tags are assigned during or after document processing. Validate tags against a predefined schema or taxonomy to prevent inconsistencies.",
+            "status": "pending"
+          },
+          {
+            "id": 2,
+            "title": "Develop Filter Logic for Multiple Criteria",
+            "description": "Build filtering mechanisms that allow users to filter documents by tag, file type, folder, date, and keyword. Ensure filters can be combined and are efficiently executed, supporting production-scale datasets.",
+            "dependencies": [
+              1
+            ],
+            "details": "Leverage vector store metadata filtering capabilities (e.g., QDrant, Chroma) and implement structured filter logic as shown in LangChain RAG tutorials. Include comprehensive error handling for invalid filter combinations and missing metadata.",
+            "status": "pending"
+          },
+          {
+            "id": 3,
+            "title": "Integrate Filtering and Tagging with UI",
+            "description": "Design and implement UI components that allow users to assign tags and apply complex filters. Ensure the UI is responsive, intuitive, and provides clear feedback on filter results and errors.",
+            "dependencies": [
+              1,
+              2
+            ],
+            "details": "Use modern frontend frameworks (e.g., React) to build filter panels and tag assignment dialogs. Connect UI actions to backend APIs for tag assignment and filtering, handling errors gracefully and supporting real-time updates.",
+            "status": "pending"
+          },
+          {
+            "id": 4,
+            "title": "Ensure Production-Readiness and Scalability",
+            "description": "Review and optimize the tagging, filtering, and UI integration for production deployment. Implement best practices for error handling, logging, monitoring, and scalability as recommended for modern RAG systems.",
+            "dependencies": [
+              1,
+              2,
+              3
+            ],
+            "details": "Incorporate LangChain and RAG best practices such as flow engineering (LangGraph), robust API integrations, and evaluation nodes. Stress-test the system with large datasets and concurrent users, and set up monitoring for performance and errors.",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Ensure Security and Compliance",
+        "description": "Implement security measures for data protection.",
+        "details": "Implement strict MIME-type validation, metadata sanitization, rate-limiting, encryption, and logging for security compliance.",
+        "testStrategy": "Conduct security audits and penetration testing to ensure all measures are effective.",
+        "priority": "high",
+        "dependencies": [
+          11
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Implement MIME-Type Validation",
+            "description": "Develop robust MIME-type validation for all incoming documents to ensure only supported and safe file types are processed. Integrate with document ingestion pipelines and handle errors gracefully.",
+            "dependencies": [],
+            "details": "Use trusted libraries for MIME-type detection, reject files with mismatched or unsupported types, and log all validation failures for auditability. Ensure validation occurs before any further processing to prevent malicious payloads.",
+            "status": "pending"
+          },
+          {
+            "id": 2,
+            "title": "Develop Metadata Sanitization Module",
+            "description": "Create a module to sanitize and strip sensitive or unnecessary metadata from documents before storage or further processing.",
+            "dependencies": [
+              1
+            ],
+            "details": "Remove or redact metadata fields that could leak sensitive information (e.g., author, location, timestamps). Use schema validation and enforce strict input sanitization to prevent injection attacks and data leakage.",
+            "status": "pending"
+          },
+          {
+            "id": 3,
+            "title": "Integrate Rate-Limiting and Throttling",
+            "description": "Implement rate-limiting mechanisms to prevent abuse and denial-of-service attacks on document ingestion and API endpoints.",
+            "dependencies": [
+              1
+            ],
+            "details": "Apply per-IP and per-user rate limits using scalable middleware. Use exponential backoff and clear error messages for clients exceeding limits. Monitor and log rate-limit violations for security analysis.",
+            "status": "pending"
+          },
+          {
+            "id": 4,
+            "title": "Apply Encryption for Data at Rest and in Transit",
+            "description": "Ensure all documents and metadata are encrypted both during transmission and while stored, following industry best practices.",
+            "dependencies": [
+              2
+            ],
+            "details": "Use TLS/HTTPS for all data transfers. Encrypt stored data using strong algorithms (e.g., AES-256). Manage encryption keys securely and rotate them regularly. Validate encryption implementation with automated tests.",
+            "status": "pending"
+          },
+          {
+            "id": 5,
+            "title": "Implement Centralized Logging and Audit Trails",
+            "description": "Set up centralized, tamper-resistant logging for all security-relevant events, including validation failures, sanitization actions, rate-limit triggers, and encryption operations.",
+            "dependencies": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "details": "Use structured logging formats and integrate with SIEM solutions for real-time monitoring. Ensure logs capture sufficient context for incident response and compliance audits. Protect logs from unauthorized access.",
+            "status": "pending"
+          },
+          {
+            "id": 6,
+            "title": "Conduct Automated and Manual Security Testing",
+            "description": "Perform comprehensive security testing, including automated vulnerability scans, penetration testing, and compliance checks on all implemented modules.",
+            "dependencies": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "details": "Test for common vulnerabilities (e.g., injection, privilege escalation, data leakage). Use both static and dynamic analysis tools. Document findings and remediate issues before production deployment. Ensure scalability and error handling are validated under load.",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Set Up Analytics and Metrics Tracking",
+        "description": "Develop a system to track usage metrics and performance.",
+        "details": "Implement tracking for DAU/MAU, session duration, query success rate, and other KPIs. Use this data to improve system performance and user satisfaction.",
+        "testStrategy": "Verify that all metrics are accurately recorded and reported.",
+        "priority": "medium",
+        "dependencies": [
+          12
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Define Analytics Metrics for RAG System",
+            "description": "Identify and specify key metrics to monitor the performance, reliability, and user experience of the RAG system. Metrics should include retrieval accuracy, latency, source attribution coverage, chunking effectiveness, and error rates, following best practices for transparency and continuous evaluation.",
+            "dependencies": [],
+            "details": "Consult stakeholders to align on business goals. Reference industry best practices for RAG, LangChain, and document processing to ensure metrics are actionable and relevant for production environments.",
+            "status": "pending"
+          },
+          {
+            "id": 2,
+            "title": "Implement Robust Data Collection Pipeline",
+            "description": "Develop and deploy a scalable data collection pipeline that captures all defined metrics in real time. Ensure integration with RAG system components (retriever, chunker, LLM, etc.) and include error handling, logging, and support for high-throughput scenarios.",
+            "dependencies": [
+              1
+            ],
+            "details": "Leverage modern observability tools and ensure compatibility with vector databases and document processing workflows. Implement mechanisms for capturing both success and failure cases, and attribute data to specific sources and document chunks.",
+            "status": "pending"
+          },
+          {
+            "id": 3,
+            "title": "Develop Production-Ready Dashboard and Reporting",
+            "description": "Create interactive dashboards and automated reports to visualize and analyze collected metrics. Ensure dashboards support drill-downs by document, source, and user session, and provide real-time and historical views for operational monitoring and compliance.",
+            "dependencies": [
+              2
+            ],
+            "details": "Use scalable BI tools or custom web dashboards. Implement role-based access and export capabilities. Ensure dashboards are extensible for future metrics and support alerting on anomalies or threshold breaches.",
+            "status": "pending"
+          },
+          {
+            "id": 4,
+            "title": "Validate Analytics Implementation and Ensure Scalability",
+            "description": "Systematically test the analytics pipeline, dashboards, and reporting for accuracy, completeness, and performance under load. Validate error handling, data integrity, and scalability to production volumes. Iterate based on findings and stakeholder feedback.",
+            "dependencies": [
+              3
+            ],
+            "details": "Conduct end-to-end tests simulating real-world usage, including edge cases and failure scenarios. Review with engineering and business teams to confirm metrics are actionable and dashboards meet operational needs.",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Conduct User Testing and Feedback Collection",
+        "description": "Gather user feedback to refine the chat interface and functionality.",
+        "details": "Conduct user testing sessions to gather feedback on the chat interface and overall functionality. Use feedback to make iterative improvements.",
+        "testStrategy": "Analyze feedback for common issues and implement changes to address them.",
+        "priority": "medium",
+        "dependencies": [
+          13
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Develop Comprehensive Test Plan for RAG System",
+            "description": "Design and implement a robust test plan for the RAG system, incorporating best practices for evaluation, error handling, and scalability. This includes creating or sourcing evaluation datasets (e.g., hand-crafted, synthetic, or using frameworks like Ragas), defining metrics (accuracy, context relevance, answer quality), and setting up automated testing frameworks compatible with CI/CD pipelines.",
+            "dependencies": [],
+            "details": "Ensure the test plan covers all RAG components (retriever, generator, document processor), supports root cause analysis, and allows for iterative testing and documentation of changes. Integrate with tools such as DeepEval or similar for automated and production-ready testing.",
+            "status": "pending"
+          },
+          {
+            "id": 2,
+            "title": "Facilitate User Sessions and Collect Structured Feedback",
+            "description": "Coordinate and conduct user testing sessions to evaluate the RAG system in real-world scenarios. Capture user interactions, gather structured and unstructured feedback, and ensure sessions are reproducible and scalable.",
+            "dependencies": [
+              1
+            ],
+            "details": "Implement session logging, error tracking, and feedback forms. Ensure user sessions are designed to surface edge cases and failure modes, and that all feedback is systematically recorded for analysis.",
+            "status": "pending"
+          },
+          {
+            "id": 3,
+            "title": "Analyze Feedback and Plan Iterations for Continuous Improvement",
+            "description": "Systematically analyze user feedback and test results to identify actionable insights. Prioritize issues and opportunities for improvement, and plan iterative updates to the RAG system with a focus on production-readiness, error handling, and scalability.",
+            "dependencies": [
+              2
+            ],
+            "details": "Use root cause analysis to isolate problem areas, document findings, and define clear iteration goals. Ensure each iteration is measurable and tracked against defined metrics, and update the test plan as needed to reflect new learnings.",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Prepare for Future Phases",
+        "description": "Plan and prepare for future development phases.",
+        "details": "Outline a roadmap for future phases including public release, department-specific features, and analytics dashboard.",
+        "testStrategy": "Review the roadmap to ensure it aligns with project goals and stakeholder expectations.",
+        "priority": "low",
+        "dependencies": [
+          14
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Draft Production-Ready RAG System Roadmap",
+            "description": "Develop a comprehensive roadmap for implementing a scalable, production-ready Retrieval-Augmented Generation (RAG) system using the latest best practices. Incorporate modern LangChain components (e.g., LangGraph), advanced document chunking, hybrid search, error handling, and scalability strategies. Ensure the roadmap aligns with adaptive and graph-based RAG advancements.",
+            "dependencies": [],
+            "details": "Outline phases for prototyping, evaluation, deployment, and future scalability. Include milestones for integrating semantic chunking, hybrid retrieval, and evaluation frameworks such as RAGAS. Address error handling and resource optimization as core requirements.",
+            "status": "pending"
+          },
+          {
+            "id": 2,
+            "title": "Stakeholder Review and Alignment",
+            "description": "Present the drafted roadmap to key stakeholders for feedback and alignment. Facilitate discussions to ensure the plan meets business objectives, user needs, and technical feasibility, incorporating feedback on priorities and future directions.",
+            "dependencies": [
+              1
+            ],
+            "details": "Organize review sessions, collect structured feedback, and document stakeholder concerns or suggestions. Revise the roadmap as needed to reflect consensus and address any identified gaps.",
+            "status": "pending"
+          },
+          {
+            "id": 3,
+            "title": "Document Future Feature Planning and Best Practices",
+            "description": "Create detailed documentation outlining planned future features, anticipated advancements (e.g., multimodal RAG, adaptive intelligence, federated learning), and best practices for ongoing RAG system evolution. Ensure documentation supports onboarding, maintenance, and future scalability.",
+            "dependencies": [
+              2
+            ],
+            "details": "Summarize trends such as multimodal integration, adaptive intelligence, and sustainability. Provide actionable guidelines for extending the system with new document types, error handling improvements, and privacy-preserving architectures.",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Implement Advanced PPTX Loader with Image and Table Extraction",
+        "description": "Develop a modular PPTX loader using python-pptx that extracts text, images, tables, notes, and metadata while supporting modern and legacy formats.",
+        "details": "Design and implement a PPTX loader module following the existing modular architecture. Use the python-pptx library to parse .pptx files, ensuring extraction of:\n- Text content with slide structure and formatting preserved (e.g., titles, bullet points, text boxes).\n- Embedded images, saving image data and extracting metadata such as slide number, image type, and position.\n- Tables, parsing cell content and preserving table structure (rows, columns, merged cells).\n- Slide notes and speaker notes for each slide.\n- Slide metadata including title, number, and layout.\n\nEnsure compatibility with both modern and legacy PPTX formats. Implement robust error handling for malformed or corrupted files, logging errors and skipping problematic slides when possible. Structure the loader to allow easy extension and integration with chunking/tagging systems. Document the code thoroughly and provide clear interfaces for downstream processing.",
+        "testStrategy": "1. Prepare a diverse set of PPTX files, including modern and legacy formats, with varied content (text, images, tables, notes).\n2. Run the loader and verify that:\n   - All text is extracted with correct slide structure and formatting.\n   - All images are extracted with accurate metadata and no data loss.\n   - All tables are parsed with correct structure and cell content.\n   - Slide notes and speaker notes are correctly associated and extracted.\n   - Slide metadata (title, number, layout) is accurate.\n   - Malformed files are handled gracefully with appropriate error logs.\n3. Cross-validate extracted content against the original PPTX files manually and with automated tests.\n4. Test integration with the chunking/tagging system to ensure compatibility.",
+        "status": "done",
+        "dependencies": [
+          1,
+          2,
+          3
+        ],
+        "priority": "high",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Design Modular PPTX Loader Architecture",
+            "description": "Define and document the modular architecture for the PPTX loader, ensuring clear interfaces for each extraction component (text, images, tables, notes, metadata) and compatibility with existing systems.",
+            "dependencies": [],
+            "details": "Establish the loader's structure to support easy extension and integration with chunking/tagging systems. Specify module boundaries and data flow between components.",
+            "status": "done",
+            "testStrategy": "Review architecture documentation with stakeholders and verify alignment with project requirements."
+          },
+          {
+            "id": 2,
+            "title": "Implement Text and Notes Extraction Module",
+            "description": "Develop functionality to extract text content (including titles, bullet points, text boxes) and slide/speaker notes from PPTX files, preserving slide structure and formatting.",
+            "dependencies": [
+              1
+            ],
+            "details": "Use python-pptx to parse slides and notes, ensuring accurate mapping of text to slide structure. Handle both modern and legacy PPTX formats.",
+            "status": "done",
+            "testStrategy": "Test extraction on a variety of PPTX files with diverse layouts and note content; validate output structure and formatting."
+          },
+          {
+            "id": 3,
+            "title": "Implement Image and Table Extraction Module",
+            "description": "Develop functionality to extract embedded images (with metadata: slide number, image type, position) and tables (with cell content, structure, merged cells) from PPTX files.",
+            "dependencies": [
+              1
+            ],
+            "details": "Leverage python-pptx to identify and extract images and tables, capturing all relevant metadata and preserving original structure.",
+            "status": "done",
+            "testStrategy": "Run extraction on PPTX files containing various image formats and complex tables; verify accuracy and completeness of extracted data."
+          },
+          {
+            "id": 4,
+            "title": "Implement Metadata Extraction and Error Handling",
+            "description": "Extract slide and document metadata (title, number, layout) and implement robust error handling for malformed or corrupted files, logging errors and skipping problematic slides.",
+            "dependencies": [
+              1
+            ],
+            "details": "Utilize python-pptx's access to core document properties and slide layouts. Integrate comprehensive error handling and logging mechanisms.",
+            "status": "done",
+            "testStrategy": "Test with intentionally corrupted and edge-case PPTX files; confirm proper error logging and graceful handling of failures."
+          },
+          {
+            "id": 5,
+            "title": "Integrate Modules, Document Code, and Validate Loader",
+            "description": "Integrate all extraction modules into the loader, ensure thorough documentation, and validate the loader's functionality and extensibility.",
+            "dependencies": [
+              2,
+              3,
+              4
+            ],
+            "details": "Combine modules following the designed architecture, write clear documentation, and verify loader compatibility with downstream systems.",
+            "status": "done",
+            "testStrategy": "Conduct end-to-end tests on diverse PPTX files, review documentation, and confirm loader meets all specified requirements."
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Implement Tabular Data Loaders for XLSX, CSV, and Google Sheets",
+        "description": "Develop modular data loaders to ingest tabular data from XLSX, XLS, CSV, TSV, and Google Sheets formats, preserving headers, data types, and supporting metadata extraction and chunking.",
+        "details": "Design and implement loader classes for each supported tabular format (XLSX, XLS, CSV, TSV, Google Sheets) using robust libraries such as pandas and openpyxl for local files, and Google Sheets API for remote data. Ensure loaders extract data while preserving column headers and data types, and handle multiple sheets in Excel and Google Sheets files. Implement metadata extraction (sheet names, column types, row counts) and comprehensive error handling for malformed or unsupported files. Integrate loaders with the existing document processing pipeline, ensuring compatibility with the chunking and tagging system. Support chunking strategies tailored for tabular data, such as splitting by row count or logical groupings. Provide thorough documentation and type hints for all loader interfaces and methods. Follow best practices for extensibility, allowing future support for additional tabular formats. Reference the modular loader architecture established in previous loader tasks for consistency.",
+        "testStrategy": "1. Prepare a diverse set of tabular files (XLSX, XLS, CSV, TSV, Google Sheets) with multiple sheets, varied data types, and intentional formatting errors.\n2. Run each loader and verify that data is extracted with correct headers, data types, and all sheets are accessible.\n3. Confirm that metadata (sheet names, column types, row counts) is accurately extracted.\n4. Test error handling by providing malformed files and verifying that informative exceptions are raised or logged.\n5. Validate integration with the document processing pipeline and the chunking system by ensuring tabular data is chunked and tagged as expected.\n6. Review documentation and type hints for completeness and clarity.",
+        "status": "done",
+        "dependencies": [
+          1,
+          2,
+          3
+        ],
+        "priority": "high",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Design Modular Loader Interfaces for Tabular Formats",
+            "description": "Define abstract base classes and interfaces for tabular data loaders, specifying required methods for loading, metadata extraction, and chunking. Ensure interfaces support extensibility for future formats.",
+            "dependencies": [],
+            "details": "Establish a consistent API for all loader classes, referencing previous modular loader architecture. Specify method signatures for loading data, extracting headers, data types, and metadata, and supporting chunking strategies.",
+            "status": "done",
+            "testStrategy": "Review interface definitions for completeness and extensibility. Validate with example subclass implementations."
+          },
+          {
+            "id": 2,
+            "title": "Implement Loader Classes for XLSX, XLS, CSV, and TSV",
+            "description": "Develop loader classes for XLSX, XLS, CSV, and TSV formats using robust libraries such as pandas and openpyxl. Ensure loaders preserve headers, data types, and handle multiple sheets where applicable.",
+            "dependencies": [
+              1
+            ],
+            "details": "Utilize pandas.read_excel with appropriate engines (openpyxl for XLSX, xlrd for XLS) and pandas.read_csv for CSV/TSV. Implement logic to extract sheet names, column types, and row counts. Handle malformed or unsupported files with comprehensive error handling.",
+            "status": "done",
+            "testStrategy": "Unit test each loader with valid and malformed files. Verify correct extraction of headers, data types, and metadata."
+          },
+          {
+            "id": 3,
+            "title": "Develop Google Sheets Loader with API Integration",
+            "description": "Create a loader class for Google Sheets that authenticates via the Google Sheets API, retrieves data, and preserves headers, data types, and sheet structure.",
+            "dependencies": [
+              1
+            ],
+            "details": "Implement OAuth2 authentication and API calls to fetch sheet data and metadata. Support multiple sheets and robust error handling for API failures or permission issues.",
+            "status": "done",
+            "testStrategy": "Test with various Google Sheets documents, including multi-sheet and restricted-access cases. Validate data and metadata extraction."
+          },
+          {
+            "id": 4,
+            "title": "Integrate Metadata Extraction and Chunking Strategies",
+            "description": "Implement metadata extraction (sheet names, column types, row counts) and chunking strategies (by row count or logical groupings) across all loader classes.",
+            "dependencies": [
+              2,
+              3
+            ],
+            "details": "Ensure all loaders expose metadata consistently. Develop chunking logic that splits tabular data as specified, maintaining compatibility with the document processing pipeline.",
+            "status": "done",
+            "testStrategy": "Test metadata extraction and chunking on large and complex files. Confirm chunk boundaries and metadata accuracy."
+          },
+          {
+            "id": 5,
+            "title": "Integrate Loaders with Document Processing Pipeline and Document",
+            "description": "Connect all loader classes to the existing document processing pipeline, ensuring compatibility with chunking, tagging, and downstream processing. Provide thorough documentation and type hints.",
+            "dependencies": [
+              4
+            ],
+            "details": "Refactor pipeline integration points to use new loader interfaces. Document usage, configuration, and extension points. Add type hints to all public interfaces and methods.",
+            "status": "done",
+            "testStrategy": "End-to-end test with all supported formats in the pipeline. Review documentation and type hints for completeness and clarity."
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Setup Project Repository",
+        "description": "Initialize the project repository with the suggested directory structure and necessary configuration files.",
+        "details": "Create a Git repository and set up the directory structure as outlined in the PRD. Include configuration files for environment management using python-dotenv. Ensure the repository is ready for collaborative development.",
+        "testStrategy": "Verify the directory structure matches the PRD and configuration files are correctly set up.",
+        "priority": "medium",
+        "dependencies": [],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 19,
+        "title": "Implement Document Loaders",
+        "description": "Develop format-specific document loaders for PDF, DOCX, PPTX, and XLSX using appropriate libraries.",
+        "details": "Use PyMuPDF for PDF, docx2txt for DOCX, python-pptx for PPTX, and openpyxl for XLSX. Ensure each loader extracts text and images while preserving document structure and metadata.",
+        "testStrategy": "Test each loader with sample documents to ensure correct text and image extraction and metadata preservation.",
+        "priority": "medium",
+        "dependencies": [
+          18
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 20,
+        "title": "Develop Image Extraction Module",
+        "description": "Create a module to extract images from documents and handle deduplication.",
+        "details": "Implement image extraction using PyMuPDF, docx2txt, python-pptx, and openpyxl. Use hash-based comparison for deduplication and preserve image metadata. Organize images in format-specific directories.",
+        "testStrategy": "Validate image extraction and deduplication with a set of documents containing images. Check metadata preservation.",
+        "priority": "medium",
+        "dependencies": [
+          19
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 21,
+        "title": "Integrate Vision Analysis",
+        "description": "Integrate OpenAI's vision model for analyzing extracted images and generating insights.",
+        "details": "Use OpenAI's API to analyze images. Implement batch processing with retry logic using tenacity and progress tracking with tqdm. Ensure robust error handling and rate limit compliance.",
+        "testStrategy": "Test vision analysis on a batch of images, ensuring insights are generated correctly and error handling works as expected.",
+        "priority": "medium",
+        "dependencies": [
+          20
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 22,
+        "title": "Create LangChain-Compatible Document Objects",
+        "description": "Develop a system to create LangChain-compatible Document objects linking text and images.",
+        "details": "Ensure Document objects maintain metadata relationships and are ready for RAG pipeline integration. Preserve document structure for context preservation.",
+        "testStrategy": "Verify that Document objects are correctly formed and maintain necessary metadata and structure.",
+        "priority": "medium",
+        "dependencies": [
+          19,
+          21
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 23,
+        "title": "Implement RAG Pipeline Integration",
+        "description": "Integrate the document processing system with a Retrieval-Augmented Generation (RAG) pipeline.",
+        "details": "Use LangChain to connect processed documents with the RAG pipeline. Ensure seamless integration and context preservation.",
+        "testStrategy": "Test the RAG pipeline with processed documents to ensure correct retrieval and generation of responses.",
+        "priority": "medium",
+        "dependencies": [
+          22
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 24,
+        "title": "Develop Natural Language Interface",
+        "description": "Create a natural language interface for querying documents using the RAG pipeline.",
+        "details": "Implement a chat interface using a fork of an open-source chat UI. Ensure it supports natural language queries and displays results with citations and metadata.",
+        "testStrategy": "Test the chat interface with various queries to ensure accurate responses and proper citation display.",
+        "priority": "medium",
+        "dependencies": [
+          23
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 25,
+        "title": "Implement Advanced User Controls",
+        "description": "Add advanced user controls for query customization in the chat interface.",
+        "details": "Include controls for temperature, top-k, top-p, max tokens, and prompt format. Ensure these controls are intuitive and functional.",
+        "testStrategy": "Verify that user controls affect query results as expected and are easy to use.",
+        "priority": "medium",
+        "dependencies": [
+          24
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 26,
+        "title": "Develop Query Optimization Features",
+        "description": "Implement features to optimize and rewrite vague queries before embedding.",
+        "details": "Use natural language processing techniques to detect and rewrite vague queries. Ensure optimized queries improve retrieval accuracy.",
+        "testStrategy": "Test query optimization with a variety of vague queries to ensure improved retrieval performance.",
+        "priority": "medium",
+        "dependencies": [
+          24
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 27,
+        "title": "Implement Chat Session UX Features",
+        "description": "Enhance the chat interface with session persistence, chat history, and feedback options.",
+        "details": "Add features for streaming answers, maintaining chat history, and collecting user feedback. Ensure a seamless user experience.",
+        "testStrategy": "Test chat sessions for persistence, history accuracy, and feedback functionality.",
+        "priority": "medium",
+        "dependencies": [
+          24
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 28,
+        "title": "Develop Tagging and Filtering System",
+        "description": "Create a system for auto-generating and managing tags for document filtering.",
+        "details": "Implement auto-generated tags from document content and support custom tag assignment. Enable filtering by tags, file type, folder, date, and keyword.",
+        "testStrategy": "Test tagging and filtering with various documents to ensure accurate tag generation and effective filtering.",
+        "priority": "medium",
+        "dependencies": [
+          19
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 29,
+        "title": "Implement Security Measures",
+        "description": "Ensure the system adheres to security best practices, including file validation and encryption.",
+        "details": "Implement strict MIME-type validation, metadata sanitization, rate-limiting, and encryption for API traffic. Ensure isolated environments for internal and external access.",
+        "testStrategy": "Conduct security testing to verify compliance with security requirements and best practices.",
+        "priority": "medium",
+        "dependencies": [
+          18
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 30,
+        "title": "Setup Usage Analytics",
+        "description": "Implement a system to track usage metrics and query performance.",
+        "details": "Track metrics such as DAU/MAU, session duration, query success rate, and feedback scores. Use these metrics to improve system performance and user satisfaction.",
+        "testStrategy": "Verify that analytics capture accurate data and provide insights into system usage and performance.",
+        "priority": "medium",
+        "dependencies": [
+          24
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 31,
+        "title": "Develop Admin Features",
+        "description": "Create admin features for document-level access controls and usage analytics.",
+        "details": "Implement role-based access controls and an analytics dashboard for monitoring usage and performance. Ensure these features are secure and user-friendly.",
+        "testStrategy": "Test admin features for functionality, security, and ease of use.",
+        "priority": "medium",
+        "dependencies": [
+          30
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 32,
+        "title": "Conduct System Testing and Optimization",
+        "description": "Perform comprehensive testing and optimization of the entire system.",
+        "details": "Conduct end-to-end testing to ensure all components work together seamlessly. Optimize for performance and scalability.",
+        "testStrategy": "Perform load testing, stress testing, and user acceptance testing to ensure system reliability and performance.",
+        "priority": "medium",
+        "dependencies": [
+          31
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 33,
+        "title": "Develop Robust Image Loader Module with LangChain Integration",
+        "description": "Create a comprehensive image loader module supporting multiple formats, metadata extraction, OCR, vision-based description, and LangChain Document integration.",
+        "details": "Implement an image loader module that supports PNG, JPEG, JPG, GIF, TIFF, and other common formats using libraries such as Pillow and Unstructured. Integrate with LangChain's UnstructuredImageLoader for broad format support and seamless Document creation. Extract image metadata (dimensions, format, creation date) using Pillow or similar tools. Integrate OCR (e.g., Tesseract via pytesseract) to extract text from images. Use a vision model (e.g., BLIP via LangChain's ImageCaptionLoader) to generate image descriptions. For each image, create a LangChain-compatible Document object containing extracted text, metadata, and image data, ensuring compatibility with downstream RAG pipelines. Implement batch processing for multiple images, robust error handling for malformed or unsupported files, and comprehensive logging and monitoring. Provide detailed documentation and type hints throughout the codebase.",
+        "testStrategy": "Prepare a diverse set of images in supported formats, including corrupted and edge-case files. Test single and batch loading, verifying that metadata, OCR text, and image descriptions are correctly extracted and included in LangChain Document objects. Simulate error cases to confirm graceful handling and logging. Validate that all outputs are type-annotated and documentation is complete. Confirm integration with downstream LangChain modules and RAG pipelines.",
+        "status": "pending",
+        "dependencies": [
+          20,
+          22
+        ],
+        "priority": "high",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Implement Multi-Format Image Loading",
+            "description": "Develop functionality to load images in PNG, JPEG, JPG, GIF, TIFF, and other common formats using libraries such as Pillow and Unstructured, ensuring broad compatibility.",
+            "dependencies": [],
+            "details": "Utilize Pillow for local format support and integrate LangChain's UnstructuredImageLoader for seamless loading of supported image types. Ensure the loader can handle both single and batch image inputs.\n<info added on 2025-06-19T11:41:33.347Z>\nImplemented RawImageLoader class in loaders/raw_image_loader.py with the following features:\n- Supports multiple image formats: PNG, JPEG, JPG, GIF, TIFF, BMP, WebP\n- Provides robust file validation and error handling\n- Enables batch processing with an optional batch_size parameter\n- Integrates with the existing vision model for consistent image analysis using VISION_PROMPT from tools/vision_tool.py\n- Extracts comprehensive metadata, including:\n  - Basic image properties (format, dimensions, mode)\n  - File metadata (size, creation/modification dates)\n  - EXIF data when available\n- Exposed via loaders/__init__.py for straightforward importing\n- Returns LangChain Document objects enriched with extracted metadata\n</info added on 2025-06-19T11:41:33.347Z>",
+            "status": "done",
+            "testStrategy": "Test loading of various image formats individually and in batches, including malformed or unsupported files, and verify successful loading or appropriate error handling."
+          },
+          {
+            "id": 2,
+            "title": "Extract Image Metadata",
+            "description": "Implement extraction of key metadata from loaded images, including dimensions, format, and creation date, using Pillow or similar tools.",
+            "dependencies": [
+              1
+            ],
+            "details": "After loading each image, extract and structure metadata for downstream use. Ensure metadata extraction is robust to missing or malformed metadata fields.",
+            "status": "pending",
+            "testStrategy": "Validate extracted metadata against known image properties and test with images lacking certain metadata fields."
+          },
+          {
+            "id": 3,
+            "title": "Integrate OCR for Text Extraction",
+            "description": "Incorporate OCR capabilities (e.g., Tesseract via pytesseract) to extract textual content from images.",
+            "dependencies": [
+              1
+            ],
+            "details": "Apply OCR to each loaded image and capture extracted text. Handle cases where no text is present or OCR fails gracefully.",
+            "status": "pending",
+            "testStrategy": "Test OCR extraction on images with varying text clarity, fonts, and languages, and verify output accuracy and error handling."
+          },
+          {
+            "id": 4,
+            "title": "Generate Vision-Based Image Descriptions",
+            "description": "Integrate a vision model (e.g., BLIP via LangChain's ImageCaptionLoader) to generate descriptive captions for each image.",
+            "dependencies": [
+              1
+            ],
+            "details": "Process each image through the vision model to obtain a natural language description, ensuring compatibility with LangChain's document structure.",
+            "status": "pending",
+            "testStrategy": "Evaluate generated descriptions for relevance and accuracy across diverse image types and content."
+          },
+          {
+            "id": 5,
+            "title": "Create LangChain-Compatible Document Objects",
+            "description": "Combine image data, extracted metadata, OCR text, and vision-based descriptions into LangChain Document objects, supporting batch processing, error handling, and logging.",
+            "dependencies": [
+              2,
+              3,
+              4
+            ],
+            "details": "Construct Document objects for each image, ensuring all extracted information is included and formatted for downstream RAG pipelines. Implement robust error handling, logging, and provide comprehensive documentation and type hints.",
+            "status": "pending",
+            "testStrategy": "Test Document creation with complete and partial data, verify integration with downstream LangChain modules, and review logs for completeness and clarity."
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "title": "Develop Versatile Text File Loader with Metadata Extraction and LangChain Integration",
+        "description": "Create a flexible loader module that can handle .txt and other text-based file formats, convert non-standard files to .txt as needed, extract metadata, and integrate with the existing loader infrastructure for RAG processing.",
+        "details": "Implement a loader class that supports direct loading of .txt files and recognizes additional text-based formats such as .conf, .log, .ini, and others. Use file extension and content heuristics to identify supported formats. For non-standard or proprietary text files, implement conversion routines to normalize content into .txt format, ensuring encoding issues are handled gracefully. Extract and store metadata including file type, encoding, and file size for each loaded document. Integrate with LangChain's DocumentLoader interface, leveraging or extending the existing TextLoader where possible to ensure compatibility with the RAG pipeline. Provide a consistent API for downstream processing, and ensure the loader can be registered within the current loader infrastructure. Include robust error handling for unsupported formats and corrupted files. Document supported formats and usage examples.",
+        "testStrategy": "Prepare a diverse set of text-based files (.txt, .conf, .log, .ini, and several non-standard formats with varying encodings). Test direct loading, conversion, and metadata extraction for each file type. Verify that loaded documents are correctly instantiated as LangChain Document objects with accurate metadata. Confirm that the loader integrates seamlessly with the existing loader infrastructure and RAG pipeline. Simulate error cases (e.g., corrupted files, unsupported formats) to ensure graceful failure and informative error messages. Review API consistency and documentation.",
+        "status": "done",
+        "dependencies": [
+          1,
+          22
+        ],
+        "priority": "medium",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Design File Format Recognition and Handling Logic",
+            "description": "Develop logic to recognize and differentiate between .txt and other supported text-based file formats (e.g., .conf, .log, .ini) using file extensions and content heuristics.",
+            "dependencies": [],
+            "details": "Implement a mechanism to identify supported file types by extension and, where necessary, by inspecting file content. Ensure the system can gracefully handle unknown or unsupported formats.",
+            "status": "done",
+            "testStrategy": "Provide a suite of sample files with various extensions and content to verify correct format recognition and error handling."
+          },
+          {
+            "id": 2,
+            "title": "Implement File Conversion and Normalization Routines",
+            "description": "Create routines to convert non-standard or proprietary text files into normalized .txt format, handling encoding issues and ensuring content integrity.",
+            "dependencies": [
+              1
+            ],
+            "details": "Develop conversion functions that can process files with different encodings and structures, transforming them into plain text while preserving essential information.",
+            "status": "done",
+            "testStrategy": "Test with files in various encodings and formats, including corrupted or malformed files, to ensure robust conversion and error reporting."
+          },
+          {
+            "id": 3,
+            "title": "Extract and Store File Metadata",
+            "description": "Implement metadata extraction for each loaded document, capturing file type, encoding, file size, and other relevant attributes.",
+            "dependencies": [
+              2
+            ],
+            "details": "Ensure metadata is consistently extracted and stored alongside the document content for downstream processing and auditing.",
+            "status": "done",
+            "testStrategy": "Validate metadata extraction by comparing stored metadata against known file properties for a diverse set of test files."
+          },
+          {
+            "id": 4,
+            "title": "Integrate with LangChain DocumentLoader Interface",
+            "description": "Extend or leverage LangChain's TextLoader to ensure compatibility with the DocumentLoader interface and seamless integration with the RAG pipeline.",
+            "dependencies": [
+              3
+            ],
+            "details": "Implement the loader as a class that adheres to LangChain's DocumentLoader API, supporting direct loading, chunking, and registration within the loader infrastructure.",
+            "status": "done",
+            "testStrategy": "Write integration tests to confirm that the loader works with LangChain's document loading and RAG processing workflows."
+          },
+          {
+            "id": 5,
+            "title": "Develop API, Error Handling, and Documentation",
+            "description": "Provide a consistent API for downstream use, implement robust error handling for unsupported or corrupted files, and document supported formats and usage examples.",
+            "dependencies": [
+              4
+            ],
+            "details": "Ensure the loader exposes clear methods, returns informative errors, and includes comprehensive documentation and example usage for developers.",
+            "status": "done",
+            "testStrategy": "Review API usability, simulate error scenarios, and verify documentation accuracy with example-driven tests."
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "created": "2025-06-18T19:33:00.035Z",
+      "updated": "2025-06-19T11:54:07.436Z",
+      "description": "Tasks for master context"
+    }
+  }
+}

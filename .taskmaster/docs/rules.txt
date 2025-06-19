@@ -1,0 +1,11 @@
+Document Processing Rules:
+
+1. Avoid using the Unstructured library. Instead, use these open-source alternatives:
+   - For DOCX: Use python-docx (structure/tables) + Mammoth (semantic HTML)
+   - For PDF: Use PyMuPDF (fitz)
+   - For HTML: Use BeautifulSoup4
+   - For CSV/Excel: Use pandas
+   - For plain text: Use built-in Python text processing
+
+   This ensures better control over document processing, more reliable structure preservation,
+   and easier debugging/customization of the extraction pipeline. 
