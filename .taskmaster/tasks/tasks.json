@@ -9,7 +9,7 @@
         "testStrategy": "Verify that the directory structure matches the PRD specification and all folders are accessible.",
         "priority": "medium",
         "dependencies": [],
-        "status": "pending",
+        "status": "done",
         "subtasks": [
           {
             "id": 1,
@@ -17,7 +17,7 @@
             "description": "Set up a new Git repository using best practices for RAG systems and modern AI projects. This includes initializing the repository, configuring .gitignore for Python, LangChain, and document processing artifacts, and setting up branch protection or pre-commit hooks for code quality and security.",
             "dependencies": [],
             "details": "Use 'git init' to start the repository. Add a .gitignore file that excludes environment files, data, logs, and model artifacts. Optionally, configure pre-commit hooks for linting and formatting using tools like 'make lint' and 'make format' as recommended by LangChain documentation. Ensure the repository is ready for collaborative, production-grade development.",
-            "status": "pending"
+            "status": "done"
           },
           {
             "id": 2,
@@ -37,7 +37,7 @@
               2
             ],
             "details": "Write a Python script or use shell commands to check the existence and permissions of each directory. If a folder is missing or inaccessible, the script should log a clear error and attempt to create the folder if possible. Integrate this check into the repository's CI/CD pipeline to ensure ongoing compliance. Follow modern error handling patterns to avoid silent failures and ensure reliability.",
-            "status": "pending"
+            "status": "done"
           }
         ]
       },
@@ -970,7 +970,7 @@
         "dependencies": [
           18
         ],
-        "status": "pending",
+        "status": "done",
         "subtasks": []
       },
       {
@@ -983,8 +983,49 @@
         "dependencies": [
           19
         ],
-        "status": "pending",
-        "subtasks": []
+        "status": "done",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Implement Image Extraction for Each Document Type",
+            "description": "Develop and integrate logic to extract images from various document formats (e.g., PDF, DOC, JPG, PNG) using appropriate libraries and tools.",
+            "dependencies": [],
+            "details": "Utilize tools such as PyTesseract, PDFPlumber, or AgentQL for PDFs and image files. Ensure extraction supports multiple images per document and handles different layouts.",
+            "status": "done"
+          },
+          {
+            "id": 2,
+            "title": "Develop Hash-Based Deduplication Logic",
+            "description": "Create a mechanism to compute hashes for extracted images and remove duplicates based on hash comparison.",
+            "dependencies": [
+              1
+            ],
+            "details": "Implement image hashing (e.g., MD5, SHA256, or perceptual hashing) to identify and filter out duplicate images across all extracted outputs.",
+            "status": "done"
+          },
+          {
+            "id": 3,
+            "title": "Preserve and Extract Image Metadata",
+            "description": "Extract and retain metadata (e.g., source document, page number, image format, extraction timestamp) for each image during the extraction process.",
+            "dependencies": [
+              1,
+              2
+            ],
+            "details": "Ensure metadata is captured and stored alongside each image, possibly in a structured format such as JSON or CSV, to facilitate traceability and further processing.",
+            "status": "done"
+          },
+          {
+            "id": 4,
+            "title": "Organize Images into Format-Specific Directories and Validate Output",
+            "description": "Sort and save deduplicated images into directories based on their original format, and implement validation to ensure correct organization and completeness.",
+            "dependencies": [
+              2,
+              3
+            ],
+            "details": "Create directory structures for each format (e.g., /pdf/, /jpg/, /png/), move images accordingly, and validate that all images are correctly placed and metadata is intact.",
+            "status": "done"
+          }
+        ]
       },
       {
         "id": 21,
@@ -1280,11 +1321,113 @@
             "testStrategy": "Review API usability, simulate error scenarios, and verify documentation accuracy with example-driven tests."
           }
         ]
+      },
+      {
+        "id": 35,
+        "title": "Implement Google Drive Loader Integration",
+        "description": "Develop a Google Drive loader that authenticates, lists, fetches, and routes documents from Google Drive into the existing loader system, supporting multiple file types and metadata handling.",
+        "details": "Leverage LangChain's Google Drive utilities to authenticate with Google Drive using OAuth2 credentials (store credentials securely and support environment variable configuration as per LangChain documentation). Implement logic to list and fetch documents from specified folders, handling pagination for large folder structures. For each file, detect its type (Google Docs, Sheets, Slides, etc.) and route it to the appropriate existing loader, ensuring compatibility with the current document ingestion pipeline. Extract and retain metadata such as file source, permissions, and last modified date. Ensure robust error handling for API limits, authentication failures, and unsupported file types. Integrate security measures by validating file types and sanitizing metadata. Design the loader to be extensible for future Google file formats and to support batch operations for efficiency.",
+        "testStrategy": "1. Authenticate with a test Google Drive account and verify access to specified folders. 2. List and fetch a variety of documents (Docs, Sheets, Slides) from folders with both small and large numbers of files, ensuring pagination works. 3. Confirm that each file is routed to the correct loader and ingested with full metadata. 4. Test with folders containing unsupported file types to verify graceful handling. 5. Validate that file source and permissions metadata are correctly extracted and stored. 6. Perform security checks for file type validation and metadata sanitization. 7. Simulate API errors and authentication failures to ensure robust error handling.",
+        "status": "pending",
+        "dependencies": [
+          2,
+          12,
+          29
+        ],
+        "priority": "medium",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Set Up OAuth2 Authentication",
+            "description": "Implement OAuth2 authentication flow to allow secure access to Google Drive resources.",
+            "dependencies": [],
+            "details": "Register the application in Google Cloud Console, configure OAuth2 consent screen, and implement the authorization code flow to obtain and refresh access tokens.\n<info added on 2025-06-19T18:20:20.296Z>\nImplemented OAuth2 authentication for Google Drive:\n\n1. Created GoogleDriveLoader class with OAuth2 authentication support\n2. Implemented credential management with token persistence\n3. Added file listing functionality with pagination and metadata support\n4. Added Google Drive API dependencies to requirements.txt\n5. Exposed GoogleDriveLoader in the loaders package\n\nNext steps:\n1. Implement file downloading and content loading in the next subtask\n2. Add error handling for rate limits and quota issues\n3. Add support for service account authentication as an alternative to OAuth2\n\nThe basic OAuth2 authentication flow is now working. Users will need to:\n1. Create a Google Cloud project\n2. Enable the Google Drive API\n3. Create OAuth2 credentials (download as credentials.json)\n4. Place credentials.json in the project root\n5. On first run, they'll be prompted to authenticate via browser\n6. The token will be saved for subsequent runs\n</info added on 2025-06-19T18:20:20.296Z>",
+            "status": "done"
+          },
+          {
+            "id": 2,
+            "title": "Implement Secure Credential Storage",
+            "description": "Store OAuth2 credentials securely to prevent unauthorized access.",
+            "dependencies": [
+              1
+            ],
+            "details": "Encrypt and store access and refresh tokens using secure storage mechanisms appropriate for the deployment environment (e.g., environment variables, secrets manager).\n<info added on 2025-06-19T18:22:00.699Z>\nImplemented file downloading and content loading functionality:\n\n- Added file downloading with progress tracking and temporary file management\n- Created a comprehensive loader mapping configuration in config/gdrive_loaders.py\n- Implemented automatic file type detection and routing to appropriate loaders\n- Added rich metadata extraction and attachment to documents\n- Implemented proper cleanup of temporary files\n- Added robust error handling for downloads and processing\n\nThe GoogleDriveLoader now supports:\n- Downloading files from Google Drive with progress tracking\n- Automatic routing to appropriate loaders based on file extension\n- Rich metadata extraction including creation time, modification time, owner, size, and web link\n- Temporary file management with automatic cleanup\n- Pagination support for large folders\n- Comprehensive error handling\n\nUsage example:\nfrom loaders import GoogleDriveLoader\nfrom config.gdrive_loaders import LOADER_MAPPING\n\n# Initialize the loader with your credentials\nloader = GoogleDriveLoader(\n    folder_id=\"your_folder_id\",  # Optional, root folder if not specified\n    credentials_path=\"credentials.json\",\n    file_loader_cls=LOADER_MAPPING,\n    load_extended_metadata=True\n)\n\n# Load all documents from the folder\ndocuments = loader.load()\n\nNext steps:\n1. Add support for Google Workspace native formats (Docs, Sheets, Slides)\n2. Implement rate limiting and quota management\n3. Add support for recursive folder traversal\n4. Add caching support for frequently accessed files\n</info added on 2025-06-19T18:22:00.699Z>",
+            "status": "done"
+          },
+          {
+            "id": 3,
+            "title": "Develop Folder Listing and Pagination Handling",
+            "description": "List folders and files from Google Drive, handling pagination for large directories.",
+            "dependencies": [
+              1,
+              2
+            ],
+            "details": "Use the Drive API to fetch folder contents, implement logic to handle paginated responses, and aggregate results for large folder structures.\n<info added on 2025-06-19T18:25:34.007Z>\nImplemented Google Workspace native format support by introducing a GoogleWorkspaceLoader class to handle Google Docs, Sheets, and Slides. Added export functionality using the Drive API to convert Docs to DOCX, Sheets to XLSX, and Slides to PPTX, preserving document structure and formatting. Integrated automatic MIME type detection and routing, seamless integration with existing loaders, and inclusion of workspace-specific metadata. Enhanced loader configuration with mappings for Workspace formats. The implementation manages temporary files, tracks export progress, and enriches documents with metadata about original and export formats. Example usage demonstrates initializing the loader with folder ID and credentials, supporting loading of all document types. Next steps include adding batch processing for large folders, caching for frequently accessed files, rate limiting and quota management, and support for Google Forms and additional Workspace formats.\n</info added on 2025-06-19T18:25:34.007Z>",
+            "status": "done"
+          },
+          {
+            "id": 4,
+            "title": "Implement File Type Detection and Loader Routing",
+            "description": "Detect file types and route files to the appropriate loader modules.",
+            "dependencies": [
+              3
+            ],
+            "details": "Inspect MIME types and file extensions, then dispatch files to specialized loaders based on type (e.g., PDF, DOCX, images).\n<info added on 2025-06-19T18:29:00.233Z>\nImplemented robust rate limiting and quota management for Google Drive Loader integration:\n\n- Developed a rate limiter module supporting single and batch operation limits, exponential backoff, and detailed error handling/logging.\n- Integrated configurable rate limits for listing, downloading, and batch processing, with conservative defaults to avoid quota exhaustion and automatic retries on quota errors.\n- Enabled efficient batch processing with chunking, progress tracking, and error isolation to ensure failures in one file do not impact others.\n- Applied the decorator pattern for clean rate limiting, allowing custom limits per operation type and handling both quota and rate limits.\n- Provided example usage demonstrating custom rate limits, retry configuration, and batch operation handling.\n- Next steps include adding monitoring/alerting for quota usage, quota estimation before operations, support for service account quotas, and quota sharing across processes.\n</info added on 2025-06-19T18:29:00.233Z>",
+            "status": "done"
+          },
+          {
+            "id": 5,
+            "title": "Extract and Sanitize File Metadata",
+            "description": "Extract relevant metadata from files and sanitize it for downstream processing.",
+            "dependencies": [
+              4
+            ],
+            "details": "Retrieve metadata such as file name, size, owner, and timestamps; remove or mask sensitive information as needed.\n<info added on 2025-06-19T18:40:15.343Z>\nCompletely rewrote Google Drive integration to use the LangChain-compatible GoogleDriveLoader, following the official interface and patterns for seamless compatibility with langchain_google_community. The loader now supports all documented features, including folder and file ID targeting, recursive traversal, file type filtering, and extended metadata extraction (file name, size, owner, timestamps, web links, and permissions). Integrated with our custom document loaders (PDF, DOCX, PPTX, CSV, Excel, Image, Text) to maintain advanced content extraction and vision support, with no dependency on UnstructuredFileIOLoader. OAuth2 authentication is fully implemented with credential management. Native Google Workspace formats (Docs, Sheets, Slides) are automatically exported to standard formats (DOCX, XLSX, PPTX) for downstream processing. Both load() and lazy_load() methods are provided for memory efficiency, and the loader adheres to the BaseLoader interface and uses langchain_core.documents.Document for full pipeline compatibility. Comprehensive usage examples and setup instructions are included.\n</info added on 2025-06-19T18:40:15.343Z>",
+            "status": "done"
+          },
+          {
+            "id": 6,
+            "title": "Implement Robust Error Handling",
+            "description": "Handle API and authentication failures gracefully throughout the integration.",
+            "dependencies": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "details": "Wrap API calls in try-catch blocks, implement retry logic with exponential backoff for rate limits, and provide clear error messages for authentication or API errors.\n<info added on 2025-06-19T18:46:09.620Z>\nImplemented comprehensive testing and documentation for Google Drive integration, including a full unit and integration test suite covering authentication, file operations, document loading, configuration parameters, and error handling. The framework uses mock-based testing to isolate external dependencies, simulates error conditions, and validates security aspects such as OAuth2 scope verification and credential protection. Integration tests interact with the real Google Drive API using configurable environment variables. A command-line test runner supports unit, integration, and coverage reporting. Documentation includes a user guide with setup, usage examples, configuration references, troubleshooting, and security considerations, as well as example scripts demonstrating folder and file loading, file type filtering, lazy loading, and metadata extraction. This ensures reliability, maintainability, and robust error handling for the Google Drive integration.\n</info added on 2025-06-19T18:46:09.620Z>",
+            "status": "in-progress"
+          },
+          {
+            "id": 7,
+            "title": "Perform Security Validation for File Types and Metadata",
+            "description": "Validate file types and metadata to prevent processing of malicious or unsupported files.",
+            "dependencies": [
+              4,
+              5
+            ],
+            "details": "Check file types against an allowlist, validate metadata fields, and reject or quarantine suspicious files or malformed metadata.",
+            "status": "pending"
+          },
+          {
+            "id": 8,
+            "title": "Design for Extensibility and Batch Operation Support",
+            "description": "Ensure the loader integration supports future file formats and efficient batch operations.",
+            "dependencies": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "details": "Abstract loader routing logic for easy addition of new file types, and implement batch processing for operations like permission changes or bulk metadata extraction.",
+            "status": "pending"
+          }
+        ]
       }
     ],
     "metadata": {
       "created": "2025-06-18T19:33:00.035Z",
-      "updated": "2025-06-19T11:54:07.436Z",
+      "updated": "2025-06-19T18:40:57.423Z",
       "description": "Tasks for master context"
     }
   }
