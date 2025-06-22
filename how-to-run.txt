@@ -2,3 +2,23 @@
 
 ##To run the pdf_loader
 python3 -m loaders.pdf_loader
+
+##To run the docx_loader
+python -m loaders.docx_loader sampleword.docx
+
+##To run the pptx_loader
+python -m loaders.pptx_loader sampleppt.pptx
+
+##To run the excel_loader
+python -m loaders.excel_loader sampleexcel.xlsx
+
+
+##To run the raw_image_loader
+python -m loaders.raw_image_loader sampleimage.png
+
+##To run the text_loader
+python -m loaders.text_loader sampletext.txt
+
+##To run any extension file
+python -m loaders.text_loader sampleconf.conf
+
