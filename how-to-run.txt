@@ -1,5 +1,3 @@
-
-
 ##To run the pdf_loader
 python3 -m loaders.pdf_loader
 
@@ -21,4 +19,25 @@ python -m loaders.text_loader sampletext.txt
 
 ##To run any extension file
 python -m loaders.text_loader sampleconf.conf
+
+##To run the master loader on any file
+python -m loaders.master_loaders <path_to_file>
+
+##To load an entire Google Drive folder
+python -m loaders.google_drive_loader <folder_id> --credentials credentials.json
+
+# How to run
+
+## Installation
+`pip install -r requirements.txt`
+
+For Google Drive loader:
+`pip install -r requirements-gdrive.txt`
+
+## Running Loaders
+`python -m loaders.master_loaders <file_path>`
+
+### Google Drive
+`python -m loaders.google_drive_loader <folder_id>`
+You will need `credentials.json` from Google Cloud. The first time you run it, it will open a browser for you to authenticate.
 
