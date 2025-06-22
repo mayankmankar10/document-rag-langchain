@@ -26,3 +26,8 @@ python-dotenv==1.1.0  # For environment variables
 PyMuPDF==1.26.1
 
 docx2txt==0.9
+
+#Google Drive Integration
+google-api-python-client==2.173.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.2

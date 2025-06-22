@@ -4,6 +4,7 @@ import io
 import os
 import json
 import tempfile
+from pathlib import Path
 from typing import List
 
 from google.auth.transport.requests import Request
@@ -113,6 +114,11 @@ class GoogleDriveMasterLoader:
                 os.remove(local_path)
         return docs
 
+def is_markdown(content: str) -> bool:
+    md_indicators = ["#", "-", "*", "`", ">", "[", "!", "```"]
+    lines = content.strip().splitlines()
+    return any(line.strip().startswith(tuple(md_indicators)) for line in lines[:5])  # Check first few lines
+
 
 def main():
     import argparse
@@ -129,20 +135,30 @@ def main():
     print(f"\n✅ Loaded {len(documents)} documents from Google Drive\n")
 
     # Show metadata + content preview
-    for i, doc in enumerate(documents, start=1):
-        print(f"--- Document {i} ---")
-        print(f"Metadata: {doc.metadata}")
-        print(f"Content preview: {doc.page_content[:300]}...\n")
+    # Create Markdown content
+    markdown_lines = []
 
-    # Optional: Save to JSON
-    with open("output_documents.json", "w", encoding="utf-8") as f:
-        json.dump(
-            [{"content": doc.page_content, "metadata": doc.metadata} for doc in documents],
-            f,
-            ensure_ascii=False,
-            indent=2
-        )
-    print("📝 Output saved to output_documents.json")
+    for i, doc in enumerate(documents, start=1):
+        markdown_lines.append(f"## 📄 Document {i}\n")
+        
+        # Add metadata
+        markdown_lines.append(f"**Metadata:**\n```json\n{json.dumps(doc.metadata, indent=2)}\n```\n")
+        
+        # Add content preview
+        markdown_lines.append(f"**Content Preview:**")
+        content = doc.page_content.strip()
+        
+        if is_markdown(content):
+            markdown_lines.append(content + "\n")  # Keep as is
+        else:
+            preview = content[:1000] + ("..." if len(content) > 1000 else "")
+            markdown_lines.append(f"```\n{preview}\n```\n")
+
+    # Write to output.md file
+    markdown_path = Path("output_documents.md")
+    markdown_path.write_text("\n".join(markdown_lines), encoding="utf-8")
+
+print("📝 Output saved to output_documents.md")
 
 
 if __name__ == "__main__":

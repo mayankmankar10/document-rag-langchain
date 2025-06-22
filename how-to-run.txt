@@ -37,7 +37,11 @@ For Google Drive loader:
 ## Running Loaders
 `python -m loaders.master_loaders <file_path>`
 
-### Google Drive
-`python -m loaders.google_drive_loader <folder_id>`
+
 You will need `credentials.json` from Google Cloud. The first time you run it, it will open a browser for you to authenticate.
+### Google Drive
+`python -m loaders.google_drive_loader <folder_id> --credentials <credentials.json path> --token <token.json path>`
+
+
+
 
