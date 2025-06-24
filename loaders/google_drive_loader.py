@@ -30,8 +30,11 @@ class GoogleDriveMasterLoader:
         # If there are no (valid) credentials available, let the user log in.
         if not creds or not creds.valid:
             if creds and creds.expired and creds.refresh_token:
-                creds.refresh(Request())
-            else:
+                try:
+                    creds.refresh(Request())
+                except Exception:
+                    creds = None
+            if not creds or not creds.valid:
                 flow = InstalledAppFlow.from_client_secrets_file(
                     credentials_path, SCOPES
                 )
@@ -226,8 +229,7 @@ def main():
     # Write to output.md file
     markdown_path = Path("output_documents.md")
     markdown_path.write_text("\n".join(markdown_lines), encoding="utf-8")
-
-print("📝 Output saved to output_documents.md")
+    print("📝 Output saved to output_documents.md")
 
 
 if __name__ == "__main__":
