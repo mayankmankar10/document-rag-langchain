@@ -5,19 +5,19 @@ import os
 import json
 import tempfile
 from pathlib import Path
-from typing import List
+from typing import List, Dict
 
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
-from googleapiclient.http import MediaIoBaseDownload
+from googleapiclient.http import MediaIoBaseDownload, MediaFileUpload
 
 from langchain_core.documents import Document
 from .master_loaders import load_file
 
-SCOPES = ["https://www.googleapis.com/auth/drive.readonly"]
+SCOPES = ["https://www.googleapis.com/auth/drive"]
 
 class GoogleDriveMasterLoader:
     """Recursively fetch files from a Google Drive folder and load them."""
@@ -30,8 +30,11 @@ class GoogleDriveMasterLoader:
         # If there are no (valid) credentials available, let the user log in.
         if not creds or not creds.valid:
             if creds and creds.expired and creds.refresh_token:
-                creds.refresh(Request())
-            else:
+                try:
+                    creds.refresh(Request())
+                except Exception:
+                    creds = None
+            if not creds or not creds.valid:
                 flow = InstalledAppFlow.from_client_secrets_file(
                     credentials_path, SCOPES
                 )
@@ -40,9 +43,79 @@ class GoogleDriveMasterLoader:
             with open(token_path, "w") as token:
                 token.write(creds.to_json())
         self.service = build("drive", "v3", credentials=creds)
+        self.image_folder_id = self._get_or_create_image_folder()
+
+    def _get_or_create_image_folder(self) -> str:
+        """Ensure a subfolder for extracted images exists and return its ID."""
+        query = (
+            f"'{self.folder_id}' in parents and "
+            "mimeType='application/vnd.google-apps.folder' and "
+            "name='extracted_images' and trashed=false"
+        )
+        resp = (
+            self.service.files()
+            .list(q=query, fields="files(id, name)")
+            .execute()
+        )
+        files = resp.get("files", [])
+        if files:
+            return files[0]["id"]
+
+        metadata = {
+            "name": "extracted_images",
+            "mimeType": "application/vnd.google-apps.folder",
+            "parents": [self.folder_id],
+        }
+        folder = (
+            self.service.files()
+            .create(body=metadata, fields="id")
+            .execute()
+        )
+        return folder["id"]
+
+    def _upload_file_to_drive(self, local_path: str, filename: str) -> str:
+        """Upload a file to the images folder and return the file ID."""
+        media = MediaFileUpload(local_path, resumable=True)
+        body = {"name": filename, "parents": [self.image_folder_id]}
+        uploaded = (
+            self.service.files()
+            .create(body=body, media_body=media, fields="id")
+            .execute()
+        )
+        return uploaded["id"]
+
+    def _process_docs(self, docs: List[Document], file_meta: Dict) -> None:
+        """Update metadata and upload extracted images."""
+        drive_link = f"https://drive.google.com/file/d/{file_meta['id']}/view?usp=drive_link"
+        path_map: Dict[str, str] = {}
+
+        for doc in docs:
+            doc.metadata["source"] = drive_link
+            doc.metadata["drive_file_id"] = file_meta["id"]
+            doc.metadata["drive_file_name"] = file_meta["name"]
+
+        for doc in docs:
+            img_path = doc.metadata.get("image_path")
+            if img_path:
+                img_id = self._upload_file_to_drive(img_path, os.path.basename(img_path))
+                drive_img_link = f"https://drive.google.com/file/d/{img_id}/view?usp=drive_link"
+                path_map[img_path] = drive_img_link
+                doc.metadata["image_path"] = drive_img_link
+                doc.metadata["image_file_name"] = os.path.basename(img_path)
+                try:
+                    os.remove(img_path)
+                except OSError:
+                    pass
+
+        for doc in docs:
+            if "related_images" in doc.metadata:
+                doc.metadata["related_images"] = [path_map.get(p, p) for p in doc.metadata["related_images"]]
 
     def _list_files(self, folder_id: str) -> List[dict]:
         """Yield file metadata for all files in the folder (recursively)."""
+        if folder_id == self.image_folder_id:
+            return []
+
         query = f"'{folder_id}' in parents and trashed=false"
         page_token = None
         files = []
@@ -58,6 +131,8 @@ class GoogleDriveMasterLoader:
                 break
         result = []
         for f in files:
+            if f["id"] == self.image_folder_id:
+                continue
             if f["mimeType"] == "application/vnd.google-apps.folder":
                 result.extend(self._list_files(f["id"]))
             else:
@@ -109,9 +184,12 @@ class GoogleDriveMasterLoader:
         for file_meta in self._list_files(self.folder_id):
             local_path = self._download_file(file_meta)
             try:
-                docs.extend(load_file(local_path))
+                loaded_docs = load_file(local_path)
+                self._process_docs(loaded_docs, file_meta)
+                docs.extend(loaded_docs)
             finally:
-                os.remove(local_path)
+                if os.path.exists(local_path):
+                    os.remove(local_path)
         return docs
 
 def is_markdown(content: str) -> bool:
@@ -157,8 +235,7 @@ def main():
     # Write to output.md file
     markdown_path = Path("output_documents.md")
     markdown_path.write_text("\n".join(markdown_lines), encoding="utf-8")
-
-print("📝 Output saved to output_documents.md")
+    print("📝 Output saved to output_documents.md")
 
 
 if __name__ == "__main__":
