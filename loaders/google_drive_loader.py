@@ -113,6 +113,9 @@ class GoogleDriveMasterLoader:
 
     def _list_files(self, folder_id: str) -> List[dict]:
         """Yield file metadata for all files in the folder (recursively)."""
+        if folder_id == self.image_folder_id:
+            return []
+
         query = f"'{folder_id}' in parents and trashed=false"
         page_token = None
         files = []
@@ -128,6 +131,8 @@ class GoogleDriveMasterLoader:
                 break
         result = []
         for f in files:
+            if f["id"] == self.image_folder_id:
+                continue
             if f["mimeType"] == "application/vnd.google-apps.folder":
                 result.extend(self._list_files(f["id"]))
             else:
@@ -183,7 +188,8 @@ class GoogleDriveMasterLoader:
                 self._process_docs(loaded_docs, file_meta)
                 docs.extend(loaded_docs)
             finally:
-                os.remove(local_path)
+                if os.path.exists(local_path):
+                    os.remove(local_path)
         return docs
 
 def is_markdown(content: str) -> bool:
