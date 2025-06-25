@@ -19,3 +19,13 @@ python -m text_splitting <path_to_file> --chunk-size 3000 --chunk-overlap 300 --
 The `--show-all` flag prints every chunk. Without it, only the first few chunks
 are previewed. Adjust `--chunk-size` and `--chunk-overlap` as needed.
 
+
+## Qdrant Integration
+
+The `qdrant_storage` module loads documents from Google Drive, embeds them with `OpenAIEmbeddings` and stores the vectors in a Qdrant collection.
+
+```bash
+python -m qdrant_storage <folder_id> --credentials credentials.json --token token.json
+```
+
+Set the desired collection and connection options in your `.env` file or via CLI flags. See [Qdrant Embedding Guide](qdrant_embedding.md) for details.
