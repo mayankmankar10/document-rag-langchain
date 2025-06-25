@@ -16,14 +16,29 @@ from googleapiclient.http import MediaIoBaseDownload, MediaFileUpload
 
 from langchain_core.documents import Document
 from .master_loaders import load_file
+from text_splitting import (
+    split_documents,
+    DEFAULT_CHUNK_SIZE,
+    DEFAULT_CHUNK_OVERLAP,
+)
 
 SCOPES = ["https://www.googleapis.com/auth/drive"]
 
 class GoogleDriveMasterLoader:
     """Recursively fetch files from a Google Drive folder and load them."""
 
-    def __init__(self, folder_id: str, credentials_path: str = "credentials.json", token_path: str = "token.json"):
+    def __init__(
+        self,
+        folder_id: str,
+        credentials_path: str = "credentials.json",
+        token_path: str = "token.json",
+        *,
+        chunk_size: int = DEFAULT_CHUNK_SIZE,
+        chunk_overlap: int = DEFAULT_CHUNK_OVERLAP,
+    ):
         self.folder_id = folder_id
+        self.chunk_size = chunk_size
+        self.chunk_overlap = chunk_overlap
         creds = None
         if os.path.exists(token_path):
             creds = Credentials.from_authorized_user_file(token_path, SCOPES)
@@ -186,7 +201,12 @@ class GoogleDriveMasterLoader:
             try:
                 loaded_docs = load_file(local_path)
                 self._process_docs(loaded_docs, file_meta)
-                docs.extend(loaded_docs)
+                split_docs = split_documents(
+                    loaded_docs,
+                    chunk_size=self.chunk_size,
+                    chunk_overlap=self.chunk_overlap,
+                )
+                docs.extend(split_docs)
             finally:
                 if os.path.exists(local_path):
                     os.remove(local_path)
@@ -205,9 +225,17 @@ def main():
     parser.add_argument("folder_id", help="ID of the Google Drive folder")
     parser.add_argument("--credentials", default="credentials.json", help="Path to OAuth 2.0 credentials JSON")
     parser.add_argument("--token", default="token.json", help="Path to token JSON")
+    parser.add_argument("--chunk-size", type=int, default=DEFAULT_CHUNK_SIZE, help="Chunk size in characters")
+    parser.add_argument("--chunk-overlap", type=int, default=DEFAULT_CHUNK_OVERLAP, help="Chunk overlap in characters")
     args = parser.parse_args()
 
-    loader = GoogleDriveMasterLoader(args.folder_id, credentials_path=args.credentials, token_path=args.token)
+    loader = GoogleDriveMasterLoader(
+        args.folder_id,
+        credentials_path=args.credentials,
+        token_path=args.token,
+        chunk_size=args.chunk_size,
+        chunk_overlap=args.chunk_overlap,
+    )
     documents = loader.load()
 
     print(f"\n✅ Loaded {len(documents)} documents from Google Drive\n")

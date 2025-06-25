@@ -27,7 +27,8 @@ python -m loaders.master_loaders <path_to_file>
 python -m text_splitting <path_to_file> --chunk-size 3000 --chunk-overlap 300
 
 ##To load an entire Google Drive folder
-python -m loaders.google_drive_loader <folder_id> --credentials credentials.json
+python -m loaders.google_drive_loader <folder_id> \
+  --credentials credentials.json --chunk-size 3000 --chunk-overlap 300
 
 # How to run
 
@@ -43,7 +44,9 @@ For Google Drive loader:
 
 You will need `credentials.json` from Google Cloud. The first time you run it, it will open a browser for you to authenticate.
 ### Google Drive
-`python -m loaders.google_drive_loader <folder_id> --credentials <credentials.json path> --token <token.json path>`
+`python -m loaders.google_drive_loader <folder_id> \
+  --credentials <credentials.json path> --token <token.json path> \
+  --chunk-size 3000 --chunk-overlap 300`
 
 
 
