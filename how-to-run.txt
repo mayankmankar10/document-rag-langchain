@@ -50,7 +50,10 @@ You will need `credentials.json` from Google Cloud. The first time you run it, i
 ### Google Drive
 `python -m loaders.google_drive_loader <folder_id> \
   --credentials <credentials.json path> --token <token.json path> \
-  --chunk-size 3000 --chunk-overlap 300`
+  --chunk-size 3000 --chunk-overlap 300 --output-file chunks.md`
+
+Add `--print-chunks` to also print each chunk to the console. Use `--no-split`
+if you want the raw documents without splitting.
 
 
 
