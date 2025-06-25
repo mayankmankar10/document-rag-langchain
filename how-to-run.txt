@@ -24,7 +24,11 @@ python -m loaders.text_loader sampleconf.conf
 python -m loaders.master_loaders <path_to_file>
 
 ##To split a document into chunks
+<<<<<<< ours
 python -m text_splitting <path_to_file> --chunk-size 3000 --chunk-overlap 300
+=======
+python -m text_splitting <path_to_file> --chunk-size 3000 --chunk-overlap 300 --show-all
+>>>>>>> theirs
 
 ##To load an entire Google Drive folder
 python -m loaders.google_drive_loader <folder_id> \
