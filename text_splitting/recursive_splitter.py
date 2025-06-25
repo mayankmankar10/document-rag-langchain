@@ -4,8 +4,8 @@ from typing import List
 from langchain.schema import Document
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
-DEFAULT_CHUNK_SIZE = 3000  # characters, roughly fits OpenAI context
-DEFAULT_CHUNK_OVERLAP = 300
+DEFAULT_CHUNK_SIZE = 1024  # characters, roughly fits OpenAI context
+DEFAULT_CHUNK_OVERLAP = 102
 
 
 def split_documents(
