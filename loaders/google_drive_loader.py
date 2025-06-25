@@ -25,7 +25,24 @@ from text_splitting import (
 SCOPES = ["https://www.googleapis.com/auth/drive"]
 
 class GoogleDriveMasterLoader:
-    """Recursively fetch files from a Google Drive folder and load them."""
+    """Recursively fetch files from a Google Drive folder and load them.
+
+    Parameters
+    ----------
+    folder_id : str
+        Google Drive folder ID to traverse.
+    credentials_path : str, optional
+        Path to OAuth 2.0 credentials JSON, by default ``"credentials.json"``.
+    token_path : str, optional
+        Path to the token JSON file, by default ``"token.json"``.
+    chunk_size : int, optional
+        Desired chunk size when ``split`` is ``True``.
+    chunk_overlap : int, optional
+        Desired chunk overlap when ``split`` is ``True``.
+    split : bool, optional
+        Whether to split loaded documents using :func:`split_documents`,
+        by default ``True``.
+    """
 
     def __init__(
         self,
@@ -35,10 +52,12 @@ class GoogleDriveMasterLoader:
         *,
         chunk_size: int = DEFAULT_CHUNK_SIZE,
         chunk_overlap: int = DEFAULT_CHUNK_OVERLAP,
+        split: bool = True,
     ):
         self.folder_id = folder_id
         self.chunk_size = chunk_size
         self.chunk_overlap = chunk_overlap
+        self.split = split
         creds = None
         if os.path.exists(token_path):
             creds = Credentials.from_authorized_user_file(token_path, SCOPES)
@@ -201,12 +220,13 @@ class GoogleDriveMasterLoader:
             try:
                 loaded_docs = load_file(local_path)
                 self._process_docs(loaded_docs, file_meta)
-                split_docs = split_documents(
-                    loaded_docs,
-                    chunk_size=self.chunk_size,
-                    chunk_overlap=self.chunk_overlap,
-                )
-                docs.extend(split_docs)
+                if self.split:
+                    loaded_docs = split_documents(
+                        loaded_docs,
+                        chunk_size=self.chunk_size,
+                        chunk_overlap=self.chunk_overlap,
+                    )
+                docs.extend(loaded_docs)
             finally:
                 if os.path.exists(local_path):
                     os.remove(local_path)
@@ -223,10 +243,39 @@ def main():
 
     parser = argparse.ArgumentParser(description="Load documents from a Google Drive folder")
     parser.add_argument("folder_id", help="ID of the Google Drive folder")
-    parser.add_argument("--credentials", default="credentials.json", help="Path to OAuth 2.0 credentials JSON")
+    parser.add_argument(
+        "--credentials",
+        default="credentials.json",
+        help="Path to OAuth 2.0 credentials JSON",
+    )
     parser.add_argument("--token", default="token.json", help="Path to token JSON")
-    parser.add_argument("--chunk-size", type=int, default=DEFAULT_CHUNK_SIZE, help="Chunk size in characters")
-    parser.add_argument("--chunk-overlap", type=int, default=DEFAULT_CHUNK_OVERLAP, help="Chunk overlap in characters")
+    parser.add_argument(
+        "--chunk-size",
+        type=int,
+        default=DEFAULT_CHUNK_SIZE,
+        help="Chunk size in characters",
+    )
+    parser.add_argument(
+        "--chunk-overlap",
+        type=int,
+        default=DEFAULT_CHUNK_OVERLAP,
+        help="Chunk overlap in characters",
+    )
+    parser.add_argument(
+        "--output-file",
+        default="output_documents.md",
+        help="Write all chunks to this file",
+    )
+    parser.add_argument(
+        "--print-chunks",
+        action="store_true",
+        help="Print each chunk to stdout",
+    )
+    parser.add_argument(
+        "--no-split",
+        action="store_true",
+        help="Return raw documents without splitting",
+    )
     args = parser.parse_args()
 
     loader = GoogleDriveMasterLoader(
@@ -235,35 +284,37 @@ def main():
         token_path=args.token,
         chunk_size=args.chunk_size,
         chunk_overlap=args.chunk_overlap,
+        split=not args.no_split,
     )
     documents = loader.load()
 
     print(f"\n✅ Loaded {len(documents)} documents from Google Drive\n")
 
-    # Show metadata + content preview
-    # Create Markdown content
     markdown_lines = []
 
     for i, doc in enumerate(documents, start=1):
         markdown_lines.append(f"## 📄 Document {i}\n")
-        
-        # Add metadata
-        markdown_lines.append(f"**Metadata:**\n```json\n{json.dumps(doc.metadata, indent=2)}\n```\n")
-        
-        # Add content preview
-        markdown_lines.append(f"**Content Preview:**")
-        content = doc.page_content.strip()
-        
-        if is_markdown(content):
-            markdown_lines.append(content + "\n")  # Keep as is
-        else:
-            preview = content[:1000] + ("..." if len(content) > 1000 else "")
-            markdown_lines.append(f"```\n{preview}\n```\n")
 
-    # Write to output.md file
-    markdown_path = Path("output_documents.md")
-    markdown_path.write_text("\n".join(markdown_lines), encoding="utf-8")
-    print("📝 Output saved to output_documents.md")
+        markdown_lines.append(
+            f"**Metadata:**\n```json\n{json.dumps(doc.metadata, indent=2)}\n```\n"
+        )
+
+        markdown_lines.append("**Content:**")
+        content = doc.page_content.strip()
+
+        if is_markdown(content):
+            markdown_lines.append(content + "\n")
+        else:
+            markdown_lines.append(f"```\n{content}\n```\n")
+
+        if args.print_chunks:
+            print("---")
+            print(json.dumps(doc.metadata, indent=2))
+            print(content)
+
+    output_path = Path(args.output_file)
+    output_path.write_text("\n".join(markdown_lines), encoding="utf-8")
+    print(f"📝 Output saved to {output_path}")
 
 
 if __name__ == "__main__":

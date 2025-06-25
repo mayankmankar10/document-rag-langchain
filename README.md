@@ -3,7 +3,8 @@
 This repository contains a collection of loaders and utilities built on top of [LangChain](https://python.langchain.com). It includes example loaders for various document types and a simple vision tool. A new `text_splitting` module demonstrates how to use LangChain's `RecursiveCharacterTextSplitter` to prepare documents for embedding.
 =======
 
-The Google Drive loader now supports automatic text splitting, ensuring all loaded documents are chunked consistently before embedding.
+The Google Drive loader can fetch an entire folder and optionally split each document into chunks. Use `--no-split` to disable splitting.
+Specify `--output-file` to write all chunks to a Markdown file and `--print-chunks` to also display them on the console.
 
 ## Text Splitting
 
