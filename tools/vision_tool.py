@@ -7,13 +7,19 @@ from dotenv import load_dotenv
 load_dotenv()
 
 VISION_PROMPT = (
-    "You are an expert visual analyst AI. Carefully examine the image and provide the following:\n"
-    "1. A detailed description of the visual content.\n"
-    "2. Identify and extract any tables (include headers and rows as structured text).\n"
-    "3. Identify any charts or graphs and describe what they represent (include axes, labels, trends, and key insights).\n"
-    "4. Identify and explain any flowcharts or process diagrams (step-by-step logic).\n"
-    "5. Summarize all key takeaways, insights, or conclusions derived from the image content.\n"
-    "Ensure all output is cleanly structured and suitable for saving into a document chunk for later reference or semantic retrieval."
+    "Analyze this image thoroughly and provide a detailed explanation in plain, paragraph-style text only — no lists, no tables.\n\n"
+    "Your explanation should describe everything visible in the graphic, including:\n\n"
+    "All identifiable visual elements such as databases, APIs, services, users, connectors, containers, data stores, people, objects, icons, text, symbols, shapes, environments, or abstract patterns.\n\n"
+    "If applicable, describe the technical components (e.g., databases, APIs, services, containers) or informational structures (e.g., timelines, process flows, hierarchies, data layers).\n\n"
+    "Clearly explain any flow of information, interactions, sequences, or directional cues shown by arrows, lines, or visual transitions.\n\n"
+    "Describe any layout structure or visual hierarchy, such as zones, sections, columns, or tiers — and how these parts relate to each other.\n\n"
+    "Point out any color-coded areas, icons, labels, or emphasis through size, boldness, or positioning — and interpret their purpose or message.\n\n"
+    "Convey the overall purpose or meaning of the image — whether it's to inform, instruct, explain, advertise, narrate, or summarize.\n\n"
+    "If there are charts, tables, or graphs — describe what they represent, including axes, trends, patterns, and conclusions.\n\n"
+    "If there are unclear or unlabeled elements, try to infer their possible meaning based on context or common visual conventions.\n\n"
+    "Avoid technical jargon unless the image itself contains it. Use natural, descriptive language to ensure clarity and accuracy.\n"
+    "Your explanation should read like a thorough walkthrough — as if you’re describing the entire image to someone who can’t see it but needs to fully understand it.\n"
+    "Write as much as necessary to cover every meaningful aspect of the image."
 )
 
 def analyze_images_with_vision_model(images: List[Dict], prompt: str = VISION_PROMPT) -> List[Document]:
