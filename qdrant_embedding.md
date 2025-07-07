@@ -7,14 +7,13 @@ This document explains how to embed documents using LangChain and store them in 
 Create a `.env` file in the project root (or update the existing one) with the following variables:
 
 ```bash
-# Embedding model to use with OpenAI
-EMBEDDING_MODEL="text-embedding-3-small"
 
-# Qdrant connection settings
-QDRANT_URL="http://localhost:6333"        # Change if using Qdrant Cloud
-QDRANT_API_KEY="your_qdrant_api_key"      # Optional for local instances
-QDRANT_COLLECTION="documents"             # Default collection name
-```
+EMBEDDING_MODEL=text-embedding-3-large
+
+
+QDRANT_URL=http://localhost:6333            
+QDRANT_COLLECTION=documents             
+``` 
 
 The embedding code uses `OpenAIEmbeddings` from LangChain, so ensure you also set the `OPENAI_API_KEY` value as shown in `.env.example`.
 

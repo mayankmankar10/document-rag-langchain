@@ -36,3 +36,5 @@ google-auth-oauthlib==1.2.2
 #vector db and embeddings
 langchain-qdrant==0.2.0
 langchain-openai==0.3.25
+
+qdrant-client==1.14.3
