@@ -1,0 +1,797 @@
+
+================================================================================
+Query: Summarize the layput parser community platform
+Top 5 reranked documents:
+
+Document 1:
+Content: 14 Z. Shen et al.
+6 Conclusion
+LayoutParserprovidesacomprehensivetoolkitfordeeplearning-baseddocument
+image analysis. The off-the-shelf library is easy to install, and can be used to
+build flexible and accurate pipelines for processing documents with complicated
+structures.Italsosupportshigh-levelcustomizationandenableseasylabelingand
+training of DL models on unique document image datasets. The LayoutParser
+community platform facilitates sharing DL models and DIA pipelines, inviting
+discussionandpromotingcodereproducibilityandreusability.TheLayoutParser
+team is committed to keeping the library updated continuously and bringing
+the most recent advances in DL-based DIA, such as multi-modal document
+modeling [37, 36, 9] (an upcoming priority), to a diverse audience of end-users.
+Acknowledgements We thank the anonymous reviewers for their comments
+and suggestions. This project is supported in part by NSF Grant OIA-2033558
+and funding from the Harvard Data Science Initiative and Harvard Catalyst.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmp19vvs80y.pdf', 'page': 13, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '0f9e900d-027d-4cc5-a7cc-2c4334e2fa70', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: Beyond DL models, LayoutParser also promotes the sharing of entire doc-
+ument digitization pipelines. For example, sometimes the pipeline requires the
+combinationofmultipleDLmodelstoachievebetteraccuracy.Currently,pipelines
+are mainly described in academic papers and implementations are often not pub-
+licly available. To this end, the LayoutParser community platform also enables
+the sharing of layout pipelines to promote the discussion and reuse of techniques.
+For each shared pipeline, it has a dedicated project page, with links to the source
+code, documentation, and an outline of the approaches. A discussion panel is
+provided for exchanging ideas. Combined with the core LayoutParser library,
+users can easily build reusable components based on the shared pipelines and
+apply them to solve their unique problems.
+5 Use Cases
+Thecoreobjectiveof LayoutParseristomakeiteasiertocreatebothlarge-scale
+andlight-weightdocumentdigitizationpipelines.Large-scaledocumentprocessing
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmp19vvs80y.pdf', 'page': 9, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '5337a662-b043-45a2-a50b-d271084f10ab', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: developmentindisciplineslikenaturallanguageprocessingandcomputer
+vision, none of them are optimized for challenges in the domain of DIA.
+This represents a major gap in the existing toolkit, as DIA is central to
+academicresearchacross awiderangeof disciplinesinthesocialsciences
+and humanities. This paper introduces LayoutParser, an open-source
+library for streamlining the usage of DL in DIA research and applica-
+tions. The core LayoutParser library comes with a set of simple and
+intuitiveinterfacesforapplyingandcustomizingDLmodelsforlayoutde-
+tection,characterrecognition,andmanyotherdocumentprocessingtasks.
+To promote extensibility, LayoutParser also incorporates a community
+platform for sharing both pre-trained models and full document digiti-
+zation pipelines. We demonstrate that LayoutParser is helpful for both
+lightweight and large-scale digitization pipelines in real-word use cases.
+The library is publicly available at https://layout-parser.github.io.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmp19vvs80y.pdf', 'page': 0, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '3032bb29-b270-4982-a8ac-ec1ac5c03ff7', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: 4 Z. Shen et al.
+Model Customization Document Images Community Platform
+Efficient Data Annotation DIA Model Hub
+Customized Model Training Layout Detection Models DIA Pipeline Sharing
+OCR Module Layout Data Structure Storage & Visualization
+The Core LayoutParser Library
+Fig.1: The overall architecture of LayoutParser. For an input document image,
+the core LayoutParser library provides a set of off-the-shelf tools for layout
+detection, OCR, visualization, and storage, backed by a carefully designed layout
+data structure. LayoutParser also supports high level customization via efficient
+layout annotation and model training functions. These improve model accuracy
+on the target samples. The community platform enables the easy sharing of DIA
+modelsandwholedigitizationpipelinestopromotereusabilityandreproducibility.
+A collection of detailed documentation, tutorials and exemplar projects make
+LayoutParser easy to learn and use.
+AllenNLP [8] and transformers [34] have provided the community with complete
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmp19vvs80y.pdf', 'page': 3, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '6ed18f5f-cd3e-4c2b-888b-823d0c59c1c2', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: Further along is the "Community Platform" section, which emphasizes collaborative elements of the system. It mentions the existence of a Data Model Hub and Data Pipeline Sharing functionalities, indicating a supportive infrastructure for users to share models and pipelines, ultimately promoting collaboration and resource sharing among users.
+
+Around the edges of the visual are texts that provide deeper explanations of the functions of LayoutParser. For instance, it mentions that the library includes a set of off-the-shelf tools for layout detection, OCR, visualization, and storage, all backed by a well-designed data structure. The description implies a high degree of customization and integration with model training functions that are likely pivotal for users looking to improve model accuracy on their specific datasets.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1DDXj9bYc6rwNUqIju6lKzKT_YW5ovmnM/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmp19vvs80y_20250704_150937_1.png', '_id': '2b475cee-cd60-4082-8291-743c7d7f2d5f', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+[OpenAI completion failed]
+
+================================================================================
+Query: Summarize the layput parser community platform
+Top 5 reranked documents:
+
+Document 1:
+Content: 14 Z. Shen et al.
+6 Conclusion
+LayoutParserprovidesacomprehensivetoolkitfordeeplearning-baseddocument
+image analysis. The off-the-shelf library is easy to install, and can be used to
+build flexible and accurate pipelines for processing documents with complicated
+structures.Italsosupportshigh-levelcustomizationandenableseasylabelingand
+training of DL models on unique document image datasets. The LayoutParser
+community platform facilitates sharing DL models and DIA pipelines, inviting
+discussionandpromotingcodereproducibilityandreusability.TheLayoutParser
+team is committed to keeping the library updated continuously and bringing
+the most recent advances in DL-based DIA, such as multi-modal document
+modeling [37, 36, 9] (an upcoming priority), to a diverse audience of end-users.
+Acknowledgements We thank the anonymous reviewers for their comments
+and suggestions. This project is supported in part by NSF Grant OIA-2033558
+and funding from the Harvard Data Science Initiative and Harvard Catalyst.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmp19vvs80y.pdf', 'page': 13, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '0f9e900d-027d-4cc5-a7cc-2c4334e2fa70', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: Beyond DL models, LayoutParser also promotes the sharing of entire doc-
+ument digitization pipelines. For example, sometimes the pipeline requires the
+combinationofmultipleDLmodelstoachievebetteraccuracy.Currently,pipelines
+are mainly described in academic papers and implementations are often not pub-
+licly available. To this end, the LayoutParser community platform also enables
+the sharing of layout pipelines to promote the discussion and reuse of techniques.
+For each shared pipeline, it has a dedicated project page, with links to the source
+code, documentation, and an outline of the approaches. A discussion panel is
+provided for exchanging ideas. Combined with the core LayoutParser library,
+users can easily build reusable components based on the shared pipelines and
+apply them to solve their unique problems.
+5 Use Cases
+Thecoreobjectiveof LayoutParseristomakeiteasiertocreatebothlarge-scale
+andlight-weightdocumentdigitizationpipelines.Large-scaledocumentprocessing
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmp19vvs80y.pdf', 'page': 9, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '5337a662-b043-45a2-a50b-d271084f10ab', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: developmentindisciplineslikenaturallanguageprocessingandcomputer
+vision, none of them are optimized for challenges in the domain of DIA.
+This represents a major gap in the existing toolkit, as DIA is central to
+academicresearchacross awiderangeof disciplinesinthesocialsciences
+and humanities. This paper introduces LayoutParser, an open-source
+library for streamlining the usage of DL in DIA research and applica-
+tions. The core LayoutParser library comes with a set of simple and
+intuitiveinterfacesforapplyingandcustomizingDLmodelsforlayoutde-
+tection,characterrecognition,andmanyotherdocumentprocessingtasks.
+To promote extensibility, LayoutParser also incorporates a community
+platform for sharing both pre-trained models and full document digiti-
+zation pipelines. We demonstrate that LayoutParser is helpful for both
+lightweight and large-scale digitization pipelines in real-word use cases.
+The library is publicly available at https://layout-parser.github.io.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmp19vvs80y.pdf', 'page': 0, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '3032bb29-b270-4982-a8ac-ec1ac5c03ff7', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: 4 Z. Shen et al.
+Model Customization Document Images Community Platform
+Efficient Data Annotation DIA Model Hub
+Customized Model Training Layout Detection Models DIA Pipeline Sharing
+OCR Module Layout Data Structure Storage & Visualization
+The Core LayoutParser Library
+Fig.1: The overall architecture of LayoutParser. For an input document image,
+the core LayoutParser library provides a set of off-the-shelf tools for layout
+detection, OCR, visualization, and storage, backed by a carefully designed layout
+data structure. LayoutParser also supports high level customization via efficient
+layout annotation and model training functions. These improve model accuracy
+on the target samples. The community platform enables the easy sharing of DIA
+modelsandwholedigitizationpipelinestopromotereusabilityandreproducibility.
+A collection of detailed documentation, tutorials and exemplar projects make
+LayoutParser easy to learn and use.
+AllenNLP [8] and transformers [34] have provided the community with complete
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmp19vvs80y.pdf', 'page': 3, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '6ed18f5f-cd3e-4c2b-888b-823d0c59c1c2', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: Further along is the "Community Platform" section, which emphasizes collaborative elements of the system. It mentions the existence of a Data Model Hub and Data Pipeline Sharing functionalities, indicating a supportive infrastructure for users to share models and pipelines, ultimately promoting collaboration and resource sharing among users.
+
+Around the edges of the visual are texts that provide deeper explanations of the functions of LayoutParser. For instance, it mentions that the library includes a set of off-the-shelf tools for layout detection, OCR, visualization, and storage, all backed by a well-designed data structure. The description implies a high degree of customization and integration with model training functions that are likely pivotal for users looking to improve model accuracy on their specific datasets.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1DDXj9bYc6rwNUqIju6lKzKT_YW5ovmnM/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmp19vvs80y_20250704_150937_1.png', '_id': '2b475cee-cd60-4082-8291-743c7d7f2d5f', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+[OpenAI completion failed]
+
+================================================================================
+Query: Summarize the layput parser community platform
+Top 5 reranked documents:
+
+Document 1:
+Content: 14 Z. Shen et al.
+6 Conclusion
+LayoutParserprovidesacomprehensivetoolkitfordeeplearning-baseddocument
+image analysis. The off-the-shelf library is easy to install, and can be used to
+build flexible and accurate pipelines for processing documents with complicated
+structures.Italsosupportshigh-levelcustomizationandenableseasylabelingand
+training of DL models on unique document image datasets. The LayoutParser
+community platform facilitates sharing DL models and DIA pipelines, inviting
+discussionandpromotingcodereproducibilityandreusability.TheLayoutParser
+team is committed to keeping the library updated continuously and bringing
+the most recent advances in DL-based DIA, such as multi-modal document
+modeling [37, 36, 9] (an upcoming priority), to a diverse audience of end-users.
+Acknowledgements We thank the anonymous reviewers for their comments
+and suggestions. This project is supported in part by NSF Grant OIA-2033558
+and funding from the Harvard Data Science Initiative and Harvard Catalyst.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmp19vvs80y.pdf', 'page': 13, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '0f9e900d-027d-4cc5-a7cc-2c4334e2fa70', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: Beyond DL models, LayoutParser also promotes the sharing of entire doc-
+ument digitization pipelines. For example, sometimes the pipeline requires the
+combinationofmultipleDLmodelstoachievebetteraccuracy.Currently,pipelines
+are mainly described in academic papers and implementations are often not pub-
+licly available. To this end, the LayoutParser community platform also enables
+the sharing of layout pipelines to promote the discussion and reuse of techniques.
+For each shared pipeline, it has a dedicated project page, with links to the source
+code, documentation, and an outline of the approaches. A discussion panel is
+provided for exchanging ideas. Combined with the core LayoutParser library,
+users can easily build reusable components based on the shared pipelines and
+apply them to solve their unique problems.
+5 Use Cases
+Thecoreobjectiveof LayoutParseristomakeiteasiertocreatebothlarge-scale
+andlight-weightdocumentdigitizationpipelines.Large-scaledocumentprocessing
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmp19vvs80y.pdf', 'page': 9, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '5337a662-b043-45a2-a50b-d271084f10ab', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: developmentindisciplineslikenaturallanguageprocessingandcomputer
+vision, none of them are optimized for challenges in the domain of DIA.
+This represents a major gap in the existing toolkit, as DIA is central to
+academicresearchacross awiderangeof disciplinesinthesocialsciences
+and humanities. This paper introduces LayoutParser, an open-source
+library for streamlining the usage of DL in DIA research and applica-
+tions. The core LayoutParser library comes with a set of simple and
+intuitiveinterfacesforapplyingandcustomizingDLmodelsforlayoutde-
+tection,characterrecognition,andmanyotherdocumentprocessingtasks.
+To promote extensibility, LayoutParser also incorporates a community
+platform for sharing both pre-trained models and full document digiti-
+zation pipelines. We demonstrate that LayoutParser is helpful for both
+lightweight and large-scale digitization pipelines in real-word use cases.
+The library is publicly available at https://layout-parser.github.io.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmp19vvs80y.pdf', 'page': 0, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '3032bb29-b270-4982-a8ac-ec1ac5c03ff7', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: 4 Z. Shen et al.
+Model Customization Document Images Community Platform
+Efficient Data Annotation DIA Model Hub
+Customized Model Training Layout Detection Models DIA Pipeline Sharing
+OCR Module Layout Data Structure Storage & Visualization
+The Core LayoutParser Library
+Fig.1: The overall architecture of LayoutParser. For an input document image,
+the core LayoutParser library provides a set of off-the-shelf tools for layout
+detection, OCR, visualization, and storage, backed by a carefully designed layout
+data structure. LayoutParser also supports high level customization via efficient
+layout annotation and model training functions. These improve model accuracy
+on the target samples. The community platform enables the easy sharing of DIA
+modelsandwholedigitizationpipelinestopromotereusabilityandreproducibility.
+A collection of detailed documentation, tutorials and exemplar projects make
+LayoutParser easy to learn and use.
+AllenNLP [8] and transformers [34] have provided the community with complete
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmp19vvs80y.pdf', 'page': 3, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '6ed18f5f-cd3e-4c2b-888b-823d0c59c1c2', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: Further along is the "Community Platform" section, which emphasizes collaborative elements of the system. It mentions the existence of a Data Model Hub and Data Pipeline Sharing functionalities, indicating a supportive infrastructure for users to share models and pipelines, ultimately promoting collaboration and resource sharing among users.
+
+Around the edges of the visual are texts that provide deeper explanations of the functions of LayoutParser. For instance, it mentions that the library includes a set of off-the-shelf tools for layout detection, OCR, visualization, and storage, all backed by a well-designed data structure. The description implies a high degree of customization and integration with model training functions that are likely pivotal for users looking to improve model accuracy on their specific datasets.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1DDXj9bYc6rwNUqIju6lKzKT_YW5ovmnM/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmp19vvs80y_20250704_150937_1.png', '_id': '2b475cee-cd60-4082-8291-743c7d7f2d5f', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+The LayoutParser community platform is designed to facilitate collaboration and resource sharing among users involved in document image analysis (DIA). It enables users to share both pre-trained deep learning models and entire document digitization pipelines. Each shared pipeline has a dedicated project page that includes links to the source code, documentation, and an outline of the approaches used. The platform also features a discussion panel for exchanging ideas and promoting dialogue among users. This setup encourages the reuse and reproducibility of techniques, allowing users to build reusable components based on shared pipelines and apply them to their unique problems. Overall, the community platform supports the sharing of resources and knowledge, enhancing the collective capability to tackle complex document processing tasks.
+
+================================================================================
+Query: Why document overload is slowing down your business
+Top 5 reranked documents:
+
+Document 1:
+Content: Why Document Overload is Slowing Down Your Business
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '96c39c9c-7ba4-4c37-85cb-5b509bb7f1a9', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: Document Chaos
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '3be273ed-3740-4ca2-a58c-e539883c60d1', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Business Impact
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': 'c6ddfb04-6054-4ce6-b2ac-bf82ce5e47d6', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: Business teams are buried in documents. The tools aren’t helping. The risks are growing.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '4d5ce26b-f3c9-4731-bf61-94575fea3e85', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: Enterprises struggle with thousands of unstructured documents across formats and versions.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '5f7f6e3c-e7f3-4ae3-8e9c-446fec9620fc', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+Document overload is slowing down your business because it creates chaos and inefficiencies. Business teams are overwhelmed by the sheer volume of unstructured documents in various formats and versions, making it difficult to find, manage, and utilize the information effectively. The tools currently in use are not adequately addressing these challenges, leading to increased risks and reduced productivity. This overload hampers decision-making, slows down processes, and can lead to errors, ultimately impacting the overall performance and agility of the business.
+
+================================================================================
+Query: What is our approach from chaos to clarity
+Top 5 reranked documents:
+
+Document 1:
+Content: Our Approach: From Chaos to Clarity
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 3, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '711418f4-3cce-4e81-b5cf-5d30d03a7e84', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: Arrows point to the right through the three sections, implying a flow or transformation between each part, culminating in a cohesive structure represented in the layout. The use of colors differentiates the sections, with soft pastel hues used to categorize elements—yellow for "Coordinate," blue for "textblock," and pink for "layout." This color coding likely aids in visual clarity and organization.
+
+Overall, the image serves a didactic purpose, likely aimed at educating viewers on how to define, combine, and manipulate geometric and textual elements within a given space. It effectively communicates a layered system of organization for visual elements, emphasizing the relationships between coordinates, text
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1L1SwzkUVSAYRmjHwW-hbQkwa3AJm1VIK/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmp19vvs80y_20250704_150937_0.png', '_id': '9d314012-9d6d-4373-af2b-0ad368afbf27', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: From this point, the processed data is stored in another S3 bucket labeled "processed," reflecting a clear separation between raw and processed files. The final action in the flowchart shows the transition from the processed bucket to triggering an "Embedding Pipeline," which suggests a subsequent step in data analysis or machine learning involving the organized chunks of text.
+
+Throughout the visual, distinct colors and shapes serve to delineate different types of actions. The light blue boxes indicate routine processing tasks, while the yellow highlights important variations or decisions in the workflow. The overall layout is linear, guiding the viewer's eye from top to bottom, emphasizing the chronological flow of document processing.
+Metadata: {'source': 'https://drive.google.com/file/d/1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ/view?usp=drive_link', 'file_type': 'raw_image', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1IH-Fogqzw_0xTlYPxlgJQwjiv6aG3A0d/view?usp=drive_link', 'image_index': 0, 'image_extension': 'png', 'image_format': 'png', 'image_mode': 'RGBA', 'image_width': 1982, 'image_height': 1272, 'aspect_ratio': 1.56, 'file_size': 176287, 'created_at': '2025-07-04T15:06:24.516390', 'modified_at': '2025-07-04T15:06:24.517391', 'drive_file_id': '1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ', 'drive_file_name': 'sampleimage.png', 'image_file_name': 'tmprm8ogzjt.png', '_id': '91c74ad9-12cd-4a64-8e69-8d777c8fd109', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: We Deploy
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 8, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': 'ed798d0f-0ebd-4dae-bbeb-a70f3e889ad6', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: The design also incorporates specific icons that symbolize the functions described, enhancing the understanding of how each component operates. The use of directional cues, such as the bridge-like formation, illustrates a flow of information that moves from challenges—represented by data silos—to solutions that are fostered by AI. The overall composition effectively conveys the message that integrating AI into knowledge management not only makes previously inaccessible information searchable but also augments human talent and ensures compliance with regulations.
+
+In summary, the image succinctly encapsulates the idea of using AI to navigate the complexities of managing knowledge assets, promoting the themes of accessibility, enhancement, and compliance in an organized and visually engaging manner.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1UsFf3ask6FnoFFfmexkgsBkzaIMzC1tU/view?usp=drive_link', 'image_index': 2, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmp4f53jszk_slide10_20250704_150644_2.png', '_id': '87d2d746-b559-4ec1-a6e6-c26ddec21cbd', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+Our approach from chaos to clarity involves a structured transformation process that is visually represented through a flow of sections. This process uses color coding with soft pastel hues—yellow for "Coordinate," blue for "textblock," and pink for "layout"—to differentiate and organize elements. The approach emphasizes defining, combining, and manipulating geometric and textual elements within a space to create a cohesive structure. It involves a system of organization for visual elements, highlighting the relationships between coordinates and text.
+
+The process includes storing processed data in a separate S3 bucket labeled "processed," which reflects a clear separation from raw data. This leads to triggering an "Embedding Pipeline," indicating a step in data analysis or machine learning. The visual layout is linear, guiding the viewer from top to bottom, emphasizing the chronological flow of document processing.
+
+Overall, the approach integrates AI into knowledge management to make information accessible, enhance human talent, and ensure compliance with regulations, effectively navigating the complexities of managing knowledge assets.
+
+================================================================================
+Query: Summarize the layput parser community platform in sample.pptx
+Top 5 reranked documents:
+
+Document 1:
+Content: The left side of the image introduces a code snippet which is a practical example of how to use the LayoutParser library in Python. This code segment follows a simple structure, showcasing how users can load an image, initiate a model, and perform detection with minimal lines. This highlights the user-friendly nature of the library, making it accessible even for those with relatively basic coding knowledge.
+
+Color-coding and visual emphasis are employed throughout the diagram, guiding the viewer's eye to critical elements and distinguishing between different parts of the system. The structural layout of the overall image follows a clear hierarchy, starting from the document images at the top, leading through annotation and training, and culminating in collaboration and sharing features. 
+
+Ultimately, the image serves to inform
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1DDXj9bYc6rwNUqIju6lKzKT_YW5ovmnM/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmp19vvs80y_20250704_150937_1.png', '_id': '5c785558-5818-464a-81c1-ec27ce0d716e', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: The image presents a structured visual representation of a system called LayoutParser, particularly focusing on its architecture and functionality related to document image processing. 
+
+At the center of the visual is a diagram showcasing different components of the LayoutParser library, illustrated in a flowchart-like style. The diagram has three main sections that are seemingly interconnected: "Document Images," "Efficient Data Annotation," and "Community Platform." Each of these sections is represented by labeled boxes that help in conveying specific aspects of the LayoutParser system.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1DDXj9bYc6rwNUqIju6lKzKT_YW5ovmnM/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmp19vvs80y_20250704_150937_1.png', '_id': 'cdb442b3-e9ce-4805-bb92-a51382c9f941', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: 14 Z. Shen et al.
+6 Conclusion
+LayoutParserprovidesacomprehensivetoolkitfordeeplearning-baseddocument
+image analysis. The off-the-shelf library is easy to install, and can be used to
+build flexible and accurate pipelines for processing documents with complicated
+structures.Italsosupportshigh-levelcustomizationandenableseasylabelingand
+training of DL models on unique document image datasets. The LayoutParser
+community platform facilitates sharing DL models and DIA pipelines, inviting
+discussionandpromotingcodereproducibilityandreusability.TheLayoutParser
+team is committed to keeping the library updated continuously and bringing
+the most recent advances in DL-based DIA, such as multi-modal document
+modeling [37, 36, 9] (an upcoming priority), to a diverse audience of end-users.
+Acknowledgements We thank the anonymous reviewers for their comments
+and suggestions. This project is supported in part by NSF Grant OIA-2033558
+and funding from the Harvard Data Science Initiative and Harvard Catalyst.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmp19vvs80y.pdf', 'page': 13, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '0f9e900d-027d-4cc5-a7cc-2c4334e2fa70', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: 4 Z. Shen et al.
+Model Customization Document Images Community Platform
+Efficient Data Annotation DIA Model Hub
+Customized Model Training Layout Detection Models DIA Pipeline Sharing
+OCR Module Layout Data Structure Storage & Visualization
+The Core LayoutParser Library
+Fig.1: The overall architecture of LayoutParser. For an input document image,
+the core LayoutParser library provides a set of off-the-shelf tools for layout
+detection, OCR, visualization, and storage, backed by a carefully designed layout
+data structure. LayoutParser also supports high level customization via efficient
+layout annotation and model training functions. These improve model accuracy
+on the target samples. The community platform enables the easy sharing of DIA
+modelsandwholedigitizationpipelinestopromotereusabilityandreproducibility.
+A collection of detailed documentation, tutorials and exemplar projects make
+LayoutParser easy to learn and use.
+AllenNLP [8] and transformers [34] have provided the community with complete
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmp19vvs80y.pdf', 'page': 3, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '6ed18f5f-cd3e-4c2b-888b-823d0c59c1c2', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: Beyond DL models, LayoutParser also promotes the sharing of entire doc-
+ument digitization pipelines. For example, sometimes the pipeline requires the
+combinationofmultipleDLmodelstoachievebetteraccuracy.Currently,pipelines
+are mainly described in academic papers and implementations are often not pub-
+licly available. To this end, the LayoutParser community platform also enables
+the sharing of layout pipelines to promote the discussion and reuse of techniques.
+For each shared pipeline, it has a dedicated project page, with links to the source
+code, documentation, and an outline of the approaches. A discussion panel is
+provided for exchanging ideas. Combined with the core LayoutParser library,
+users can easily build reusable components based on the shared pipelines and
+apply them to solve their unique problems.
+5 Use Cases
+Thecoreobjectiveof LayoutParseristomakeiteasiertocreatebothlarge-scale
+andlight-weightdocumentdigitizationpipelines.Large-scaledocumentprocessing
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmp19vvs80y.pdf', 'page': 9, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '5337a662-b043-45a2-a50b-d271084f10ab', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+The LayoutParser community platform is designed to facilitate the sharing and collaboration of document image analysis (DIA) models and pipelines. It enables users to share entire document digitization pipelines, which may involve the combination of multiple deep learning models to achieve better accuracy. Each shared pipeline has a dedicated project page that includes links to the source code, documentation, and an outline of the approaches used. The platform also provides a discussion panel for users to exchange ideas and promote the reuse and reproducibility of techniques. By leveraging the core LayoutParser library, users can build reusable components based on shared pipelines to address their unique document processing challenges.
+
+================================================================================
+Query: Why document overload is slowing down the bussiness in sameple.pptx
+Top 5 reranked documents:
+
+Document 1:
+Content: Why Document Overload is Slowing Down Your Business
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '96c39c9c-7ba4-4c37-85cb-5b509bb7f1a9', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: Document Chaos
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '3be273ed-3740-4ca2-a58c-e539883c60d1', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Documents are no longer just records. They’re decisions waiting to be unlocked
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_title', 'slide_number': 11, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '15874fc9-4835-4599-b3c8-d7ed07e572bb', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: The lighting in the image appears bright, illuminating the subject well, enhancing the overall atmosphere of urgency and strain. The contrast between the organized clothing of the man and the disorderly paperwork emphasizes the conflict between his professional demeanor and the messy reality of his workload.
+
+The feeling of the image is one of overwhelm, likely evoking empathy from viewers who can relate to the stresses associated with work pressures or deadlines. It communicates a narrative of frustration in the face of responsibilities, making it resonant for many in similar situations. The visual elements — the man's expression, body language, and the clutter of documents — work together to create a powerful and relatable message about the challenges of managing work-related stress.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/14lvlwsrg_WVosW7Zw4_FlXiOoHLYt5O7/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmp4f53jszk_slide2_20250704_150644_3.png', '_id': '27ef7cd8-cbda-4372-bcb7-78a9692af925', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: Business teams are buried in documents. The tools aren’t helping. The risks are growing.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '4d5ce26b-f3c9-4731-bf61-94575fea3e85', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+Document overload is slowing down the business in "sample.pptx" because it creates a chaotic environment where important decisions are buried within a mass of paperwork. This chaos leads to inefficiencies, as employees spend excessive time searching for information instead of making decisions and taking action. The overwhelming volume of documents can also increase stress and frustration among team members, further reducing productivity. Additionally, inadequate tools for managing documents contribute to the problem, as they fail to streamline the process or mitigate the risks associated with mismanaged information. Overall, document overload hampers the ability of business teams to operate effectively and respond swiftly to challenges.
+
+================================================================================
+Query: Why document overload is slowing down the bussiness in sameple.pptx
+Top 5 reranked documents:
+
+Document 1:
+Content: Why Document Overload is Slowing Down Your Business
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '96c39c9c-7ba4-4c37-85cb-5b509bb7f1a9', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: Document Chaos
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '3be273ed-3740-4ca2-a58c-e539883c60d1', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Documents are no longer just records. They’re decisions waiting to be unlocked
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_title', 'slide_number': 11, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '15874fc9-4835-4599-b3c8-d7ed07e572bb', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: The lighting in the image appears bright, illuminating the subject well, enhancing the overall atmosphere of urgency and strain. The contrast between the organized clothing of the man and the disorderly paperwork emphasizes the conflict between his professional demeanor and the messy reality of his workload.
+
+The feeling of the image is one of overwhelm, likely evoking empathy from viewers who can relate to the stresses associated with work pressures or deadlines. It communicates a narrative of frustration in the face of responsibilities, making it resonant for many in similar situations. The visual elements — the man's expression, body language, and the clutter of documents — work together to create a powerful and relatable message about the challenges of managing work-related stress.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/14lvlwsrg_WVosW7Zw4_FlXiOoHLYt5O7/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmp4f53jszk_slide2_20250704_150644_3.png', '_id': '27ef7cd8-cbda-4372-bcb7-78a9692af925', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: Business teams are buried in documents. The tools aren’t helping. The risks are growing.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '4d5ce26b-f3c9-4731-bf61-94575fea3e85', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+Document overload is slowing down businesses for several reasons:
+
+1. **Inefficiency**: When teams are overwhelmed with excessive paperwork, it becomes difficult to locate important documents quickly. This inefficiency can lead to delays in decision-making and project completion.
+
+2. **Increased Stress**: The chaos of managing a large volume of documents can create a stressful work environment. Employees may feel overwhelmed, which can affect their productivity and overall job satisfaction.
+
+3. **Poor Decision-Making**: With so many documents to sift through, critical information may be overlooked, leading to poor decisions. Important insights that could drive business success are often buried under piles of paperwork.
+
+4. **Communication Breakdown**: Document overload can hinder effective communication within teams. When everyone is focused on managing their own documents, collaboration may suffer, resulting in misunderstandings and misalignment on projects.
+
+5. **Risk of Errors**: The more documents there are to manage, the higher the likelihood of errors. Misfiled documents or incorrect data can lead to costly mistakes that impact the business's bottom line.
+
+6. **Resource Drain**: Time spent managing documents is time not spent on strategic activities. This diversion of resources can slow down innovation and growth, as teams are bogged down by administrative tasks.
+
+In summary, document overload creates a cycle of inefficiency, stress, and risk that ultimately hinders business performance and growth.
+
+================================================================================
+Query: Why Document Overload is Slowing Down Your Business in sample.pptx
+Top 3 reranked documents:
+
+Document 1:
+Content: Why Document Overload is Slowing Down Your Business
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '96c39c9c-7ba4-4c37-85cb-5b509bb7f1a9', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: Document Chaos
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '3be273ed-3740-4ca2-a58c-e539883c60d1', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Enterprises struggle with thousands of unstructured documents across formats and versions.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '5f7f6e3c-e7f3-4ae3-8e9c-446fec9620fc', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+Document overload is slowing down your business due to the following reasons:
+
+1. **Inefficiency**: With thousands of unstructured documents in various formats and versions, employees spend excessive time searching for the right information, leading to delays in decision-making and project execution.
+
+2. **Increased Errors**: The presence of multiple versions of documents can lead to confusion and mistakes, as employees may use outdated or incorrect information, resulting in costly errors.
+
+3. **Poor Collaboration**: Document chaos hampers effective collaboration among teams. When documents are not organized or easily accessible, it becomes challenging for team members to work together efficiently.
+
+4. **Compliance Risks**: Managing a large volume of unstructured documents increases the risk of non-compliance with regulations, as it becomes difficult to track and manage necessary documentation.
+
+5. **Resource Drain**: The time and resources spent on managing document overload could be better utilized for core business activities, thereby impacting overall productivity and profitability.
+
+By addressing document overload, businesses can streamline operations, enhance collaboration, and improve overall efficiency.
+
+================================================================================
+Query: Why Document Overload is Slowing Down Your Business in sample.pptx
+Top 15 reranked documents:
+
+Document 1:
+Content: Why Document Overload is Slowing Down Your Business
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '96c39c9c-7ba4-4c37-85cb-5b509bb7f1a9', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: Document Chaos
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '3be273ed-3740-4ca2-a58c-e539883c60d1', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Enterprises struggle with thousands of unstructured documents across formats and versions.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '5f7f6e3c-e7f3-4ae3-8e9c-446fec9620fc', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: Documents are no longer just records. They’re decisions waiting to be unlocked
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_title', 'slide_number': 11, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '15874fc9-4835-4599-b3c8-d7ed07e572bb', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: Business Impact
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': 'c6ddfb04-6054-4ce6-b2ac-bf82ce5e47d6', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 6:
+Content: What Business Users Gain
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 4, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': 'a351cfdd-48ed-4ed6-8a61-1bdb39dd42cc', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 7:
+Content: ~50 sample documents and specific use cases you want to solve.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 8, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '8fbf0c88-34a4-4e69-8712-8fc7cdac651e', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 8:
+Content: Business teams are buried in documents. The tools aren’t helping. The risks are growing.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '4d5ce26b-f3c9-4731-bf61-94575fea3e85', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 9:
+Content: The lighting in the image appears bright, illuminating the subject well, enhancing the overall atmosphere of urgency and strain. The contrast between the organized clothing of the man and the disorderly paperwork emphasizes the conflict between his professional demeanor and the messy reality of his workload.
+
+The feeling of the image is one of overwhelm, likely evoking empathy from viewers who can relate to the stresses associated with work pressures or deadlines. It communicates a narrative of frustration in the face of responsibilities, making it resonant for many in similar situations. The visual elements — the man's expression, body language, and the clutter of documents — work together to create a powerful and relatable message about the challenges of managing work-related stress.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/14lvlwsrg_WVosW7Zw4_FlXiOoHLYt5O7/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmp4f53jszk_slide2_20250704_150644_3.png', '_id': '27ef7cd8-cbda-4372-bcb7-78a9692af925', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 10:
+Content: Storage doesn't equal searchability. Critical insights remain buried in document silos.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '2f86bf19-3ea0-4dcf-9fbd-32eb18f5f937', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 11:
+Content: PDF, Word, CSV documents from multiple sources
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 5, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': 'bb03d7c3-d05b-40d4-9505-4aa2970d7ff4', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 12:
+Content: The result: missed context, delays, rework, and compliance risks.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': 'f0950438-6758-4f9b-824f-88473f27ed89', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 13:
+Content: Overall, the purpose of the image centers on demonstrating the differences in layout between the original document and a reformatted version aimed at enhancing OCR performance, highlighting the interaction of text elements, and the significance of structured visual representation in processing documents for digitization. The careful application of color and layout reinforces the need for precise reading order and element categorization in OCR technology, ultimately aiding in the extraction of information from complex document formats.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1IKx27XsNI0IYpAHg6o0BH4AxfmOv-Ht2/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmp19vvs80y_20250704_150938_2.png', '_id': 'e64acf7e-fdac-4c8f-86e9-4aad009777aa', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 14:
+Content: In summary, this image encapsulates a clear workflow for handling uploaded documents, detailing the steps from initial upload to processing and storage, with specific emphasis on text extraction and metadata management, ultimately pointing towards further analytical processing through an embedding pipeline.
+Metadata: {'source': 'https://drive.google.com/file/d/1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ/view?usp=drive_link', 'file_type': 'raw_image', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1IH-Fogqzw_0xTlYPxlgJQwjiv6aG3A0d/view?usp=drive_link', 'image_index': 0, 'image_extension': 'png', 'image_format': 'png', 'image_mode': 'RGBA', 'image_width': 1982, 'image_height': 1272, 'aspect_ratio': 1.56, 'file_size': 176287, 'created_at': '2025-07-04T15:06:24.516390', 'modified_at': '2025-07-04T15:06:24.517391', 'drive_file_id': '1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ', 'drive_file_name': 'sampleimage.png', 'image_file_name': 'tmprm8ogzjt.png', '_id': '99ad801a-b14c-47c8-b0b4-574bd89dd4a9', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 15:
+Content: The image depicts a man sitting at a desk, visibly distressed and overwhelmed by the piles of paperwork surrounding him. His facial expression conveys frustration or stress, with his hands pressed against his forehead, signifying a moment of contemplation or anxiety about the amount of work at hand. He is wearing a collared shirt, possibly light blue, layered under a dark vest, which gives a professional appearance, suggesting that he might be in a work or office environment.
+
+The background is slightly blurred, making it less distinct and ensuring the viewer's attention remains on the individual. Surrounding the man is a significant amount of paperwork — loose sheets of paper and folders are stacked haphazardly, indicating that he is either in the middle of a busy workday or dealing with a backlog of tasks. The chaotic arrangement of the documents reflects a disorganized situation, which may contribute to the man’s distress.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/14lvlwsrg_WVosW7Zw4_FlXiOoHLYt5O7/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmp4f53jszk_slide2_20250704_150644_3.png', '_id': '4a321331-f307-4506-8dcd-13947a1d9bca', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+Document overload is slowing down your business due to several key factors:
+
+1. **Document Chaos**: Enterprises are inundated with thousands of unstructured documents in various formats and versions. This chaos makes it difficult for business users to find and utilize the information they need effectively.
+
+2. **Buried Insights**: Critical insights are often hidden within document silos. Simply storing documents does not equate to making them searchable or accessible, leading to missed opportunities and delayed decision-making.
+
+3. **Increased Risks**: The overwhelming volume of documents contributes to compliance risks, as important information may be overlooked or mismanaged. This can result in rework and additional delays.
+
+4. **Ineffective Tools**: Current tools may not adequately support business teams in managing their document workloads, exacerbating the feeling of being buried under paperwork and increasing stress levels.
+
+5. **Impact on Productivity**: The clutter of documents leads to missed context, delays in processing, and ultimately hampers productivity. Employees may spend excessive time searching for information rather than focusing on their core responsibilities.
+
+In summary, document overload creates a cycle of inefficiency and frustration that can significantly hinder business operations and decision-making processes.
+
+================================================================================
+Query: Why document overload is slowing down your business
+Top 5 reranked documents:
+
+Document 1:
+Content: Why Document Overload is Slowing Down Your Business
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': 'cea1e57b-1315-41cd-817d-0f8887f49c20', '_collection_name': 'documents'}
+Score: 5
+Reasoning: The document chunk directly addresses the user's question by stating the same phrase, indicating it is highly relevant to the topic of document overload and its impact on business efficiency.
+------------------------------------------------------------
+
+Document 2:
+Content: Document Chaos
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '092e80b8-77bc-4869-a819-c86a03b69fa5', '_collection_name': 'documents'}
+Score: 3
+Reasoning: The phrase "Document Chaos" suggests a situation related to disorganization or overload of documents, which could be relevant to the user's question about how document overload is affecting business efficiency. However, it does not directly address the specific reasons or consequences of document overload, making it moderately relevant rather than highly relevant.
+------------------------------------------------------------
+
+Document 3:
+Content: Business Impact
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': 'c3b1e36c-b6bc-400c-b673-64ed2b8f0374', '_collection_name': 'documents'}
+Score: 4
+Reasoning: The document chunk titled "Business Impact" likely discusses the consequences of document overload on business operations, which is directly related to the user's question about why document overload is slowing down their business. However, without specific details from the chunk, it is difficult to assess the depth of the relevance, hence a score of 4 instead of 5.
+------------------------------------------------------------
+
+Document 4:
+Content: Business teams are buried in documents. The tools aren’t helping. The risks are growing.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': 'd3939c28-ed9d-453d-8fac-1850f8bfdb9f', '_collection_name': 'documents'}
+Score: 5
+Reasoning: The document chunk directly addresses the issue of document overload by stating that business teams are overwhelmed with documents, which aligns perfectly with the user's question about why this overload is affecting their business. It also hints at the inadequacy of current tools and the increasing risks, further emphasizing the negative impact of document overload.
+------------------------------------------------------------
+
+Document 5:
+Content: Enterprises struggle with thousands of unstructured documents across formats and versions.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': 'd3e6ec94-fbc7-43ae-bbae-834d8338b081', '_collection_name': 'documents'}
+Score: 4
+Reasoning: The document chunk directly addresses the issue of document overload by highlighting the challenge enterprises face with managing numerous unstructured documents. This is relevant to the user's question about how document overload is impacting business efficiency, although it could provide more detail on the specific effects of this overload.
+------------------------------------------------------------
+
+LLM Response:
+Document overload is slowing down your business due to several key factors:
+
+1. **Inefficiency**: Teams are overwhelmed by the sheer volume of documents, which leads to time wasted searching for information rather than focusing on productive tasks.
+
+2. **Increased Risk**: With thousands of unstructured documents in various formats and versions, the likelihood of errors, miscommunication, and compliance issues rises significantly.
+
+3. **Lack of Organization**: The chaos of unorganized documents makes it difficult for teams to collaborate effectively, leading to delays in decision-making and project completion.
+
+4. **Tool Limitations**: Existing tools may not be equipped to handle the complexity and volume of documents, further exacerbating the problem and hindering workflow.
+
+5. **Decreased Productivity**: As employees spend more time managing documents rather than engaging in core business activities, overall productivity declines, impacting the bottom line.
+
+In summary, document overload creates a chaotic environment that hampers efficiency, increases risks, and ultimately slows down business operations.
+
+================================================================================
+Query: What is our approach from chaos to clarity?
+Top 5 reranked documents:
+
+Document 1:
+Content: Our Approach: From Chaos to Clarity
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 3, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '4837034e-1dc0-49fc-a9ca-10e7eb78e8fb', '_collection_name': 'documents'}
+Score: 5
+Reasoning: The document chunk directly addresses the user's question by stating "Our Approach: From Chaos to Clarity," indicating that it likely contains information about the specific approach being discussed. This makes it highly relevant to the inquiry.
+------------------------------------------------------------
+
+Document 2:
+Content: Document Chaos
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '092e80b8-77bc-4869-a819-c86a03b69fa5', '_collection_name': 'documents'}
+Score: 2
+Reasoning: The document chunk titled "Document Chaos" suggests a focus on the concept of chaos, but it does not provide specific information or a clear approach to transitioning from chaos to clarity. It may be tangentially related, but it lacks direct relevance to the user's question about the specific approach.
+------------------------------------------------------------
+
+Document 3:
+Content: The overall layout is straightforward and lacks intricate details or complex interactions between elements. There are no directional cues, arrows, or lines indicating flow or connection, suggesting that the focus is solely on illustrating the two concepts rather than providing a detailed workflow or system architecture. 
+
+The color scheme is monochromatic, likely employing white on a contrasting background. This may serve to highlight the importance of these elements in a contemporary tech landscape, minimizing distractions and emphasizing the core themes.
+
+Overall, the image aims to inform or summarize the relationship between traditional database systems and modern cloud storage, reflecting the evolving nature of data management in today’s technological environment. This representation emphasizes the coexistence of these two significant aspects of data handling, portraying their relevance in a succinct yet effective manner.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1A6KZeJX3Qh1cJGUMQTwYvYqE4vleGupO/view?usp=drive_link', 'image_index': 18, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpj6upk7_1_slide5_20250709_160446_18.png', '_id': 'da88a4ad-8ad2-4a4c-9664-7e61ebe6463d', '_collection_name': 'documents'}
+Score: 2
+Reasoning: The document chunk discusses the layout and design of an image that represents the relationship between traditional database systems and modern cloud storage. While it touches on the themes of clarity and the evolution of data management, it does not directly address a specific approach from chaos to clarity. The focus is more on visual representation rather than a strategic or methodological approach to achieving clarity from chaos.
+------------------------------------------------------------
+
+Document 4:
+Content: Turn scattered documents into strategic insights—instantly, securely, and at scale.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 1, 'content_level': 0, 'layout': 'Slide 1 master', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': 'f8b06086-7518-4229-a2b6-b16fa1ca89c6', '_collection_name': 'documents'}
+Score: 2
+Reasoning: The document chunk mentions turning scattered documents into strategic insights, which could imply a movement from chaos to clarity. However, it does not explicitly outline the approach or provide specific details on how this transformation occurs, making it only somewhat relevant to the user's question.
+------------------------------------------------------------
+
+Document 5:
+Content: With no directional cues or flow of information evident, the image conveys a sense of openness and simplicity. Its layout is entirely uniform, emphasizing the seamless transition of colors rather than any structured hierarchy or zone. Since the image lacks any additional context or content, it focuses purely on the emotional response elicited by the colors, leaving its overall purpose somewhat open to interpretation, whether as an artistic representation, a design choice for digital media, or a peaceful visual for contemplation.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1EeDU7wMf1Z0nQqXcKXqE-bkrTlWVIVje/view?usp=drive_link', 'image_index': 21, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpj6upk7_1_slide9_20250709_160446_21.png', '_id': '4e6f87a3-9237-403f-a0ba-e198daf525ba', '_collection_name': 'documents'}
+Score: 1
+Reasoning: The document chunk does not address the user's question about the approach from chaos to clarity. Instead, it describes an image's layout and emotional response without providing any insights or strategies related to transitioning from chaos to clarity.
+------------------------------------------------------------
+
+LLM Response:
+Our approach from chaos to clarity involves transforming scattered documents into strategic insights in a manner that is instant, secure, and scalable. We aim to simplify complex information and highlight the relationship between traditional database systems and modern cloud storage, reflecting the evolving nature of data management. By minimizing distractions and focusing on core themes, we create a clear and effective representation that emphasizes the coexistence and relevance of these two aspects of data handling.
+
+================================================================================
+Query: summarize the ppt
+Top 5 reranked documents:
+
+Document 1:
+Content: In terms of layout, the image is structured around a flow of information emanating from the digital panel toward the user, indicating engagement with data-driven processes. The visual hierarchy emphasizes the interactive elements closer to the user, while the background serves as a sophisticated backdrop of circuitry and digital motifs, which do not draw attention away from the main focus.
+
+Overall, the image illustrates the concepts of digital interaction, data security, and technological innovation. It conveys a narrative of a modern professional environment where individuals actively engage with complex information systems, underscoring themes of connectivity, security, and cutting-edge technology. This composition not only informs about the digital landscape but also inspires a sense of forward-thinking and proactive engagement with technology.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1KHZtzTgQgaJCrt3QgQwvVjpX1VFGkWA0/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpj6upk7_1_slide7_20250709_160446_3.png', '_id': '22c3821e-934f-4ad7-a758-b6a0375d8d50', '_collection_name': 'documents'}
+Score: 4
+Reasoning: The document chunk provides a detailed description of the layout and themes of a PowerPoint presentation, focusing on digital interaction, data security, and technological innovation. It captures the essence of the content, which is likely relevant to summarizing the presentation. However, it lacks specific details about the actual slides or key points that might be included in the PowerPoint, which prevents it from being a perfect summary.
+------------------------------------------------------------
+
+Document 2:
+Content: Conceptual View
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'heading1', 'style': 'heading 1', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', '_id': 'b550870e-f75a-4e86-8344-93c6676193c5', '_collection_name': 'documents'}
+Score: 3
+Reasoning: The document chunk titled "Conceptual View" suggests it may contain important information related to the overall themes or ideas presented in the PowerPoint (ppt). However, without additional context or details about what specific aspects of the ppt need summarizing, it is difficult to assess its full relevance. It is somewhat relevant but not highly so, as it may not provide a complete summary on its own.
+------------------------------------------------------------
+
+Document 3:
+Content: In the center of these elements is a vibrant sparkly glow emanating from the device, adding a sense of dynamism and suggesting an active process involving data flow, encryption, or digital interactions. This glow corresponds to the secure data concept being visualized in the graphic. 
+
+Visually, the layout employs a balanced composition, with the folders and icons central to the viewer's line of sight, which serves to communicate the message clearly. The color contrast between the dark background and the illuminated green padlocks and sparkles draws the eye to the security theme. This visual hierarchy is effective in emphasizing the importance of protecting digital information.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1nBoabvH5_ImNGqsWI-ajxTU5uAi8qCpI/view?usp=drive_link', 'image_index': 2, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpj6upk7_1_slide11_20250709_160446_2.png', '_id': 'dea4b406-7e9c-4def-97d0-d481a2e289f6', '_collection_name': 'documents'}
+Score: 4
+Reasoning: The document chunk provides a detailed description of a visual representation related to secure data, which aligns with the user's request to summarize a PowerPoint presentation. It highlights key visual elements and their significance in conveying the theme of data security, making it relevant to understanding the content of the presentation. However, it does not summarize the entire presentation, which is why it is not rated a 5.
+------------------------------------------------------------
+
+Document 4:
+Content: Overall, the image conveys an engaging and modern aesthetic, potentially aimed at visually summarizing a concept, instructing the viewer, or representing data in a simplified manner. Its purpose seems to be to evoke a sense of flow and connectivity, inviting curiosity about the specific content or processes that these colorful bands could represent.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1bL_0-ZEvIdlq_gVDqR5ethoRHFVX7Xxf/view?usp=drive_link', 'image_index': 1, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpj6upk7_1_slide8_20250709_160446_1.png', '_id': '98b9b003-7363-4d8f-823f-ef24fb6ebb4e', '_collection_name': 'documents'}
+Score: 3
+Reasoning: The document chunk provides a general description of an image's aesthetic and purpose, which could be part of a PowerPoint presentation. However, it does not summarize the content or key points of the presentation itself, making it only moderately relevant to the user's request to summarize the PPT.
+------------------------------------------------------------
+
+Document 5:
+Content: Under "Efficient Data Annotation," there are icons or indicators representing a link to tools for layout detection, Optical Character Recognition (OCR), visualization, and data storage. The "Customized Model Training" section implies that users can improve model accuracy with user-specified training based on their specific data. The "Community Platform" box suggests a collaborative environment that enables users to share models and digitization processes, providing resources for both learning and implementation.
+
+Arrows in the diagram indicate the flow of information and interaction between these components, suggesting a seamless process where data can move from one part to another, particularly from data generation, through model training, and finally to visualization or storage.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1wKyZpz4WWb3Y_T5xfh3ufEiAMYxX2vFJ/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmp4_ug_oj9_20250709_160745_1.png', '_id': '1bbc5586-1764-4e5c-8d7e-96e1901a3d53', '_collection_name': 'documents'}
+Score: 4
+Reasoning: The document chunk provides a concise overview of key components related to data annotation, model training, and community collaboration, which are likely relevant to understanding the content of the PowerPoint presentation. It highlights tools and processes that enhance data handling and model accuracy, aligning well with the user's request for a summary. However, it lacks specific details about the presentation's overall themes or conclusions, which prevents it from being a perfect summary.
+------------------------------------------------------------
+
+LLM Response:
+The PowerPoint presentation illustrates a modern professional environment focused on digital interaction, data security, and technological innovation. It features a visually engaging layout with a flow of information emanating from a digital panel toward the user, emphasizing interactive elements and a sophisticated backdrop of circuitry.
+
+Key themes include:
+
+1. **Digital Interaction**: The image conveys active engagement with complex information systems, highlighting connectivity and proactive technology use.
+   
+2. **Data Security**: A vibrant glow from the device symbolizes secure data processes, with visual elements like illuminated green padlocks emphasizing the importance of protecting digital information.
+
+3. **Efficient Data Annotation**: Icons represent tools for layout detection, Optical Character Recognition (OCR), visualization, and data storage, indicating a comprehensive approach to data handling.
+
+4. **Customized Model Training**: Users can enhance model accuracy through tailored training based on their specific data needs.
+
+5. **Community Platform**: This section promotes collaboration, allowing users to share models and resources for learning and implementation.
+
+Overall, the presentation effectively communicates a narrative of seamless data flow and interaction, inviting curiosity about the processes and content represented. The balanced composition and color contrasts enhance the message of security and innovation in the digital landscape.

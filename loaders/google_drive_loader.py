@@ -16,11 +16,10 @@ from googleapiclient.http import MediaIoBaseDownload, MediaFileUpload
 
 from langchain_core.documents import Document
 from .master_loaders import load_file
-from text_splitting import (
-    split_documents,
-    DEFAULT_CHUNK_SIZE,
-    DEFAULT_CHUNK_OVERLAP,
-)
+
+# Remove circular import: import these only inside methods
+DEFAULT_CHUNK_SIZE = 1024
+DEFAULT_CHUNK_OVERLAP = 100
 
 SCOPES = ["https://www.googleapis.com/auth/drive"]
 
@@ -221,6 +220,7 @@ class GoogleDriveMasterLoader:
                 loaded_docs = load_file(local_path)
                 self._process_docs(loaded_docs, file_meta)
                 if self.split:
+                    from text_splitting import split_documents
                     loaded_docs = split_documents(
                         loaded_docs,
                         chunk_size=self.chunk_size,

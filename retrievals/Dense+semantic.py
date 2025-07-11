@@ -9,7 +9,16 @@ from langchain_openai import ChatOpenAI
 from langchain_core.documents import Document
 
 import sys
+import openai
+import os
+from dotenv import load_dotenv
 
+load_dotenv()
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+if not OPENAI_API_KEY:
+    raise ValueError("OPENAI_API_KEY not found in environment. Please set it in your .env file.")
+openai.api_key = OPENAI_API_KEY
+OUTPUT_FILE = "dense_semantic_output.txt"
 
 def evaluate_relevance(query: str, results: list[Document]):
     """
@@ -17,10 +26,12 @@ def evaluate_relevance(query: str, results: list[Document]):
     """
     if not results:
         print("No documents to evaluate.")
-        return
+        return []
 
     llm = ChatOpenAI(model="gpt-4", temperature=0)
     print("\nEvaluating relevance of each result:\n")
+    grading_lines = []
+    grading_lines.append("\nEvaluating relevance of each result using GPT-4:\n")
 
     for i, doc in enumerate(results):
         text = doc.page_content[:1000]  # truncate to avoid token overflow
@@ -34,6 +45,8 @@ def evaluate_relevance(query: str, results: list[Document]):
         )
         response = llm.invoke(prompt).content.strip()
         print(f"Result {i+1} Evaluation:\n{response}\n{'-'*60}")
+        grading_lines.append(f"Result {i+1} Evaluation:\n{response}\n{'-'*60}")
+    return grading_lines
 
 
 def main():
@@ -85,31 +98,60 @@ def main():
 
     # --- Get user query ---
     if len(sys.argv) > 1:
-        query = " ".join(sys.argv[1:])
+        user_query = " ".join(sys.argv[1:])
     else:
-        query = input("Enter your search query: ")
+        user_query = input("Enter your search query: ")
 
     # --- Perform retrieval ---
     print(f"\nRetrieving top {FINAL_K} results...\n")
     try:
-        results = retriever.invoke(query)[:FINAL_K]
+        results = retriever.invoke(user_query)[:FINAL_K]
     except Exception as e:
         print(f"Error during retrieval: {e}")
         sys.exit(1)
 
-    # --- Print results ---
+    # --- Prepare context for LLM ---
     if not results:
         print("No results found.")
+        with open(OUTPUT_FILE, "a", encoding="utf-8") as f:
+            f.write(f"\n{'='*80}\nQuery: {user_query}\nNo results found.\n")
         return
 
-    for i, doc in enumerate(results):
-        print(f"Result {i+1}:")
-        print("Content:", doc.page_content)
-        print("Metadata:", doc.metadata)
-        print("-" * 60)
+    top_chunks = [doc.page_content for doc in results]
+    context = "\n\n".join(top_chunks)
+    prompt = f"""You are an expert assistant. Use the following context to answer the user's question.\n\nContext:\n{context}\n\nQuestion: {user_query}\nAnswer:"""
 
-    # --- Evaluate relevance using GPT-4 ---
-    evaluate_relevance(query, results)
+    # --- Call OpenAI GPT-4o ---
+    try:
+        response = openai.ChatCompletion.create(
+            model="gpt-4o",
+            messages=[
+                {"role": "system", "content": "You are a helpful assistant."},
+                {"role": "user", "content": prompt}
+            ],
+            max_tokens=512,
+            temperature=0.2
+        )
+        llm_answer = response['choices'][0]['message']['content']
+    except Exception as e:
+        print(f"Error during OpenAI completion: {e}")
+        llm_answer = "[OpenAI completion failed]"
+
+    # --- Print and save output ---
+    output_lines = []
+    output_lines.append("\n" + "="*80)
+    output_lines.append(f"Query: {user_query}")
+    output_lines.append(f"Top {len(results)} filtered documents:")
+    for i, doc in enumerate(results, 1):
+        output_lines.append(f"\nDocument {i}:")
+        output_lines.append(f"Content: {doc.page_content}")
+        output_lines.append(f"Metadata: {doc.metadata}")
+        output_lines.append("-" * 60)
+    output_lines.append("\nLLM Response:\n" + llm_answer)
+    print("\n".join(output_lines[1:]))
+
+    with open(OUTPUT_FILE, "a", encoding="utf-8") as f:
+        f.write("\n".join(output_lines) + "\n")
 
 
 if __name__ == "__main__":

@@ -38,3 +38,6 @@ langchain-qdrant==0.2.0
 langchain-openai==0.3.25
 
 qdrant-client==1.14.3
+fastembed==0.7.1
+
+cohere==5.15.0

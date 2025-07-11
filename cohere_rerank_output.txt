@@ -1,0 +1,1338 @@
+
+================================================================================
+Query: Give the reasons why document overload is slowing down the business
+Top 5 reranked documents:
+
+Document 1:
+Content: Why Document Overload is Slowing Down Your Business
+Document Chaos
+Enterprises struggle with thousands of unstructured documents across formats and versions.
+Hidden Information
+Storage doesn't equal searchability. Critical insights remain buried in document silos.
+Inadequate Tools
+Traditional DMS and CRM systems weren't built for deep document intelligence.
+Business Impact
+The result: missed context, delays, rework, and compliance risks.
+Business teams are buried in documents. The tools aren’t helping. The risks are growing.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': ['Why Document Overload is Slowing Down Your Business', 'Document Chaos', 'Enterprises struggle with thousands of unstructured documents across formats and versions.', 'Hidden Information', "Storage doesn't equal searchability. Critical insights remain buried in document silos.", 'Inadequate Tools', "Traditional DMS and CRM systems weren't built for deep document intelligence.", 'Business Impact', 'The result: missed context, delays, rework, and compliance risks.', 'Business teams are buried in documents. The tools aren’t helping. The risks are growing.'], '_id': '7c6a4b61-020d-490a-9543-cba3ff9e5a7f', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: In the image, a man is depicted sitting at a desk, visibly displaying signs of stress or overwhelm. He has his hands pressed against his temples, a common gesture indicating frustration or mental strain. The man appears to be in his thirties, sporting a neatly groomed beard and wearing a formal dark vest over a light-colored shirt. His expression reflects a sense of burden, likely due to the workload or tasks he is facing.
+
+Surrounding the man is a cluttered scene filled with stacks of documents and files, which convey a sense of chaos and the pressures of office work. The papers are variously colored, suggesting that they may be organized by category or importance, but their disarray emphasizes the overwhelming nature of his situation. There are several folders, perhaps containing important information or unfinished projects, adding to the feeling of being inundated with responsibilities.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1P4avX97Ky8ZHVj2tz8kT10V_-1dWj3Fn/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide2_20250709_214507_3.png', '_id': '0f67208a-0ad5-4c38-8263-95c3285d7a87', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Documents are no longer just records. They’re decisions waiting to be unlocked
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_title', 'slide_number': 11, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '27a012d4-3b00-43f7-92bd-c056a6fd8361', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: The background is slightly blurred, focusing attention on the man and the immediate piles of paperwork. This blurriness suggests a somewhat chaotic work environment, devoid of clarity. The colors used in the image are mostly muted and neutral, contributing to the heavy atmosphere of stress.
+
+The overall purpose of the image seems to be to illustrate the challenges and mental strain caused by high workloads or deadlines within a professional setting. It evokes empathy and understanding from viewers who may relate to these feelings of being overwhelmed at work. The visual elements work together to create a narrative about the modern work experience, emphasizing both the physical clutter of paperwork and the emotional burden it represents.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1P4avX97Ky8ZHVj2tz8kT10V_-1dWj3Fn/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide2_20250709_214507_3.png', '_id': 'ff6a8028-56dc-484e-8122-c321447b7913', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: the technical background to implement them from scratch. 2) Document images
+contain diverse and disparate patterns across domains, and customized training
+is often required to achieve a desirable detection accuracy. Currently there is no
+full-fledged infrastructure for easily curating the target document image datasets
+and fine-tuning or re-training the models. 3) DIA usually requires a sequence of
+modelsandotherprocessingtoobtainthefinaloutputs.Oftenresearchteamsuse
+DL models and then perform further document analyses in separate processes,
+and these pipelines are not documented in any central location (and often not
+documented at all). This makes it difficult for research teams to learn about how
+full pipelines are implemented and leads them to invest significant resources in
+reinventing the DIA wheel.
+LayoutParserprovidesaunifiedtoolkittosupportDL-baseddocumentimage
+analysisandprocessing.Toaddresstheaforementionedchallenges,LayoutParser
+is built with the following components:
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmprwok9btu.pdf', 'page': 1, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': 'e07c6ce3-eb3e-4875-908c-02962633e61b', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+Document overload is slowing down businesses for several reasons:
+
+1. **Document Chaos**: Enterprises are dealing with thousands of unstructured documents across various formats and versions, leading to disorganization and inefficiency.
+
+2. **Hidden Information**: Simply storing documents does not make them easily searchable. Critical insights remain buried in document silos, making it difficult to access important information when needed.
+
+3. **Inadequate Tools**: Traditional Document Management Systems (DMS) and Customer Relationship Management (CRM) systems are not designed for deep document intelligence, limiting their effectiveness in managing and extracting value from documents.
+
+4. **Business Impact**: The chaos and inefficiencies result in missed context, delays, rework, and compliance risks. Business teams are overwhelmed by the volume of documents, and the existing tools are not providing adequate support, increasing the risks associated with document management.
+
+These factors collectively contribute to a slowdown in business operations, as teams struggle to manage and utilize the vast amounts of information contained within their documents.
+
+================================================================================
+Query: What is the approach from chaos to clarity
+Top 5 reranked documents:
+
+Document 1:
+Content: Our Approach: From Chaos to Clarity
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 3, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': ['Our Approach: From Chaos to Clarity'], '_id': '99eb392d-657f-4e20-86f7-8db3e70b3af7', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: The background is slightly blurred, focusing attention on the man and the immediate piles of paperwork. This blurriness suggests a somewhat chaotic work environment, devoid of clarity. The colors used in the image are mostly muted and neutral, contributing to the heavy atmosphere of stress.
+
+The overall purpose of the image seems to be to illustrate the challenges and mental strain caused by high workloads or deadlines within a professional setting. It evokes empathy and understanding from viewers who may relate to these feelings of being overwhelmed at work. The visual elements work together to create a narrative about the modern work experience, emphasizing both the physical clutter of paperwork and the emotional burden it represents.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1P4avX97Ky8ZHVj2tz8kT10V_-1dWj3Fn/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide2_20250709_214507_3.png', '_id': 'ff6a8028-56dc-484e-8122-c321447b7913', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Conceptual View
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'heading1', 'style': 'heading 1', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', '_id': '8dc27c21-4ec2-4acb-8a5d-80c636911afc', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: In the image, a man is depicted sitting at a desk, visibly displaying signs of stress or overwhelm. He has his hands pressed against his temples, a common gesture indicating frustration or mental strain. The man appears to be in his thirties, sporting a neatly groomed beard and wearing a formal dark vest over a light-colored shirt. His expression reflects a sense of burden, likely due to the workload or tasks he is facing.
+
+Surrounding the man is a cluttered scene filled with stacks of documents and files, which convey a sense of chaos and the pressures of office work. The papers are variously colored, suggesting that they may be organized by category or importance, but their disarray emphasizes the overwhelming nature of his situation. There are several folders, perhaps containing important information or unfinished projects, adding to the feeling of being inundated with responsibilities.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1P4avX97Ky8ZHVj2tz8kT10V_-1dWj3Fn/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide2_20250709_214507_3.png', '_id': '0f67208a-0ad5-4c38-8263-95c3285d7a87', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: Given the uniformity and lack of distractions, the image invites a focus on the content that might be added later, while also fostering a sense of tranquility and clarity. This background may be particularly effective in environments where a calm, professional, or creative ambiance is desired. Overall, the image effectively balances artistry with usability, ensuring it can complement a variety of applications.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1MXBEkaL2j7OiMI1DmY8E--DSZjMPJ1-D/view?usp=drive_link', 'image_index': 21, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide9_20250709_214507_21.png', '_id': '170e9938-176d-45da-af25-b4fae091ab5c', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+The approach from chaos to clarity involves transitioning from a chaotic and overwhelming work environment to one that is more organized and clear. The image described in the context illustrates this concept by showing a man overwhelmed by paperwork and stress, symbolizing the chaos. The blurriness of the background and the muted colors contribute to the sense of disorder and mental strain. The approach suggests moving towards a more structured and tranquil work setting, where the physical clutter and emotional burden are reduced, allowing for a clearer and more focused mindset. This transition aims to evoke empathy and understanding, highlighting the importance of managing workloads and creating a balanced work environment.
+
+================================================================================
+Query: Discuss the data preparation pipeline from the ppt
+Top 5 reranked documents:
+
+Document 1:
+Content: Data Preparation Pipeline
+Raw Data
+PDF, Word, CSV documents from multiple sources
+Pre-processing
+Text extraction, cleanup, tokenization and chunking
+Storage
+MinIO, S3 or Azure Blob with Elasticsearch/Opensearch
+Processed Data
+Clean, structured data ready for AI processing
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 5, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': ['Data Preparation Pipeline', 'Raw Data', 'PDF, Word, CSV documents from multiple sources', 'Pre-processing', 'Text extraction, cleanup, tokenization and chunking', 'Storage', 'MinIO, S3 or Azure Blob with Elasticsearch/Opensearch', 'Processed Data', 'Clean, structured data ready for AI processing'], '_id': 'ec9e49dc-733d-4778-96f6-bdfc3f2ed38c', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: Once text extraction is complete, the workflow proceeds to "Chunking," where the extracted text is divided into smaller segments, each containing approximately 200 words. This helps in managing and processing the content more efficiently. Following this, the next phase involves "Add Metadata," where additional data points, such as document identifiers and chunk identifiers, are embedded into the processed chunks to support organization and retrieval later on.
+
+After this processing route, the output is directed into another S3 Bucket labeled "processed," which indicates that the documents have now been prepped for further usage or analysis. From this processed bucket, a final action is signified by "Trigger Embedding Pipeline." This indicates the initiation of additional processing mechanisms that may prepare the text data for machine learning algorithms or similar applications.
+Metadata: {'source': 'https://drive.google.com/file/d/1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ/view?usp=drive_link', 'file_type': 'raw_image', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1bsOvdUFeKdmqF4OXN3k2cOBusFP2wBRe/view?usp=drive_link', 'image_index': 0, 'image_extension': 'png', 'image_format': 'png', 'image_mode': 'RGBA', 'image_width': 1982, 'image_height': 1272, 'aspect_ratio': 1.56, 'file_size': 176287, 'created_at': '2025-07-09T21:44:30.669856', 'modified_at': '2025-07-09T21:44:30.671299', 'drive_file_id': '1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ', 'drive_file_name': 'sampleimage.png', 'image_file_name': 'tmp61ubfbac.png', '_id': 'ebdd0bac-2edf-4485-9b6f-29654be3320f', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Continuing downward, the next block reads "Post-processing," hinting that after layout detection, there is a necessary refinement of the detected outputs, which might include removing noise or correcting errors. Below this, "Text Recognition" is indicated, a crucial phase that likely involves employing optical character recognition (OCR) techniques to convert the detected text into a machine-readable format.
+
+The last step in the blue section is "Visualization & Export." This implies that once the text and layout are processed and recognized, the resulting data can be visualized for analysis and then exported for further use or storage.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1sivyvy1YRmXO0Dn6ZPUVHzwCm38qtW5b/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmprwok9btu_20250709_214921_3.png', '_id': 'c0e9165e-2536-4bed-bef8-4fe10d37827a', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: The layout of the diagram emphasizes the sequential nature of these operations, using arrows to indicate the flow of information from one step to the next, creating a clear visual path through the workflow. The color-coding highlights key processes, differentiating various components by their roles in this extraction and processing workflow. Overall, this diagram serves to inform viewers about the systematic flow of document processing, from initial upload through to eventual analysis, outlining each critical stage in an organized manner.
+Metadata: {'source': 'https://drive.google.com/file/d/1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ/view?usp=drive_link', 'file_type': 'raw_image', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1bsOvdUFeKdmqF4OXN3k2cOBusFP2wBRe/view?usp=drive_link', 'image_index': 0, 'image_extension': 'png', 'image_format': 'png', 'image_mode': 'RGBA', 'image_width': 1982, 'image_height': 1272, 'aspect_ratio': 1.56, 'file_size': 176287, 'created_at': '2025-07-09T21:44:30.669856', 'modified_at': '2025-07-09T21:44:30.671299', 'drive_file_id': '1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ', 'drive_file_name': 'sampleimage.png', 'image_file_name': 'tmp61ubfbac.png', '_id': '5ab048c8-5377-45bc-9986-26e8931c14ba', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: On the right side, the pink section encapsulates various modules that support the main digitization pipeline. It starts with "Active Learning Layout Annotation Toolkit," a tool likely designed to assist in the annotation phase, promoting iterative improvement through user feedback. Below this, "Deep Learning Layout Model Training & Inference" highlights an advanced method of training models using deep learning techniques to better understand and process document layouts.
+
+The next module, "Handy Data Structures & APIs for Layout Data," suggests the availability of organized data formats and application programming interfaces that facilitate interaction with layout data, aiding in further development and integration. "Default and Customized OCR Models" indicates that there are ready-to-use as well as customizable models available for text recognition, ensuring versatility in how the system can be employed.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1sivyvy1YRmXO0Dn6ZPUVHzwCm38qtW5b/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmprwok9btu_20250709_214921_3.png', '_id': 'c5968316-6087-478c-832e-7e261eecdbf1', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+The data preparation pipeline described in the context involves several key stages designed to transform raw data into a format suitable for AI processing and analysis. Here's a detailed discussion of each stage:
+
+1. **Raw Data Collection**: The pipeline begins with the collection of raw data from various sources, including PDF, Word, and CSV documents. These documents are the initial input into the pipeline.
+
+2. **Pre-processing**: This stage involves several steps to prepare the raw text for further processing:
+   - **Text Extraction**: Extracts text from the documents, converting it into a format that can be processed.
+   - **Cleanup**: Removes any unnecessary or extraneous information from the text.
+   - **Tokenization and Chunking**: The text is broken down into smaller, manageable segments or "chunks," each containing approximately 200 words. This facilitates easier processing and analysis.
+
+3. **Storage**: The processed data is stored in a storage solution such as MinIO, S3, or Azure Blob, with Elasticsearch or Opensearch used for indexing and retrieval.
+
+4. **Metadata Addition**: Additional data points, such as document and chunk identifiers, are embedded into the text chunks to aid in organization and retrieval.
+
+5. **Processed Data Storage**: The processed and metadata-enhanced data is stored in a separate S3 bucket labeled "processed," indicating readiness for further analysis.
+
+6. **Trigger Embedding Pipeline**: This step initiates further processing, potentially preparing the text data for machine learning algorithms or other applications.
+
+7. **Post-processing**: After layout detection, this phase involves refining the detected outputs by removing noise or correcting errors.
+
+8. **Text Recognition**: Optical Character Recognition (OCR) techniques are employed to convert detected text into a machine-readable format.
+
+9. **Visualization & Export**: The final step involves visualizing the processed data for analysis and exporting it for further use or storage.
+
+The pipeline is visually represented with arrows indicating the sequential flow of information from one step to the next, emphasizing the organized and systematic nature of the document processing workflow. Additionally, the pink section on the right highlights supporting modules, such as tools for layout annotation, deep learning model training, and OCR models, which enhance the pipeline's capabilities.
+
+================================================================================
+Query: Discuss the genai integration architecture
+Top 5 reranked documents:
+
+Document 1:
+Content: GenAI Integration Architecture
+Processed Data
+Clean, structured
+document data
+Vector Database
+Elasticsearch/Opensearch with dense vectors
+LLM Processing
+Advanced semantic understanding of queries
+User Interface
+Natural language chatbot for document interaction
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 6, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': ['GenAI Integration Architecture', 'Processed Data', 'Clean, structured\ndocument data', 'Vector Database', 'Elasticsearch/Opensearch with dense vectors', 'LLM Processing', 'Advanced semantic understanding of queries', 'User Interface', 'Natural language chatbot for document interaction'], '_id': '979c5efa-d4a3-4e7e-b8bd-d3fa6ce3d99d', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: GenAI-Powered Document Intelligence Platform
+Turn scattered documents into strategic insights—instantly, securely, and at scale.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 1, 'content_level': 0, 'layout': 'Slide 1 master', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': [], '_id': '15ccf3b2-ebe8-4108-9b36-6e148dd5702c', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Following the data flow, there are sections dedicated to compliance reporting and consent management services. This suggests a focus on adhering to regulations pertaining to data protection (like GDPR and RBI), highlighting the system's commitment to privacy and legal standards.
+
+Arrows and connecting lines throughout the diagram indicate the flow of information between the various components, suggesting a coordinated interaction where security, data gathering, and user management overlap seamlessly. The layout
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1haqAEM3iS9eCs7xVig5-5JoKL_Bnc_69/view?usp=drive_link', 'image_index': 1, 'image_extension': '.png', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmpqxw95j6e_20250709_215054_1.png', '_id': 'db170a4c-d629-40b1-93e9-df531e700d09', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: To the right of this layer, the “Admin Management Layer” is prominently featured, encapsulated within a shaded area that distinguishes it from other sections. This layer showcases various pods essential for administrative functions. For instance, there are pods dedicated to authentication (Auth Service Pod) that manage identity and access, alongside others that handle auditing and session management. These pods are interconnected with lines, indicating a flow of information and function between them, supporting tasks related to user management and policy enforcement.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1-HaKwn56rS1kKFEnxqz8_-NtJWt-P8Ft/view?usp=drive_link', 'image_index': 2, 'image_extension': '.png', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmpqxw95j6e_20250709_215054_2.png', '_id': 'fe20a69a-7fa2-4c97-9b56-0906e8fed081', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: The next section is the “Microservices Layer (Core Application Containers),” which contains a collection of service pods critical to the application's functionalities. This layer includes various components such as notification services, session management services, and database connections (e.g., Audit Service Pod, Notification Service Pod). Clarity is provided through labeled arrows that depict interactions and data flow among these microservices, evidencing a structured communication pathway within the architecture.
+
+Below this layer lies the “Observability & Monitoring Layer.” This section features tools for monitoring application performance, such as Prometheus for metrics collection and ELK Stack components for logging and analysis. It illustrates the importance of tracking application health and performance over time, promoting a proactive management approach.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1-HaKwn56rS1kKFEnxqz8_-NtJWt-P8Ft/view?usp=drive_link', 'image_index': 2, 'image_extension': '.png', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmpqxw95j6e_20250709_215054_2.png', '_id': '092356a1-6743-4165-afc1-e0ff68ade4a4', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+The GenAI Integration Architecture is designed to transform scattered documents into strategic insights efficiently and securely, leveraging advanced technologies to ensure seamless interaction and compliance with data protection regulations. Here's a detailed discussion of its components:
+
+1. **Processed Data**: The architecture begins with clean, structured document data. This ensures that the data is ready for further processing and analysis, providing a solid foundation for generating insights.
+
+2. **Vector Database**: The use of Elasticsearch or Opensearch with dense vectors allows for efficient storage and retrieval of document data. This setup is crucial for handling large volumes of data and performing complex queries quickly.
+
+3. **LLM Processing**: At the core of the architecture is the advanced semantic understanding of queries, powered by Large Language Models (LLMs). This enables the system to interpret and respond to user queries with high accuracy, facilitating effective document interaction.
+
+4. **User Interface**: A natural language chatbot serves as the user interface, allowing users to interact with the document data intuitively. This interface is designed to be user-friendly, making it accessible to users with varying levels of technical expertise.
+
+5. **Compliance and Consent Management**: The architecture includes dedicated sections for compliance reporting and consent management services. This highlights the system's commitment to adhering to data protection regulations such as GDPR and RBI, ensuring that user privacy and legal standards are maintained.
+
+6. **Admin Management Layer**: This layer is crucial for administrative functions, featuring various pods such as the Auth Service Pod for managing identity and access, and others for auditing and session management. These components are interconnected, supporting user management and policy enforcement.
+
+7. **Microservices Layer (Core Application Containers)**: This layer comprises service pods essential for the application's functionalities, including notification services, session management services, and database connections. The structured communication pathways among these microservices ensure efficient operation and data flow.
+
+8. **Observability & Monitoring Layer**: Tools like Prometheus and the ELK Stack are used for monitoring application performance. This layer is vital for tracking the health and performance of the application over time, enabling proactive management and quick response to any issues.
+
+Overall, the GenAI Integration Architecture is a comprehensive system designed to provide strategic insights from document data while ensuring security, compliance, and efficient user interaction.
+
+================================================================================
+Query: Give me the reasons why document overload is slowing down business
+Top 5 reranked documents:
+
+Document 1:
+Content: Why Document Overload is Slowing Down Your Business
+Document Chaos
+Enterprises struggle with thousands of unstructured documents across formats and versions.
+Hidden Information
+Storage doesn't equal searchability. Critical insights remain buried in document silos.
+Inadequate Tools
+Traditional DMS and CRM systems weren't built for deep document intelligence.
+Business Impact
+The result: missed context, delays, rework, and compliance risks.
+Business teams are buried in documents. The tools aren’t helping. The risks are growing.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': ['Why Document Overload is Slowing Down Your Business', 'Document Chaos', 'Enterprises struggle with thousands of unstructured documents across formats and versions.', 'Hidden Information', "Storage doesn't equal searchability. Critical insights remain buried in document silos.", 'Inadequate Tools', "Traditional DMS and CRM systems weren't built for deep document intelligence.", 'Business Impact', 'The result: missed context, delays, rework, and compliance risks.', 'Business teams are buried in documents. The tools aren’t helping. The risks are growing.'], '_id': '7c6a4b61-020d-490a-9543-cba3ff9e5a7f', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: In the image, a man is depicted sitting at a desk, visibly displaying signs of stress or overwhelm. He has his hands pressed against his temples, a common gesture indicating frustration or mental strain. The man appears to be in his thirties, sporting a neatly groomed beard and wearing a formal dark vest over a light-colored shirt. His expression reflects a sense of burden, likely due to the workload or tasks he is facing.
+
+Surrounding the man is a cluttered scene filled with stacks of documents and files, which convey a sense of chaos and the pressures of office work. The papers are variously colored, suggesting that they may be organized by category or importance, but their disarray emphasizes the overwhelming nature of his situation. There are several folders, perhaps containing important information or unfinished projects, adding to the feeling of being inundated with responsibilities.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1P4avX97Ky8ZHVj2tz8kT10V_-1dWj3Fn/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide2_20250709_214507_3.png', '_id': '0f67208a-0ad5-4c38-8263-95c3285d7a87', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Documents are no longer just records. They’re decisions waiting to be unlocked
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_title', 'slide_number': 11, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '27a012d4-3b00-43f7-92bd-c056a6fd8361', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: The background is slightly blurred, focusing attention on the man and the immediate piles of paperwork. This blurriness suggests a somewhat chaotic work environment, devoid of clarity. The colors used in the image are mostly muted and neutral, contributing to the heavy atmosphere of stress.
+
+The overall purpose of the image seems to be to illustrate the challenges and mental strain caused by high workloads or deadlines within a professional setting. It evokes empathy and understanding from viewers who may relate to these feelings of being overwhelmed at work. The visual elements work together to create a narrative about the modern work experience, emphasizing both the physical clutter of paperwork and the emotional burden it represents.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1P4avX97Ky8ZHVj2tz8kT10V_-1dWj3Fn/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide2_20250709_214507_3.png', '_id': 'ff6a8028-56dc-484e-8122-c321447b7913', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: GenAI-Powered Document Intelligence Platform
+Turn scattered documents into strategic insights—instantly, securely, and at scale.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 1, 'content_level': 0, 'layout': 'Slide 1 master', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': [], '_id': '15ccf3b2-ebe8-4108-9b36-6e148dd5702c', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+Document overload is slowing down business for several reasons:
+
+1. **Document Chaos**: Enterprises are dealing with thousands of unstructured documents across various formats and versions. This chaos makes it difficult to manage and retrieve necessary information efficiently.
+
+2. **Hidden Information**: Simply storing documents does not make them easily searchable. Critical insights often remain buried in document silos, making it challenging to access important information when needed.
+
+3. **Inadequate Tools**: Traditional Document Management Systems (DMS) and Customer Relationship Management (CRM) systems are not designed for deep document intelligence. They lack the capability to extract and utilize insights from documents effectively.
+
+4. **Business Impact**: The inability to manage documents efficiently leads to missed context, delays in decision-making, rework, and increased compliance risks. This results in a significant negative impact on business operations and productivity.
+
+Overall, the combination of these factors creates a burdensome environment where business teams are overwhelmed by documents, and existing tools fail to alleviate the situation, increasing the risks and inefficiencies in the business process.
+
+================================================================================
+Query: Discuss what business users gain
+Top 5 reranked documents:
+
+Document 1:
+Content: What Business Users Gain
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 4, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': ['What Business Users Gain'], '_id': '6cc3cd24-456c-4e65-83e2-8dc8ccaa0145', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: Beyond DL models, LayoutParser also promotes the sharing of entire doc-
+ument digitization pipelines. For example, sometimes the pipeline requires the
+combinationofmultipleDLmodelstoachievebetteraccuracy.Currently,pipelines
+are mainly described in academic papers and implementations are often not pub-
+licly available. To this end, the LayoutParser community platform also enables
+the sharing of layout pipelines to promote the discussion and reuse of techniques.
+For each shared pipeline, it has a dedicated project page, with links to the source
+code, documentation, and an outline of the approaches. A discussion panel is
+provided for exchanging ideas. Combined with the core LayoutParser library,
+users can easily build reusable components based on the shared pipelines and
+apply them to solve their unique problems.
+5 Use Cases
+Thecoreobjectiveof LayoutParseristomakeiteasiertocreatebothlarge-scale
+andlight-weightdocumentdigitizationpipelines.Large-scaledocumentprocessing
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmprwok9btu.pdf', 'page': 9, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '25629073-c6d2-4e5f-9508-770a6ba415e4', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: In summary, the image serves to inform and instruct stakeholders on the benefits of integrating AI into knowledge management practices. It conveys a clear narrative of moving from hidden data to enhanced, searchable knowledge, while ensuring compliance and leveraging existing expertise through the power of AI.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1hYTfqTGa_g3z_OahO-DRDi34Sv9TKgLw/view?usp=drive_link', 'image_index': 2, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide10_20250709_214507_2.png', '_id': '4eedf9cb-ef21-43b3-81b6-be122db59f77', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: Central to the graphic is "AI-Powered Knowledge Search." This indicates the deep integration of AI to facilitate more intelligent and efficient searching of knowledge assets, acting as a bridge between user inquiries and the knowledge base. The icon in this area—a hand holding a robot—suggests collaboration between human expertise and AI capabilities, emphasizing that AI enhances rather than replaces human talent in knowledge management.
+
+The right section focuses on "Ensure Regulatory Compliance," indicating that AI can assist organizations in adhering to necessary regulations. An icon depicting scales symbolizes balance, referencing the legal or regulatory aspects that organizations must navigate. This integration ensures that compliance is not only maintained but streamlined through advanced technological support.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1hYTfqTGa_g3z_OahO-DRDi34Sv9TKgLw/view?usp=drive_link', 'image_index': 2, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide10_20250709_214507_2.png', '_id': '52345e78-b91c-46fe-a676-6e084c8c751d', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: Overall, the image succinctly represents fundamental concepts in data architecture, appealing to audiences in tech, business, or education who may benefit from a visual cue that encapsulates these ideas. The clarity and straightforwardness of the design ensure that it communicates its message effectively to a broad audience.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1jyWpv-JIYqmUaN-CZ5A3i1lPBvyg-J5W/view?usp=drive_link', 'image_index': 18, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide5_20250709_214507_18.png', '_id': '662b77ae-f315-4cba-bdc4-7a692fd5da77', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+Business users gain several advantages from the integration of AI and the use of platforms like LayoutParser for document digitization and knowledge management. Here are the key benefits:
+
+1. **Improved Accuracy and Efficiency**: By utilizing AI-powered tools and combining multiple deep learning models, business users can achieve higher accuracy in document digitization processes. This leads to more reliable data extraction and processing, which is crucial for decision-making and operational efficiency.
+
+2. **Access to Shared Pipelines**: LayoutParser promotes the sharing of document digitization pipelines, allowing business users to access and implement proven techniques and methodologies. This reduces the need to develop solutions from scratch and encourages the reuse of effective strategies.
+
+3. **Enhanced Knowledge Management**: The integration of AI into knowledge management practices allows for more intelligent and efficient searching of knowledge assets. This facilitates better access to information, enabling users to find and utilize data more effectively.
+
+4. **Collaboration Between Human and AI**: The platform emphasizes the collaboration between human expertise and AI capabilities. This ensures that AI enhances human talent rather than replacing it, allowing business users to leverage both technological advancements and human insights.
+
+5. **Regulatory Compliance**: AI tools can assist organizations in maintaining and streamlining regulatory compliance. This is crucial for businesses that need to navigate complex legal and regulatory environments, ensuring that they adhere to necessary standards while optimizing their processes.
+
+6. **Scalability**: LayoutParser supports the creation of both large-scale and lightweight document digitization pipelines, making it adaptable to the needs of different businesses. This scalability allows organizations to implement solutions that fit their specific requirements and grow with their needs.
+
+Overall, business users gain improved operational capabilities, access to shared knowledge and tools, enhanced compliance, and the ability to effectively integrate AI into their workflows, leading to better outcomes and competitive advantages.
+
+================================================================================
+Query: Discuss what business users gain in sample.pptx
+Top 5 reranked documents:
+
+Document 1:
+Content: What Business Users Gain
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 4, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': ['What Business Users Gain'], '_id': '6cc3cd24-456c-4e65-83e2-8dc8ccaa0145', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: In summary, the image serves to inform and instruct stakeholders on the benefits of integrating AI into knowledge management practices. It conveys a clear narrative of moving from hidden data to enhanced, searchable knowledge, while ensuring compliance and leveraging existing expertise through the power of AI.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1hYTfqTGa_g3z_OahO-DRDi34Sv9TKgLw/view?usp=drive_link', 'image_index': 2, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide10_20250709_214507_2.png', '_id': '4eedf9cb-ef21-43b3-81b6-be122db59f77', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Central to the graphic is "AI-Powered Knowledge Search." This indicates the deep integration of AI to facilitate more intelligent and efficient searching of knowledge assets, acting as a bridge between user inquiries and the knowledge base. The icon in this area—a hand holding a robot—suggests collaboration between human expertise and AI capabilities, emphasizing that AI enhances rather than replaces human talent in knowledge management.
+
+The right section focuses on "Ensure Regulatory Compliance," indicating that AI can assist organizations in adhering to necessary regulations. An icon depicting scales symbolizes balance, referencing the legal or regulatory aspects that organizations must navigate. This integration ensures that compliance is not only maintained but streamlined through advanced technological support.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1hYTfqTGa_g3z_OahO-DRDi34Sv9TKgLw/view?usp=drive_link', 'image_index': 2, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide10_20250709_214507_2.png', '_id': '52345e78-b91c-46fe-a676-6e084c8c751d', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: The image depicts a modern digital workspace, highlighted by a blend of human interaction and advanced technology. In the foreground, a person is seen interacting with an abstract interface, which suggests a highly digital environment. The individual, whose upper body and hand gripping a computer mouse is visible, appears focused and engaged in a task involving the manipulation of this interface.
+
+The workspace features a sleek, minimalist keyboard resting on a wooden surface, complementing the emphasis on technology with a professional aesthetic. Surrounding the person is a vibrant digital display that showcases a variety of visual elements such as icons, symbols, and graphics. This energetic composition is set against a slightly blurred background that reinforces a sense of depth while maintaining focus on the user’s actions.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1lHfNAXWm_nL23tYcL9V4LemDj4LOkWXY/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide7_20250709_214507_3.png', '_id': 'cf6dd91a-a182-4b70-a524-5be3c9711c0c', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: The color scheme is somewhat subdued, relying on a neutral palette typical of a professional setting, which may serve to focus attention on the highlighted digital elements rather than the background. The hand appears slightly blurred, enhancing the interactive aspect of the scene while drawing attention to the action of engaging with the digital interface.
+
+Overall, the image conveys a narrative of modern digital collaboration and data management, illustrating how users interact with technology to organize and access information. The seamless integration of physical and digital components speaks to the increasing relevance of cloud services and digital workflows in everyday professional tasks, effectively showcasing the dynamics of contemporary work habits.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1xGaq7FSgjTzLGajK-0HHz6AgQMERzsqT/view?usp=drive_link', 'image_index': 1, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide5_20250709_214507_1.png', '_id': 'e2603bda-010d-4556-8031-37c19974c109', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+Business users gain several advantages from integrating AI into knowledge management practices, as depicted in the image from sample.pptx. These benefits include:
+
+1. **Enhanced Knowledge Search**: AI-powered search capabilities allow users to efficiently and intelligently access knowledge assets. This integration acts as a bridge between user inquiries and the knowledge base, making it easier to find relevant information quickly.
+
+2. **Collaboration Between Human and AI**: The image emphasizes the collaboration between human expertise and AI capabilities. AI enhances human talent rather than replacing it, allowing users to leverage existing expertise more effectively.
+
+3. **Regulatory Compliance**: AI assists organizations in adhering to necessary regulations, ensuring compliance is maintained and streamlined. This is symbolized by the scales icon, which represents the balance and legal aspects organizations must navigate.
+
+4. **Modern Digital Workspace**: The image depicts a highly digital environment where users interact with advanced technology. This setup supports efficient data management and organization, showcasing the dynamics of contemporary work habits.
+
+5. **Professional Aesthetic**: The sleek and minimalist design of the workspace, combined with a neutral color palette, focuses attention on digital elements and enhances the professional setting.
+
+Overall, business users gain improved efficiency, compliance, and collaboration through the integration of AI into their knowledge management practices, as well as a modern and professional digital workspace that supports their tasks.
+
+================================================================================
+Query: Discuss the Ashnik's approach from chaos to clarity
+Top 5 reranked documents:
+
+Document 1:
+Content: Our Approach: From Chaos to Clarity
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 3, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': ['Our Approach: From Chaos to Clarity'], '_id': '99eb392d-657f-4e20-86f7-8db3e70b3af7', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: Ashinik’s Approach to K8s setup: Control planes managing nodes
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'heading2', 'style': 'heading 2', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', '_id': '02cdbe4f-6a9c-4de3-8a5f-d40a0886dab9', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Towards the bottom of the image, there is a white band that horizontally stretches across the width, creating a strong visual anchor. Within this band, a web address, "www.ashnik.com," is prominently displayed in a clear, bold blue font. This text is set apart from the background, ensuring it catches the viewer's attention. To the right of the text, there is a blue rectangular box that contains a logo. The logo features a stylized figure resembling a bird or a swoosh, lending an impression of agility or speed, and is also rendered in a similar blue hue as the website text.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1ZwO6o_iH-A5_ObLFSAEs4qXa0L75c8xa/view?usp=drive_link', 'image_index': 1, 'image_extension': '.jpg', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide1_20250709_214507_1.jpg', '_id': 'b34c13d2-1702-4348-ab88-cc58d3d0ee60', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: Ashnik’s team can augment the capabilities that may be missing in the vanilla open source version of Kubernetes with other OSS software / services:
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'paragraph', 'style': 'normal', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', '_id': '130b9fd2-6979-4a0c-a3be-7f62c04601d1', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: Networking	CNI plugin (Calico, Cilium, etc.)	Pod-to-pod networking	Managed by platform team (Ashnik can augment)
+Ingress / Service Mesh	Ingress Controller (NGINX, Traefik)	Routes external traffic	Managed by platform team (Ashnik can augment)
+	Service Mesh (Istio, Linkerd)	East-west service comm	Managed by platform team (Ashnik can augment)
+Storage	CSI Drivers	Attach/detach storage	Managed via storage integrations (Ashnik can support)
+Security	RBAC, PSP, NetworkPolicy	Native security controls	Managed by platform & security team (Ashnik can support)
+Observability	Metrics-server	Cluster metrics	Managed by SRE (Ashnik)
+	Prometheus, Grafana	Monitoring stack	Managed by SRE (Ashnik)
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'table', 'columns': ['Layer', 'Component', 'Description', 'Who Manages'], 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', '_id': '743d896d-a996-475d-b4f9-491d523d6089', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+Ashnik's approach, titled "From Chaos to Clarity," focuses on enhancing and streamlining Kubernetes (K8s) setups by effectively managing control planes and nodes. This approach involves augmenting the capabilities of the standard open-source version of Kubernetes with additional open-source software and services to address potential gaps and improve functionality.
+
+Key elements of Ashnik's approach include:
+
+1. **Networking**: Ashnik enhances pod-to-pod networking using CNI plugins like Calico and Cilium. These are managed by the platform team, with Ashnik providing additional support to ensure robust networking capabilities.
+
+2. **Ingress and Service Mesh**: For routing external traffic, Ashnik employs Ingress Controllers such as NGINX and Traefik. They also use service meshes like Istio and Linkerd to manage east-west service communication. Both are managed by the platform team, with Ashnik offering augmentation services.
+
+3. **Storage**: Ashnik supports storage management through CSI drivers, facilitating attach/detach operations via storage integrations. This ensures seamless storage management, with Ashnik providing necessary support.
+
+4. **Security**: Native security controls, including RBAC, PSP, and NetworkPolicy, are managed by the platform and security teams. Ashnik supports these efforts to maintain a secure Kubernetes environment.
+
+5. **Observability**: Ashnik manages cluster metrics using the metrics-server and provides a comprehensive monitoring stack with Prometheus and Grafana. These observability tools are managed by the SRE team, with Ashnik ensuring effective monitoring and metrics collection.
+
+Overall, Ashnik's approach transforms the complexity and potential chaos of Kubernetes setups into a clear, manageable, and efficient system by leveraging additional open-source solutions and expert management.
+
+================================================================================
+Query: what is the approach from chaos to clarity
+Top 5 reranked documents:
+
+Document 1:
+Content: Our Approach: From Chaos to Clarity
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 3, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': ['Our Approach: From Chaos to Clarity'], '_id': '99eb392d-657f-4e20-86f7-8db3e70b3af7', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: The background is slightly blurred, focusing attention on the man and the immediate piles of paperwork. This blurriness suggests a somewhat chaotic work environment, devoid of clarity. The colors used in the image are mostly muted and neutral, contributing to the heavy atmosphere of stress.
+
+The overall purpose of the image seems to be to illustrate the challenges and mental strain caused by high workloads or deadlines within a professional setting. It evokes empathy and understanding from viewers who may relate to these feelings of being overwhelmed at work. The visual elements work together to create a narrative about the modern work experience, emphasizing both the physical clutter of paperwork and the emotional burden it represents.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1P4avX97Ky8ZHVj2tz8kT10V_-1dWj3Fn/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide2_20250709_214507_3.png', '_id': 'ff6a8028-56dc-484e-8122-c321447b7913', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Conceptual View
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'heading1', 'style': 'heading 1', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', '_id': '8dc27c21-4ec2-4acb-8a5d-80c636911afc', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: In the image, a man is depicted sitting at a desk, visibly displaying signs of stress or overwhelm. He has his hands pressed against his temples, a common gesture indicating frustration or mental strain. The man appears to be in his thirties, sporting a neatly groomed beard and wearing a formal dark vest over a light-colored shirt. His expression reflects a sense of burden, likely due to the workload or tasks he is facing.
+
+Surrounding the man is a cluttered scene filled with stacks of documents and files, which convey a sense of chaos and the pressures of office work. The papers are variously colored, suggesting that they may be organized by category or importance, but their disarray emphasizes the overwhelming nature of his situation. There are several folders, perhaps containing important information or unfinished projects, adding to the feeling of being inundated with responsibilities.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1P4avX97Ky8ZHVj2tz8kT10V_-1dWj3Fn/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide2_20250709_214507_3.png', '_id': '0f67208a-0ad5-4c38-8263-95c3285d7a87', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: Given the uniformity and lack of distractions, the image invites a focus on the content that might be added later, while also fostering a sense of tranquility and clarity. This background may be particularly effective in environments where a calm, professional, or creative ambiance is desired. Overall, the image effectively balances artistry with usability, ensuring it can complement a variety of applications.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1MXBEkaL2j7OiMI1DmY8E--DSZjMPJ1-D/view?usp=drive_link', 'image_index': 21, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide9_20250709_214507_21.png', '_id': '170e9938-176d-45da-af25-b4fae091ab5c', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+The approach from chaos to clarity involves transforming a chaotic and overwhelming work environment into one that is more organized and clear. The image described in the context illustrates this by showing a man overwhelmed by paperwork, symbolizing the chaos and mental strain of high workloads. The blurriness of the background and the muted colors emphasize the chaotic atmosphere. The approach likely involves organizing the clutter, prioritizing tasks, and creating a more structured and manageable workflow to alleviate stress and bring about clarity. This transformation aims to reduce the emotional burden and improve the overall work experience by fostering a sense of tranquility and focus.
+
+================================================================================
+Query: Discuss the data preparation pipeline
+Top 5 reranked documents:
+
+Document 1:
+Content: Data Preparation Pipeline
+Raw Data
+PDF, Word, CSV documents from multiple sources
+Pre-processing
+Text extraction, cleanup, tokenization and chunking
+Storage
+MinIO, S3 or Azure Blob with Elasticsearch/Opensearch
+Processed Data
+Clean, structured data ready for AI processing
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 5, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': ['Data Preparation Pipeline', 'Raw Data', 'PDF, Word, CSV documents from multiple sources', 'Pre-processing', 'Text extraction, cleanup, tokenization and chunking', 'Storage', 'MinIO, S3 or Azure Blob with Elasticsearch/Opensearch', 'Processed Data', 'Clean, structured data ready for AI processing'], '_id': 'ec9e49dc-733d-4778-96f6-bdfc3f2ed38c', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: Once text extraction is complete, the workflow proceeds to "Chunking," where the extracted text is divided into smaller segments, each containing approximately 200 words. This helps in managing and processing the content more efficiently. Following this, the next phase involves "Add Metadata," where additional data points, such as document identifiers and chunk identifiers, are embedded into the processed chunks to support organization and retrieval later on.
+
+After this processing route, the output is directed into another S3 Bucket labeled "processed," which indicates that the documents have now been prepped for further usage or analysis. From this processed bucket, a final action is signified by "Trigger Embedding Pipeline." This indicates the initiation of additional processing mechanisms that may prepare the text data for machine learning algorithms or similar applications.
+Metadata: {'source': 'https://drive.google.com/file/d/1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ/view?usp=drive_link', 'file_type': 'raw_image', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1bsOvdUFeKdmqF4OXN3k2cOBusFP2wBRe/view?usp=drive_link', 'image_index': 0, 'image_extension': 'png', 'image_format': 'png', 'image_mode': 'RGBA', 'image_width': 1982, 'image_height': 1272, 'aspect_ratio': 1.56, 'file_size': 176287, 'created_at': '2025-07-09T21:44:30.669856', 'modified_at': '2025-07-09T21:44:30.671299', 'drive_file_id': '1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ', 'drive_file_name': 'sampleimage.png', 'image_file_name': 'tmp61ubfbac.png', '_id': 'ebdd0bac-2edf-4485-9b6f-29654be3320f', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: The layout of the diagram emphasizes the sequential nature of these operations, using arrows to indicate the flow of information from one step to the next, creating a clear visual path through the workflow. The color-coding highlights key processes, differentiating various components by their roles in this extraction and processing workflow. Overall, this diagram serves to inform viewers about the systematic flow of document processing, from initial upload through to eventual analysis, outlining each critical stage in an organized manner.
+Metadata: {'source': 'https://drive.google.com/file/d/1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ/view?usp=drive_link', 'file_type': 'raw_image', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1bsOvdUFeKdmqF4OXN3k2cOBusFP2wBRe/view?usp=drive_link', 'image_index': 0, 'image_extension': 'png', 'image_format': 'png', 'image_mode': 'RGBA', 'image_width': 1982, 'image_height': 1272, 'aspect_ratio': 1.56, 'file_size': 176287, 'created_at': '2025-07-09T21:44:30.669856', 'modified_at': '2025-07-09T21:44:30.671299', 'drive_file_id': '1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ', 'drive_file_name': 'sampleimage.png', 'image_file_name': 'tmp61ubfbac.png', '_id': '5ab048c8-5377-45bc-9986-26e8931c14ba', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: The image presents a detailed diagram illustrating the Japanese Document Digitization Pipeline, alongside associated modules from a system referred to as "LayoutParser." The layout is divided into two main sections: a light blue area on the left representing the digitization pipeline and a pink area on the right symbolizing supportive modules that enhance the digitization process.
+
+On the left side, the blue section outlines a series of sequential tasks that are part of the documentation digitization workflow. It begins with "Annotate Layout Dataset," indicating the initial step where relevant datasets are prepared, likely involving labeling or marking up data for better model training. This element is followed by an arrow pointing downward to "Layout Detection," which suggests a process where the layout of the documents is analyzed and identified, possibly determining the structural arrangement of text and images.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1sivyvy1YRmXO0Dn6ZPUVHzwCm38qtW5b/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmprwok9btu_20250709_214921_3.png', '_id': '90f34c11-0c5c-4b4e-9563-0518e2b230cb', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: Continuing downward, the next block reads "Post-processing," hinting that after layout detection, there is a necessary refinement of the detected outputs, which might include removing noise or correcting errors. Below this, "Text Recognition" is indicated, a crucial phase that likely involves employing optical character recognition (OCR) techniques to convert the detected text into a machine-readable format.
+
+The last step in the blue section is "Visualization & Export." This implies that once the text and layout are processed and recognized, the resulting data can be visualized for analysis and then exported for further use or storage.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1sivyvy1YRmXO0Dn6ZPUVHzwCm38qtW5b/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmprwok9btu_20250709_214921_3.png', '_id': 'c0e9165e-2536-4bed-bef8-4fe10d37827a', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+The data preparation pipeline is a structured workflow designed to transform raw data into a clean, structured format ready for AI processing. It involves several key stages:
+
+1. **Raw Data Collection**: The pipeline begins with the collection of raw data from various sources, including PDF, Word, and CSV documents. These documents may contain unstructured or semi-structured data that needs to be processed.
+
+2. **Pre-processing**: This stage involves several sub-tasks:
+   - **Text Extraction**: Extracting text from the raw documents, which may involve using OCR for scanned documents or parsing text from digital formats.
+   - **Cleanup**: Removing any unwanted characters, formatting issues, or noise from the extracted text to ensure it is clean and usable.
+   - **Tokenization and Chunking**: Breaking down the text into smaller, manageable segments or chunks, each containing approximately 200 words. This helps in efficient processing and analysis of the content.
+
+3. **Storage**: The processed data is stored in a structured format using storage solutions like MinIO, S3, or Azure Blob, with indexing capabilities provided by Elasticsearch or Opensearch. This ensures that the data is organized and easily retrievable for further processing.
+
+4. **Processed Data**: At this stage, the data is clean and structured, ready for AI processing. Additional metadata, such as document and chunk identifiers, is added to support organization and retrieval.
+
+5. **Trigger Embedding Pipeline**: Once the data is stored in the "processed" S3 bucket, it triggers the embedding pipeline. This step involves further processing, potentially preparing the text data for machine learning algorithms or other analytical applications.
+
+The pipeline is visually represented with a diagram that uses arrows to indicate the flow of information from one step to the next, emphasizing the sequential nature of the operations. Color-coding is used to differentiate key processes and components, providing a clear and organized overview of the document processing workflow from initial upload to eventual analysis.
+
+================================================================================
+Query: Discuss the genai integration architecture
+Top 5 reranked documents:
+
+Document 1:
+Content: GenAI Integration Architecture
+Processed Data
+Clean, structured
+document data
+Vector Database
+Elasticsearch/Opensearch with dense vectors
+LLM Processing
+Advanced semantic understanding of queries
+User Interface
+Natural language chatbot for document interaction
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 6, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': ['GenAI Integration Architecture', 'Processed Data', 'Clean, structured\ndocument data', 'Vector Database', 'Elasticsearch/Opensearch with dense vectors', 'LLM Processing', 'Advanced semantic understanding of queries', 'User Interface', 'Natural language chatbot for document interaction'], '_id': '979c5efa-d4a3-4e7e-b8bd-d3fa6ce3d99d', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: GenAI-Powered Document Intelligence Platform
+Turn scattered documents into strategic insights—instantly, securely, and at scale.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 1, 'content_level': 0, 'layout': 'Slide 1 master', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': [], '_id': '15ccf3b2-ebe8-4108-9b36-6e148dd5702c', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Following the data flow, there are sections dedicated to compliance reporting and consent management services. This suggests a focus on adhering to regulations pertaining to data protection (like GDPR and RBI), highlighting the system's commitment to privacy and legal standards.
+
+Arrows and connecting lines throughout the diagram indicate the flow of information between the various components, suggesting a coordinated interaction where security, data gathering, and user management overlap seamlessly. The layout
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1haqAEM3iS9eCs7xVig5-5JoKL_Bnc_69/view?usp=drive_link', 'image_index': 1, 'image_extension': '.png', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmpqxw95j6e_20250709_215054_1.png', '_id': 'db170a4c-d629-40b1-93e9-df531e700d09', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: To the right of this layer, the “Admin Management Layer” is prominently featured, encapsulated within a shaded area that distinguishes it from other sections. This layer showcases various pods essential for administrative functions. For instance, there are pods dedicated to authentication (Auth Service Pod) that manage identity and access, alongside others that handle auditing and session management. These pods are interconnected with lines, indicating a flow of information and function between them, supporting tasks related to user management and policy enforcement.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1-HaKwn56rS1kKFEnxqz8_-NtJWt-P8Ft/view?usp=drive_link', 'image_index': 2, 'image_extension': '.png', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmpqxw95j6e_20250709_215054_2.png', '_id': 'fe20a69a-7fa2-4c97-9b56-0906e8fed081', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: The next section is the “Microservices Layer (Core Application Containers),” which contains a collection of service pods critical to the application's functionalities. This layer includes various components such as notification services, session management services, and database connections (e.g., Audit Service Pod, Notification Service Pod). Clarity is provided through labeled arrows that depict interactions and data flow among these microservices, evidencing a structured communication pathway within the architecture.
+
+Below this layer lies the “Observability & Monitoring Layer.” This section features tools for monitoring application performance, such as Prometheus for metrics collection and ELK Stack components for logging and analysis. It illustrates the importance of tracking application health and performance over time, promoting a proactive management approach.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1-HaKwn56rS1kKFEnxqz8_-NtJWt-P8Ft/view?usp=drive_link', 'image_index': 2, 'image_extension': '.png', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmpqxw95j6e_20250709_215054_2.png', '_id': '092356a1-6743-4165-afc1-e0ff68ade4a4', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+The GenAI Integration Architecture is designed to transform scattered documents into strategic insights efficiently, securely, and at scale. It leverages several key components and layers to achieve this goal:
+
+1. **Processed Data**: The architecture begins with clean, structured document data, which is essential for accurate analysis and insights.
+
+2. **Vector Database**: The system uses Elasticsearch or Opensearch with dense vectors to store and manage data. This allows for efficient retrieval and advanced search capabilities, particularly useful for handling large volumes of document data.
+
+3. **LLM Processing**: Large Language Models (LLMs) are employed to provide advanced semantic understanding of queries. This enables the system to interpret and respond to user queries with high accuracy and relevance.
+
+4. **User Interface**: A natural language chatbot serves as the user interface, allowing users to interact with the document data intuitively. This interface simplifies the process of querying and retrieving information from the document database.
+
+5. **Compliance and Consent Management**: The architecture includes dedicated sections for compliance reporting and consent management services. This highlights a strong focus on adhering to data protection regulations, such as GDPR and RBI, ensuring that the system maintains high privacy and legal standards.
+
+6. **Admin Management Layer**: This layer is crucial for administrative functions, featuring various pods for tasks like authentication, auditing, and session management. These pods are interconnected, facilitating seamless user management and policy enforcement.
+
+7. **Microservices Layer**: The core application functionalities are housed in this layer, which includes service pods for notifications, session management, and database connections. The structured communication pathways among these microservices ensure efficient operation and data flow.
+
+8. **Observability & Monitoring Layer**: This layer is dedicated to monitoring application performance. Tools like Prometheus and the ELK Stack are used for metrics collection and logging, respectively. This setup supports proactive management by tracking application health and performance over time.
+
+Overall, the GenAI Integration Architecture is a comprehensive system that combines advanced data processing, compliance adherence, and robust administrative and monitoring capabilities to deliver strategic insights from document data.
+
+================================================================================
+Query: discuss the enterprise-grade security
+Top 5 reranked documents:
+
+Document 1:
+Content: Enterprise-Grade Security
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 7, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': ['Enterprise-Grade Security'], '_id': '3cba1c0b-6b1f-4d7f-bfde-017d099edb70', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: The image appears to be a detailed architecture diagram or mapping for a comprehensive digital service framework, focusing on user interactions, security, and data management. At the top level, it delineates a user base categorized into three groups: customers, partners, and internal staff. This foundational layer emphasizes the different roles that individuals may play within the overall system.
+
+Connected to this user layer is a series of security components, beginning with a Web Application Firewall. This element serves as the first line of defense against web attacks and is linked to various existing platforms like CloudArmor or AWS WAF, indicating that it may be cloud-based and dynamically adaptable to threats. Adjacent to this are two additional protective measures: DDoS Protection, also encapsulating CloudArmor, and an Ingress Controller, which features tools such as NGINX and Traefik. These connectors are crucial in managing incoming traffic safely.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1haqAEM3iS9eCs7xVig5-5JoKL_Bnc_69/view?usp=drive_link', 'image_index': 1, 'image_extension': '.png', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmpqxw95j6e_20250709_215054_1.png', '_id': 'bceaca35-0063-4b41-b376-25bfc464f36f', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Auth Service	OAuth2.0, OpenID Connect compliant identity provider issuing access tokens; requires secure token storage, PKI infrastructure, and refresh token rotation logic.
+MFA Service	Multi-Factor Authentication using OTP, TOTP, WebAuthn, device binding; complexities around synchronizing OTPs, clock drift, device compatibility.
+Identity Service	Manages PII, KYC data, tokenized sensitive data fields; requires tight access control, encryption-at-rest, and compliance with RBI/KYC norms.
+RBAC Service	Role-Based & Attribute-Based Access Control enforcing granular permissions; complexity increases exponentially with nested roles & dynamic policies.
+Federation Service	Integrates external IdPs (Aadhaar eKYC, PAN, UIDAI, enterprise IdPs); complexity lies in API integrations, legal contracts, and data privacy regulations.
+Session Service	Manages active sessions, refresh token revocation, blacklisting; requires low-latency access for high-volume API consumers.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'table', 'columns': ['Component', 'Description (with technical details & complexities)'], 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', '_id': '62650649-51d0-492b-97b8-0df9abd53c92', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: Component	Description (with technical details & complexities)
+User	External users (customers, partners) and internal staff accessing services via web/mobile, needing identity assurance.
+WAF (Web Application Firewall)	Filters common attack vectors (OWASP Top 10); requires proper rule tuning to avoid blocking valid requests while mitigating attacks.
+DDoS Protection	Absorbs volumetric traffic spikes; complex to test under real load, must integrate with ISP-level defenses for large NBFCs.
+Ingress Controller	Kubernetes native ingress (NGINX/Traefik/Istio) that routes traffic inside the cluster; needs TLS termination, path-based routing, and scalability tuning.
+API Gateway	Entry point for all APIs (Apigee/Kong/Istio Gateway); handles authentication, quotas, throttling, analytics, complex routing rules.
+Service Mesh	Manages east-west traffic (Istio/Linkerd); mTLS, retries, circuit breaking, distributed tracing, but increases operational complexity.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'table', 'columns': ['Component', 'Description (with technical details & complexities)'], 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', '_id': '55c92958-6dbf-48b4-a638-40dda8c08e45', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: Crypto Service	Manages encryption keys, integrates with HSMs; high complexity due to key lifecycle, rotation, audit trails, and legal compliance.
+Auth DB	Stores hashed credentials, token state, keys; requires extremely secure storage, encryption, and limited administrative access.
+MFA DB	Stores device bindings, OTP states; requires synchronized expiry management and auditability of factor usage.
+Identity DB	Stores PII & KYC; tokenization, field-level encryption, and secure access layers make implementation non-trivial.
+RBAC DB	Stores role assignments and permission mappings; complexity grows with fine-grained, hierarchical access models.
+Federation DB	Stores third-party identity mapping; requires careful data minimization, token exchange mappings, and federated logout support.
+Session DB	Short-lived session tokens & blacklists; highly read/write intensive, often requires in-memory caching layer (e.g., Redis).
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'table', 'columns': ['Component', 'Description (with technical details & complexities)'], 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', '_id': '9e60adc0-bccc-4283-984b-9d86c35c24ec', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+Enterprise-grade security refers to a comprehensive and robust security framework designed to protect digital services and data at a large scale, typically for organizations with complex needs such as large enterprises or financial institutions. The architecture described in the context outlines several key components and services that contribute to this level of security:
+
+1. **User Base and Roles**: The system categorizes users into customers, partners, and internal staff, each with different access needs and security requirements. This foundational layer ensures that security measures are tailored to the specific roles and interactions of each user group.
+
+2. **Web Application Firewall (WAF)**: This is the first line of defense against web-based attacks, filtering out common threats such as those listed in the OWASP Top 10. The WAF must be properly configured to balance security with usability, avoiding false positives that could block legitimate traffic.
+
+3. **DDoS Protection**: This component is crucial for absorbing and mitigating distributed denial-of-service attacks, which can overwhelm systems with traffic. Effective DDoS protection requires integration with ISP-level defenses, especially for large organizations like non-banking financial companies (NBFCs).
+
+4. **Ingress Controller**: Used in Kubernetes environments, ingress controllers like NGINX or Traefik manage incoming traffic, providing TLS termination, path-based routing, and scalability. These controllers ensure that traffic is securely routed to the appropriate services within the cluster.
+
+5. **Authentication and Identity Services**: These include OAuth2.0 and OpenID Connect compliant identity providers, multi-factor authentication (MFA), and identity management services. They ensure secure access through token-based authentication, device binding, and management of personally identifiable information (PII) and know-your-customer (KYC) data.
+
+6. **Role-Based and Attribute-Based Access Control (RBAC/ABAC)**: These services enforce granular permissions based on user roles and attributes, allowing for fine-grained access control. The complexity of these systems increases with the number of roles and dynamic policies.
+
+7. **Federation Service**: This integrates external identity providers, facilitating single sign-on and identity federation across different systems. It involves complex API integrations and compliance with data privacy regulations.
+
+8. **Session Management**: This service handles active sessions, token revocation, and blacklisting, requiring low-latency access for high-volume API consumers.
+
+9. **Crypto Service**: Manages encryption keys and integrates with hardware security modules (HSMs) to ensure secure key lifecycle management, rotation, and compliance with legal requirements.
+
+10. **Dat
+
+================================================================================
+Query: discuss the enterprise-grade security in the ppt
+Top 5 reranked documents:
+
+Document 1:
+Content: Enterprise-Grade Security
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 7, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': ['Enterprise-Grade Security'], '_id': '3cba1c0b-6b1f-4d7f-bfde-017d099edb70', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: The image appears to be a detailed architecture diagram or mapping for a comprehensive digital service framework, focusing on user interactions, security, and data management. At the top level, it delineates a user base categorized into three groups: customers, partners, and internal staff. This foundational layer emphasizes the different roles that individuals may play within the overall system.
+
+Connected to this user layer is a series of security components, beginning with a Web Application Firewall. This element serves as the first line of defense against web attacks and is linked to various existing platforms like CloudArmor or AWS WAF, indicating that it may be cloud-based and dynamically adaptable to threats. Adjacent to this are two additional protective measures: DDoS Protection, also encapsulating CloudArmor, and an Ingress Controller, which features tools such as NGINX and Traefik. These connectors are crucial in managing incoming traffic safely.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1haqAEM3iS9eCs7xVig5-5JoKL_Bnc_69/view?usp=drive_link', 'image_index': 1, 'image_extension': '.png', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmpqxw95j6e_20250709_215054_1.png', '_id': 'bceaca35-0063-4b41-b376-25bfc464f36f', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Component	Description (with technical details & complexities)
+User	External users (customers, partners) and internal staff accessing services via web/mobile, needing identity assurance.
+WAF (Web Application Firewall)	Filters common attack vectors (OWASP Top 10); requires proper rule tuning to avoid blocking valid requests while mitigating attacks.
+DDoS Protection	Absorbs volumetric traffic spikes; complex to test under real load, must integrate with ISP-level defenses for large NBFCs.
+Ingress Controller	Kubernetes native ingress (NGINX/Traefik/Istio) that routes traffic inside the cluster; needs TLS termination, path-based routing, and scalability tuning.
+API Gateway	Entry point for all APIs (Apigee/Kong/Istio Gateway); handles authentication, quotas, throttling, analytics, complex routing rules.
+Service Mesh	Manages east-west traffic (Istio/Linkerd); mTLS, retries, circuit breaking, distributed tracing, but increases operational complexity.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'table', 'columns': ['Component', 'Description (with technical details & complexities)'], 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', '_id': '55c92958-6dbf-48b4-a638-40dda8c08e45', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: Flowing to the right is an "Application Layer," encapsulated within a light yellow zone. This layer outlines various service deployments, such as Identity Service and RBAC (Role-Based Access Control) Service Deployment, showing the complexity of managing user and authority structures within the system. Each service deployment directly connects to its respective databases, reinforcing the system's architecture that integrates application logic with data storage. This network of interactions implies a sequence where service functions require consistent and secure interactions with the databases.
+
+Above these elements, multiple tools enhancing functionality are represented, such as Prometheus for metrics collection and Grafana for visualizing these metrics. There are also mentions of service mesh features for improving communication security using mTLS, a requirement for modern microservices interacting with one another.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1oDmYZwQ-jaCCGBvLNiUR5rSbGQHpqBmP/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmpqxw95j6e_20250709_215054_0.png', '_id': 'df879004-076a-4b8f-8f8b-217015ea4fb1', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: Following the data flow, there are sections dedicated to compliance reporting and consent management services. This suggests a focus on adhering to regulations pertaining to data protection (like GDPR and RBI), highlighting the system's commitment to privacy and legal standards.
+
+Arrows and connecting lines throughout the diagram indicate the flow of information between the various components, suggesting a coordinated interaction where security, data gathering, and user management overlap seamlessly. The layout
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1haqAEM3iS9eCs7xVig5-5JoKL_Bnc_69/view?usp=drive_link', 'image_index': 1, 'image_extension': '.png', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmpqxw95j6e_20250709_215054_1.png', '_id': 'db170a4c-d629-40b1-93e9-df531e700d09', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+The enterprise-grade security in the presentation is structured around a comprehensive digital service framework that emphasizes robust protection measures across different layers of the system. Here's a detailed discussion of the security components:
+
+1. **User Layer**: The system categorizes users into three groups: customers, partners, and internal staff. Each group requires identity assurance to ensure secure access to services via web or mobile platforms. This foundational layer highlights the importance of role-based access and identity management in maintaining security.
+
+2. **Web Application Firewall (WAF)**: Serving as the first line of defense, the WAF filters common attack vectors, such as those listed in the OWASP Top 10. It requires careful rule tuning to balance security and usability, ensuring that legitimate requests are not blocked while mitigating potential attacks. The WAF is integrated with cloud-based platforms like CloudArmor or AWS WAF, allowing for dynamic threat adaptation.
+
+3. **DDoS Protection**: This component is designed to absorb volumetric traffic spikes, protecting the system from distributed denial-of-service attacks. It is complex to test under real load conditions and must integrate with ISP-level defenses, especially for large non-banking financial companies (NBFCs), to ensure comprehensive protection.
+
+4. **Ingress Controller**: Utilizing Kubernetes-native ingress solutions like NGINX, Traefik, or Istio, the ingress controller manages incoming traffic within the cluster. It handles TLS termination, path-based routing, and requires scalability tuning to efficiently route traffic while maintaining security.
+
+5. **API Gateway**: Acting as the entry point for all APIs, the API Gateway (using tools like Apigee, Kong, or Istio Gateway) manages authentication, quotas, throttling, and analytics. It supports complex routing rules and ensures secure and efficient API interactions.
+
+6. **Service Mesh**: This component manages east-west traffic within the system, using solutions like Istio or Linkerd. It provides features such as mutual TLS (mTLS) for secure communication, retries, circuit breaking, and distributed tracing. While it enhances security and observability, it also increases operational complexity.
+
+7. **Application Layer Security**: Within the application layer, services like Identity Service and RBAC Service Deployment are crucial for managing user identities and access rights. These services are directly connected to their respective databases, ensuring secure and consistent interactions between application logic and data storage.
+
+8. **Compliance and Consent Management**: The system includes sections dedicated to compliance reporting and consent management services, emphasizing adherence to data protection regulations such as GDPR and RBI guidelines. This
+
+================================================================================
+Query: discuss the 2-week pilot program
+Top 5 reranked documents:
+
+Document 1:
+Content: 2-Week Pilot Program
+You Provide
+~50 sample documents and specific use cases you want to solve.
+We Deploy
+Working AI interface with semantic search and document chat capabilities.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 8, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': ['2-Week Pilot Program', 'You Provide', '~50 sample documents and specific use cases you want to solve.', 'We Deploy', 'Working AI interface with semantic search and document chat capabilities.'], '_id': '0f684cf0-e8a3-4f3f-836c-eac58d73de20', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Content: You May Be Wondering...
+Question
+Answer
+Do we need to replace our DMS?
+No. This works alongside your existing systems.
+Is our data safe?
+100%. All data stays within your control.
+Will AI fabricate content?
+No. Answers are grounded in your documents with traceable sources.
+Do we need to tag each file?
+Not at all. AI handles semantic understanding.
+Can we try it on our data?
+Yes. We offer a secure, quick-start pilot.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 9, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': ['You May Be Wondering...', 'Question', 'Answer', 'Do we need to replace our DMS?', 'No. This works alongside your existing systems.', 'Is our data safe?', '100%. All data stays within your control.', 'Will AI fabricate content?', 'No. Answers are grounded in your documents with traceable sources.', 'Do we need to tag each file?', 'Not at all. AI handles semantic understanding.', 'Can we try it on our data?', 'Yes. We offer a secure, quick-start pilot.'], '_id': '9aa8a626-e210-43e6-b58e-6c4e59419298', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Content: Beyond DL models, LayoutParser also promotes the sharing of entire doc-
+ument digitization pipelines. For example, sometimes the pipeline requires the
+combinationofmultipleDLmodelstoachievebetteraccuracy.Currently,pipelines
+are mainly described in academic papers and implementations are often not pub-
+licly available. To this end, the LayoutParser community platform also enables
+the sharing of layout pipelines to promote the discussion and reuse of techniques.
+For each shared pipeline, it has a dedicated project page, with links to the source
+code, documentation, and an outline of the approaches. A discussion panel is
+provided for exchanging ideas. Combined with the core LayoutParser library,
+users can easily build reusable components based on the shared pipelines and
+apply them to solve their unique problems.
+5 Use Cases
+Thecoreobjectiveof LayoutParseristomakeiteasiertocreatebothlarge-scale
+andlight-weightdocumentdigitizationpipelines.Large-scaledocumentprocessing
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmprwok9btu.pdf', 'page': 9, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '25629073-c6d2-4e5f-9508-770a6ba415e4', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Content: the technical background to implement them from scratch. 2) Document images
+contain diverse and disparate patterns across domains, and customized training
+is often required to achieve a desirable detection accuracy. Currently there is no
+full-fledged infrastructure for easily curating the target document image datasets
+and fine-tuning or re-training the models. 3) DIA usually requires a sequence of
+modelsandotherprocessingtoobtainthefinaloutputs.Oftenresearchteamsuse
+DL models and then perform further document analyses in separate processes,
+and these pipelines are not documented in any central location (and often not
+documented at all). This makes it difficult for research teams to learn about how
+full pipelines are implemented and leads them to invest significant resources in
+reinventing the DIA wheel.
+LayoutParserprovidesaunifiedtoolkittosupportDL-baseddocumentimage
+analysisandprocessing.Toaddresstheaforementionedchallenges,LayoutParser
+is built with the following components:
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmprwok9btu.pdf', 'page': 1, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': 'e07c6ce3-eb3e-4875-908c-02962633e61b', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Content: 10 Z. Shen et al.
+Fig.4: Illustration of (a) the original historical Japanese document with layout
+detectionresultsand(b)arecreatedversionofthedocumentimagethatachieves
+muchbettercharacterrecognitionrecall.Thereorganizationalgorithmrearranges
+the tokens based on the their detected bounding boxes given a maximum allowed
+height.
+4 LayoutParser Community Platform
+Another focus of LayoutParser is promoting the reusability of layout detection
+models and full digitization pipelines. Similar to many existing deep learning
+libraries, LayoutParser comes with a community model hub for distributing
+layout models. End-users can upload their self-trained models to the model hub,
+and these models can be loaded into a similar interface as the currently available
+LayoutParser pre-trained models. For example, the model trained on the News
+Navigator dataset [17] has been incorporated in the model hub.
+Beyond DL models, LayoutParser also promotes the sharing of entire doc-
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmprwok9btu.pdf', 'page': 9, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', '_id': '3e152afc-c2c6-439c-89db-e61dabe5b85f', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response:
+The 2-week pilot program is designed to provide a quick and secure way for organizations to test and experience the capabilities of an AI interface with semantic search and document chat functionalities. During this program, you are expected to provide approximately 50 sample documents along with specific use cases that you wish to address. In return, the program deploys a working AI interface tailored to your needs.
+
+Key features of the pilot program include:
+- **Integration with Existing Systems**: There is no need to replace your current Document Management System (DMS), as the AI solution works alongside your existing infrastructure.
+- **Data Security**: Your data remains fully under your control, ensuring 100% data safety.
+- **Accuracy and Reliability**: The AI does not fabricate content; instead, it provides answers grounded in your documents, with sources that are traceable.
+- **Ease of Use**: There is no requirement to manually tag each file, as the AI is capable of semantic understanding.
+- **Trial on Your Data**: The program offers a secure and quick-start pilot, allowing you to test the AI on your own data.
+
+Overall, the 2-week pilot program is an opportunity to explore how AI can enhance your document processing and management capabilities without disrupting your current systems.
+
+================================================================================
+Query: What is the approach from chaos to clarity
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Slide: 3]
+Content: Our Approach: From Chaos to Clarity
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 3, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'slide_titles': ['Our Approach: From Chaos to Clarity'], '_id': '99eb392d-657f-4e20-86f7-8db3e70b3af7', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sampleppt.pptx]
+Content: The background is slightly blurred, focusing attention on the man and the immediate piles of paperwork. This blurriness suggests a somewhat chaotic work environment, devoid of clarity. The colors used in the image are mostly muted and neutral, contributing to the heavy atmosphere of stress.
+
+The overall purpose of the image seems to be to illustrate the challenges and mental strain caused by high workloads or deadlines within a professional setting. It evokes empathy and understanding from viewers who may relate to these feelings of being overwhelmed at work. The visual elements work together to create a narrative about the modern work experience, emphasizing both the physical clutter of paperwork and the emotional burden it represents.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1P4avX97Ky8ZHVj2tz8kT10V_-1dWj3Fn/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide2_20250709_214507_3.png', '_id': 'ff6a8028-56dc-484e-8122-c321447b7913', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sampleword.docx]
+Content: Conceptual View
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'heading1', 'style': 'heading 1', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', '_id': '8dc27c21-4ec2-4acb-8a5d-80c636911afc', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sampleppt.pptx]
+Content: In the image, a man is depicted sitting at a desk, visibly displaying signs of stress or overwhelm. He has his hands pressed against his temples, a common gesture indicating frustration or mental strain. The man appears to be in his thirties, sporting a neatly groomed beard and wearing a formal dark vest over a light-colored shirt. His expression reflects a sense of burden, likely due to the workload or tasks he is facing.
+
+Surrounding the man is a cluttered scene filled with stacks of documents and files, which convey a sense of chaos and the pressures of office work. The papers are variously colored, suggesting that they may be organized by category or importance, but their disarray emphasizes the overwhelming nature of his situation. There are several folders, perhaps containing important information or unfinished projects, adding to the feeling of being inundated with responsibilities.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1P4avX97Ky8ZHVj2tz8kT10V_-1dWj3Fn/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide2_20250709_214507_3.png', '_id': '0f67208a-0ad5-4c38-8263-95c3285d7a87', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sampleppt.pptx]
+Content: Given the uniformity and lack of distractions, the image invites a focus on the content that might be added later, while also fostering a sense of tranquility and clarity. This background may be particularly effective in environments where a calm, professional, or creative ambiance is desired. Overall, the image effectively balances artistry with usability, ensuring it can complement a variety of applications.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1MXBEkaL2j7OiMI1DmY8E--DSZjMPJ1-D/view?usp=drive_link', 'image_index': 21, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpuaotir_e_slide9_20250709_214507_21.png', '_id': '170e9938-176d-45da-af25-b4fae091ab5c', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+The approach from chaos to clarity is described in the context of an image depicting a chaotic work environment. The image shows a man sitting at a desk, visibly stressed, surrounded by piles of paperwork, which suggests a chaotic atmosphere. The purpose of the image is to illustrate the challenges and mental strain caused by high workloads or deadlines, evoking empathy and understanding from viewers who may relate to these feelings. The visual elements create a narrative about the modern work experience, emphasizing both the physical clutter of paperwork and the emotional burden it represents. This approach aims to move from this chaotic state to one of clarity, likely through organization and prioritization of tasks.
+
+Source: [File: sampleppt.pptx | Slide: 3]
+
+================================================================================
+Query: Discuss the reason why document overload is slowing down your business
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Slide: 2 | Title: Why Document Overload is Slowing Down Your Business | Type: pptx/slide_content]
+Content: Why Document Overload is Slowing Down Your Business
+Document Chaos
+Enterprises struggle with thousands of unstructured documents across formats and versions.
+Hidden Information
+Storage doesn't equal searchability. Critical insights remain buried in document silos.
+Inadequate Tools
+Traditional DMS and CRM systems weren't built for deep document intelligence.
+Business Impact
+The result: missed context, delays, rework, and compliance risks.
+Business teams are buried in documents. The tools aren’t helping. The risks are growing.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Why Document Overload is Slowing Down Your Business', '_id': '0a3ec054-6244-4943-9354-3ac59aa2f7f5', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sampleppt.pptx | Title: Unknown | Type: pptx/image_analysis]
+Content: The image depicts a man in a work environment, seemingly overwhelmed by the volume of paperwork around him. He appears to be in a seated position, with a serious and frustrated expression on his face. His hands are pressed against his forehead, indicative of stress or confusion, as if he is grappling with the tasks at hand or the sheer amount of information that he needs to process. 
+
+Surrounding him are stacks of papers and reports that vary in size and color, indicating a chaotic work setting. There is a noticeable clutter, with documents seeming to spill over from various folders, some with visible blue and white sheets that reflect a typical office environment. This chaotic arrangement of papers suggests disorganization and possibly a heavy workload that the individual is struggling to manage.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1b5BIDWMzdbmX2wzB9B-BI1HlsATVFwQm/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpju0kwb50_slide2_20250710_190812_3.png', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'a6a365e0-93e1-471b-b83b-386a20235614', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sampleppt.pptx | Slide: 11 | Title: Unknown | Type: pptx/slide_title]
+Content: Documents are no longer just records. They’re decisions waiting to be unlocked
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_title', 'slide_number': 11, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'd87be301-cb52-4374-991e-38ca706f7ebb', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sampleppt.pptx | Title: Unknown | Type: pptx/image_analysis]
+Content: The overall purpose of the image seems to be to portray the feelings associated with stress and the burden of work. It reflects a common experience in modern professional life, capturing the struggle that many individuals feel when faced with excessive responsibilities or deadlines. This emotionally charged portrayal can resonate with viewers, evoking empathy and understanding for those overwhelmed by their workloads.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1b5BIDWMzdbmX2wzB9B-BI1HlsATVFwQm/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpju0kwb50_slide2_20250710_190812_3.png', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'f971f37a-1f0d-41fa-99e8-a478bf86c105', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sampleppt.pptx | Slide: 1 | Title: Unknown | Type: pptx/slide_content]
+Content: GenAI-Powered Document Intelligence Platform
+Turn scattered documents into strategic insights—instantly, securely, and at scale.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 1, 'content_level': 0, 'layout': 'Slide 1 master', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '4dd7fb54-93e5-4c3b-bed3-cd40c68e07a6', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+Document overload is slowing down businesses due to several key factors. Enterprises are struggling with thousands of unstructured documents across various formats and versions, leading to "Document Chaos." This chaos results in critical insights remaining buried in document silos because storage does not equate to searchability, creating "Hidden Information." Additionally, traditional Document Management Systems (DMS) and Customer Relationship Management (CRM) systems are inadequate as they weren't designed for deep document intelligence, leading to "Inadequate Tools." The business impact of these issues includes missed context, delays, rework, and compliance risks, as business teams find themselves buried in documents without effective tools to manage them, thereby increasing risks (source: sampleppt.pptx, Slide 2, Title: Why Document Overload is Slowing Down Your Business, Type: pptx/slide_content).
+
+================================================================================
+Query: What is ashnik's approach from chaos to clarity
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Title: Unknown | Type: pptx/image_analysis]
+Content: In the lower right corner, there is a blue triangular shape that contains a stylized logo, which appears to represent the company name "ASHNIK." The logo is designed to be simple yet memorable, adopting a modern aesthetic that aligns with the overall theme of innovation and technology. The combination of colors—different hues of blue alongside the green background—evokes a sense of professionalism and freshness.
+
+The elements are arranged to create a clear visual hierarchy, directing the viewer's eye from the softer background colors towards the more defined text and logo in the foreground. The use of color gradients adds a lively energy, suggesting creativity and forward-thinking, which may resonate with the intended audience, likely in a tech or business sector.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/10MildvCGDc4N5Qce-ST2_ixyEZQY_w42/view?usp=drive_link', 'image_index': 1, 'image_extension': '.jpg', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpju0kwb50_slide1_20250710_190812_1.jpg', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'f3788a21-87a2-4df1-a71b-de2283e625e1', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sampleppt.pptx | Slide: 3 | Title: Our Approach: From Chaos to Clarity | Type: pptx/slide_content]
+Content: Our Approach: From Chaos to Clarity
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 3, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Our Approach: From Chaos to Clarity', '_id': '8e2c62c3-7a1d-4b27-9828-e21981e775c3', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/heading2]
+Content: Ashinik’s Approach to K8s setup: Control planes managing nodes
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'heading2', 'style': 'heading 2', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '011bc110-bff1-48a8-995b-3702673cf169', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sampleppt.pptx | Title: Unknown | Type: pptx/image_analysis]
+Content: The image features a vibrant, gradient backdrop composed of various shades of green and blue. The overall visual aesthetic is characterized by soft, abstract geometric shapes that form a layered pattern, creating a sense of depth and dynamism. These shapes are irregular and triangular, blending seamlessly into one another, which contributes to a contemporary and clean visual style.
+
+At the bottom of the image, there is a white stripe that stretches horizontally across the width, serving as a platform for text. Prominently displayed within this white band is a website URL, "www.ashnik.com," rendered in a bold, dark blue font that contrasts sharply against the white background. This not only makes the URL easily readable but also draws attention to the branding element, implying a focus on digital presence or an online service.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/10MildvCGDc4N5Qce-ST2_ixyEZQY_w42/view?usp=drive_link', 'image_index': 1, 'image_extension': '.jpg', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpju0kwb50_slide1_20250710_190812_1.jpg', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'a7c833c2-87ba-4661-b1a4-a13a6abc84e2', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/paragraph]
+Content: Ashnik’s team can augment the capabilities that may be missing in the vanilla open source version of Kubernetes with other OSS software / services:
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'paragraph', 'style': 'normal', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '8cb54361-288b-4389-885f-32094476f5a1', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+Ashnik's approach from chaos to clarity is outlined in the slide titled "Our Approach: From Chaos to Clarity" from the file "sampleppt.pptx" on slide 3. Unfortunately, the specific details of the approach are not provided in the context, but the title suggests a methodology or strategy aimed at transforming disorganized or complex situations into clear and structured solutions. This aligns with the overall theme of innovation and technology presented in the document.
+
+================================================================================
+Query: explain the data prepration pipeline
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Slide: 5 | Title: Data Preparation Pipeline | Type: pptx/slide_content]
+Content: Data Preparation Pipeline
+Raw Data
+PDF, Word, CSV documents from multiple sources
+Pre-processing
+Text extraction, cleanup, tokenization and chunking
+Storage
+MinIO, S3 or Azure Blob with Elasticsearch/Opensearch
+Processed Data
+Clean, structured data ready for AI processing
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 5, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Data Preparation Pipeline', '_id': '7c2f2db8-650d-4ad5-8829-e003e405711f', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sample.pdf | Title: Unknown | Type: pdf/image_analysis]
+Content: On the left side, titled "The Japanese Document Digitization Pipeline," there are several horizontal boxes connected by arrows that indicate the sequence of processes involved in digitizing documents. The first box at the top is labeled "Annotate Layout Dataset," suggesting that this is the initial step where datasets related to document layouts are prepared for further processing. Below this, another box labeled "Layout Detection" signifies the process of identifying different layout components within the documents. Following this, the "Post-processing" box indicates that additional refinements and adjustments to the detected layouts are made. This is succeeded by the "Text Recognition" box, where the text within the processed layouts is extracted or recognized. Finally, the last box is labeled "Visualization & Export," implying that the processed and recognized data is then visually represented and exported for further use.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1CHvVol61Ht1yr9oLdz_sqDIR9h6hv-Ha/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmpoxh_7983_20250710_191134_3.png', 'document_type': 'pdf', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '5fbb5c05-a2c8-48ae-be04-f0bbe0fe6889', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sample.pdf | Page: 10 | Title: Unknown | Type: unknown/unknown]
+Content: light on many important social, economic, and historical questions. Yet due to
+scannoises,pagewearing,andtheprevalenceofcomplicatedlayoutstructures,ob-
+tainingastructuredrepresentationofhistoricaldocumentscansisoftenextremely
+complicated.
+In this example, LayoutParser was
+used to develop a comprehensive
+pipeline, shown in Figure 5, to gener-
+ate high-quality structured data from
+historical Japanese firm financial ta-
+bles with complicated layouts. The
+pipeline applies two layout models to
+identify different levels of document
+structures and two customized OCR
+engines for optimized character recog-
+nition accuracy.
+As shown in Figure 4 (a), the
+document contains columns of text
+written vertically 15, a common style
+in Japanese. Due to scanning noise
+and archaic printing technology, the
+columns can be skewed or have vari-
+able widths, and hence cannot be eas-
+ily identified via rule-based methods.
+Within each column, words are sepa-
+rated by white spaces of variable size, Fig.5:Illustrationofhow LayoutParser
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmpoxh_7983.pdf', 'page': 10, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'document_type': 'unknown', 'file_name': 'unknown', 'heading': 'Unknown', 'content_type': 'unknown', '_id': '83d4d3d5-d398-4036-82fa-75361aebf2d8', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sampleimage.png | Title: Unknown | Type: raw_image/image_analysis]
+Content: The image depicts a flowchart detailing a document processing system that utilizes an Amazon S3 bucket for file storage and processing steps. At the top, there is a representation of a user interface where users upload documents. This action initiates the process and feeds into a storage component labeled "S3 Bucket (raw)," which holds the uploaded files in their original format.
+
+Beneath this, there is a "Document Watcher" component that actively detects when a new file has been uploaded to the raw S3 bucket. This is an automatic mechanism that triggers subsequent actions, guiding the flow of data. The next steps are visualized sequentially in rectangular blocks that illustrate the document processing workflow. The first step is labeled "Download from S3," indicating that the system retrieves the uploaded file for further processing.
+Metadata: {'source': 'https://drive.google.com/file/d/1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ/view?usp=drive_link', 'file_type': 'raw_image', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1ek07Lfsd33yd-cvyWO947ZBl8DUhA878/view?usp=drive_link', 'image_index': 0, 'image_extension': 'png', 'image_format': 'png', 'image_mode': 'RGBA', 'image_width': 1982, 'image_height': 1272, 'aspect_ratio': 1.56, 'file_size': 176287, 'created_at': '2025-07-10T19:07:49.999035', 'modified_at': '2025-07-10T19:07:50.000032', 'drive_file_id': '1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ', 'drive_file_name': 'sampleimage.png', 'image_file_name': 'tmpin5ixwtt.png', 'document_type': 'raw_image', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'a3e23aa3-523c-478d-9d5e-23339f9c89cd', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sampleimage.png | Title: Unknown | Type: raw_image/image_analysis]
+Content: After text extraction, the flow continues to a step called "Chunking," which organizes the extracted content into smaller segments of approximately 200 words. This likely facilitates easier processing and retrieval of information. The next step involves "Add Metadata," where specific identifiers related to the document are appended, such as "docid" and "chunkid." This metadata will be crucial for future referencing or data analysis.
+
+Upon completion of these steps, the processed document is saved in a separate S3 bucket labeled "S3 Bucket (processed)." There is a directional line leading from this bucket to another component labeled "Trigger Embedding Pipeline." This suggests that after the document has been processed and the necessary metadata has been added, the system will initiate an embedding pipeline. This pipeline is likely responsible for converting the document's text into a numerical format suitable for analysis or machine learning applications.
+Metadata: {'source': 'https://drive.google.com/file/d/1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ/view?usp=drive_link', 'file_type': 'raw_image', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1ek07Lfsd33yd-cvyWO947ZBl8DUhA878/view?usp=drive_link', 'image_index': 0, 'image_extension': 'png', 'image_format': 'png', 'image_mode': 'RGBA', 'image_width': 1982, 'image_height': 1272, 'aspect_ratio': 1.56, 'file_size': 176287, 'created_at': '2025-07-10T19:07:49.999035', 'modified_at': '2025-07-10T19:07:50.000032', 'drive_file_id': '1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ', 'drive_file_name': 'sampleimage.png', 'image_file_name': 'tmpin5ixwtt.png', 'document_type': 'raw_image', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '37adf9fe-da65-499c-b4d1-90cc09ee7184', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+The data preparation pipeline, as described in the context from the slide titled "Data Preparation Pipeline" in the file "sampleppt.pptx," involves several key stages:
+
+1. **Raw Data**: The pipeline begins with raw data, which can be in the form of PDF, Word, or CSV documents sourced from multiple origins.
+
+2. **Pre-processing**: This stage involves several steps to prepare the data for further use. It includes text extraction, cleanup, tokenization, and chunking. These processes help in converting the raw data into a more manageable and structured form.
+
+3. **Storage**: Once pre-processed, the data is stored using systems like MinIO, S3, or Azure Blob, along with Elasticsearch or Opensearch for indexing and retrieval.
+
+4. **Processed Data**: The final output of the pipeline is clean, structured data that is ready for AI processing. This indicates that the data has been transformed into a format that can be effectively used for machine learning or other AI applications.
+
+(Source: sampleppt.pptx | Slide: 5 | Title: Data Preparation Pipeline | Type: pptx/slide_content)
+
+================================================================================
+Query: Explain genai integration architecture
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Slide: 6 | Title: GenAI Integration Architecture | Type: pptx/slide_content]
+Content: GenAI Integration Architecture
+Processed Data
+Clean, structured
+document data
+Vector Database
+Elasticsearch/Opensearch with dense vectors
+LLM Processing
+Advanced semantic understanding of queries
+User Interface
+Natural language chatbot for document interaction
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 6, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'GenAI Integration Architecture', '_id': 'b9723a0d-2b4d-448f-b8a4-a2aba1418f2a', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sampleppt.pptx | Slide: 1 | Title: Unknown | Type: pptx/slide_content]
+Content: GenAI-Powered Document Intelligence Platform
+Turn scattered documents into strategic insights—instantly, securely, and at scale.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 1, 'content_level': 0, 'layout': 'Slide 1 master', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '4dd7fb54-93e5-4c3b-bed3-cd40c68e07a6', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/image_analysis]
+Content: The layout indicates a clear functional hierarchy, guiding the viewer through a logical progression from user entry points to backend processing and analytics. Lines and arrows illustrate the flow of data and user engagements, reinforcing the connectivity and dependencies between the various components within this ecosystem.
+
+In conclusion, this image serves not just as an architectural overview but as a detailed instruction for developers and engineers who will implement or manage this multifaceted system. It conveys crucial information about user
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1_Z9SqfbsWPY4uqzokdjiI9iflwZcZxAc/view?usp=drive_link', 'image_index': 1, 'image_extension': '.png', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmp69wtzm4y_20250710_191251_1.png', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '53c2ecfc-b744-475f-a2cd-98415f9d59e8', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/image_analysis]
+Content: To the right, the application layer is depicted, signified by a yellow section that outlines various service deployments pertaining to user and identity management, such as "Auth Service," "Identity Service," and "RBAC Service Deployment." These services connect to their respective databases, displayed in a consistent format that emphasizes their role in managing user information and authentication data efficiently. The flow between services shows how each component feeds into the overall functionality of the application, culminating in a central authentication system that highlights the importance of security and data management.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1F1vvnCYEHyuhLsgDz-JZtP9rXUiIvj_4/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmp69wtzm4y_20250710_191251_0.png', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '2cbfdb45-0dbd-4596-a842-7582b27b6564', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/image_analysis]
+Content: The image presents a detailed architectural overview likely intended for a secure, multi-user cloud-based application infrastructure. It consists of various components categorized under specific functionalities and security layers, arranged in a structured flowchart format that showcases the interconnections among different services and databases.
+
+At the center of the diagram, the "Service Mesh" is highlighted, incorporating technologies like Istio, mTLS, and Envoy proxies, which suggest a focus on managing microservices' communication and security. This central node connects to various peripheral components that illustrate the flow of information and the architectural dependencies on those configured for security and monitoring.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1_Z9SqfbsWPY4uqzokdjiI9iflwZcZxAc/view?usp=drive_link', 'image_index': 1, 'image_extension': '.png', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmp69wtzm4y_20250710_191251_1.png', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'f3936897-6538-4961-b1ec-9612dcfe1a2d', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+The GenAI Integration Architecture, as described in the context, involves several key components that work together to process and interact with document data. According to the slide content from "sampleppt.pptx" on Slide 6, the architecture includes:
+
+1. **Processed Data**: This refers to clean, structured document data that is ready for further processing.
+
+2. **Vector Database**: Technologies like Elasticsearch or Opensearch are used with dense vectors to store and manage the processed data efficiently.
+
+3. **LLM Processing**: This component provides advanced semantic understanding of queries, likely leveraging large language models (LLMs) to interpret and process user inputs.
+
+4. **User Interface**: A natural language chatbot is employed for document interaction, allowing users to engage with the system in a conversational manner.
+
+These components collectively enable the GenAI-powered platform to turn scattered documents into strategic insights, as mentioned on Slide 1 of the same file. The architecture is designed to facilitate secure, scalable, and instant document processing and interaction.
+
+Source: [File: sampleppt.pptx | Slide: 6 | Title: GenAI Integration Architecture | Type: pptx/slide_content]
+
+================================================================================
+Query: explain enterprise-grade security
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Slide: 7 | Title: Enterprise-Grade Security | Type: pptx/slide_content]
+Content: Enterprise-Grade Security
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 7, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Enterprise-Grade Security', '_id': 'ca2a2e27-9759-42bc-8b00-8f13c877dbcf', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/image_analysis]
+Content: On the left, a depiction of the user demographic is presented, labeled simply as "User," encompassing different actors such as "Customer," "Partner," and "Internal Staff." The flow indicates that these users initially interact with protective layers like the "Web Application Firewall," "DDoS Protection," and the "Ingress Controller." These elements are consistent with a security-first approach, indicating that all incoming traffic goes through scrutiny before reaching the core application layers.
+
+Further along, you find the "API Gateway," which manages and routes requests to various services like authentication, monitoring, and logging. This setup suggests pivotal functionalities like the "Multi-Factor Auth Service" and "Identity Service," both crucial for user verification and managing sensitive information. The treatment of personal data is emphasized, seen in databases labeled as "Encrypted," ensuring that critical user data is safeguarded throughout the interactions.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1_Z9SqfbsWPY4uqzokdjiI9iflwZcZxAc/view?usp=drive_link', 'image_index': 1, 'image_extension': '.png', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmp69wtzm4y_20250710_191251_1.png', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '9f458fe8-62f7-45d7-a7b3-9683a5c1fd9a', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/table]
+Content: Auth Service	OAuth2.0, OpenID Connect compliant identity provider issuing access tokens; requires secure token storage, PKI infrastructure, and refresh token rotation logic.
+MFA Service	Multi-Factor Authentication using OTP, TOTP, WebAuthn, device binding; complexities around synchronizing OTPs, clock drift, device compatibility.
+Identity Service	Manages PII, KYC data, tokenized sensitive data fields; requires tight access control, encryption-at-rest, and compliance with RBI/KYC norms.
+RBAC Service	Role-Based & Attribute-Based Access Control enforcing granular permissions; complexity increases exponentially with nested roles & dynamic policies.
+Federation Service	Integrates external IdPs (Aadhaar eKYC, PAN, UIDAI, enterprise IdPs); complexity lies in API integrations, legal contracts, and data privacy regulations.
+Session Service	Manages active sessions, refresh token revocation, blacklisting; requires low-latency access for high-volume API consumers.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'table', 'columns': ['Component', 'Description (with technical details & complexities)'], 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '1cb2ed84-6a3d-46df-8d34-0394bd6123fa', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/table]
+Content: Component	Description (with technical details & complexities)
+User	External users (customers, partners) and internal staff accessing services via web/mobile, needing identity assurance.
+WAF (Web Application Firewall)	Filters common attack vectors (OWASP Top 10); requires proper rule tuning to avoid blocking valid requests while mitigating attacks.
+DDoS Protection	Absorbs volumetric traffic spikes; complex to test under real load, must integrate with ISP-level defenses for large NBFCs.
+Ingress Controller	Kubernetes native ingress (NGINX/Traefik/Istio) that routes traffic inside the cluster; needs TLS termination, path-based routing, and scalability tuning.
+API Gateway	Entry point for all APIs (Apigee/Kong/Istio Gateway); handles authentication, quotas, throttling, analytics, complex routing rules.
+Service Mesh	Manages east-west traffic (Istio/Linkerd); mTLS, retries, circuit breaking, distributed tracing, but increases operational complexity.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'table', 'columns': ['Component', 'Description (with technical details & complexities)'], 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '94d66370-fb1f-486f-a440-6db57a0c6d85', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sampleppt.pptx | Title: Unknown | Type: pptx/image_analysis]
+Content: The image depicts a person holding a device, likely a tablet or smartphone, against a soft-focus backdrop that features blurred, warm bokeh lights, creating a professional and somewhat sophisticated atmosphere. The individual is dressed in formal attire, which suggests a business or corporate context, hinting at themes of professionalism and technological advancement.
+
+In the foreground, multiple visual elements prominently feature, conveying a clear theme of data security and management. Central to the image are several icons that represent folders and documents. These icons are accompanied by graphical representations of padlocks, symbolizing secured files. The folder and document icons are rendered in a minimalist style, one being outlined with a solid border, while another is slightly more detailed, possibly representing different data types.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1MV8IGgKmi5h5YRNyjKS5zpRjDGuz4FCn/view?usp=drive_link', 'image_index': 2, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpju0kwb50_slide11_20250710_190812_2.png', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '69ec1ada-33a0-4156-bd6f-a0e22088611e', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+Enterprise-grade security refers to a comprehensive, multi-layered approach to protecting an organization's digital assets and sensitive information. According to the content from the file "sampleppt.pptx" on Slide 7 titled "Enterprise-Grade Security," this involves several key components and strategies:
+
+1. **User Demographics and Access Control**: The security framework begins with understanding the user demographics, which include customers, partners, and internal staff. These users interact with various protective layers to ensure secure access to applications and data.
+
+2. **Protective Layers**: Incoming traffic is scrutinized through layers such as the Web Application Firewall (WAF), DDoS Protection, and Ingress Controller. These components filter common attack vectors, absorb traffic spikes, and manage traffic routing within the network.
+
+3. **API Gateway and Services**: The API Gateway acts as the entry point for all APIs, handling authentication, quotas, throttling, and analytics. It routes requests to services like authentication, monitoring, and logging, ensuring that only verified users can access sensitive information.
+
+4. **Security Services**: Key services include the Auth Service, which is compliant with OAuth2.0 and OpenID Connect, and the Multi-Factor Authentication (MFA) Service, which enhances user verification. The Identity Service manages personal data with encryption and compliance with regulations.
+
+5. **Data Protection**: The system emphasizes the encryption of databases to safeguard critical user data, ensuring that personal information is protected throughout interactions.
+
+6. **Operational Complexity**: Implementing these security measures involves complexities such as synchronizing OTPs, managing nested roles in RBAC, and integrating external identity providers.
+
+This multi-faceted approach ensures that enterprise systems are resilient against threats and compliant with regulatory standards, providing robust protection for both the organization and its users.
+
+(Source: sampleword.docx, image_analysis and table sections)
+
+================================================================================
+Query: dicuss the enterprise-grade security
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Slide: 7 | Title: Enterprise-Grade Security | Type: pptx/slide_content]
+Content: Enterprise-Grade Security
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 7, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Enterprise-Grade Security', '_id': 'ca2a2e27-9759-42bc-8b00-8f13c877dbcf', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/table]
+Content: Auth Service	OAuth2.0, OpenID Connect compliant identity provider issuing access tokens; requires secure token storage, PKI infrastructure, and refresh token rotation logic.
+MFA Service	Multi-Factor Authentication using OTP, TOTP, WebAuthn, device binding; complexities around synchronizing OTPs, clock drift, device compatibility.
+Identity Service	Manages PII, KYC data, tokenized sensitive data fields; requires tight access control, encryption-at-rest, and compliance with RBI/KYC norms.
+RBAC Service	Role-Based & Attribute-Based Access Control enforcing granular permissions; complexity increases exponentially with nested roles & dynamic policies.
+Federation Service	Integrates external IdPs (Aadhaar eKYC, PAN, UIDAI, enterprise IdPs); complexity lies in API integrations, legal contracts, and data privacy regulations.
+Session Service	Manages active sessions, refresh token revocation, blacklisting; requires low-latency access for high-volume API consumers.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'table', 'columns': ['Component', 'Description (with technical details & complexities)'], 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '1cb2ed84-6a3d-46df-8d34-0394bd6123fa', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/table]
+Content: Component	Description (with technical details & complexities)
+User	External users (customers, partners) and internal staff accessing services via web/mobile, needing identity assurance.
+WAF (Web Application Firewall)	Filters common attack vectors (OWASP Top 10); requires proper rule tuning to avoid blocking valid requests while mitigating attacks.
+DDoS Protection	Absorbs volumetric traffic spikes; complex to test under real load, must integrate with ISP-level defenses for large NBFCs.
+Ingress Controller	Kubernetes native ingress (NGINX/Traefik/Istio) that routes traffic inside the cluster; needs TLS termination, path-based routing, and scalability tuning.
+API Gateway	Entry point for all APIs (Apigee/Kong/Istio Gateway); handles authentication, quotas, throttling, analytics, complex routing rules.
+Service Mesh	Manages east-west traffic (Istio/Linkerd); mTLS, retries, circuit breaking, distributed tracing, but increases operational complexity.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'table', 'columns': ['Component', 'Description (with technical details & complexities)'], 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '94d66370-fb1f-486f-a440-6db57a0c6d85', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/image_analysis]
+Content: On the left, a depiction of the user demographic is presented, labeled simply as "User," encompassing different actors such as "Customer," "Partner," and "Internal Staff." The flow indicates that these users initially interact with protective layers like the "Web Application Firewall," "DDoS Protection," and the "Ingress Controller." These elements are consistent with a security-first approach, indicating that all incoming traffic goes through scrutiny before reaching the core application layers.
+
+Further along, you find the "API Gateway," which manages and routes requests to various services like authentication, monitoring, and logging. This setup suggests pivotal functionalities like the "Multi-Factor Auth Service" and "Identity Service," both crucial for user verification and managing sensitive information. The treatment of personal data is emphasized, seen in databases labeled as "Encrypted," ensuring that critical user data is safeguarded throughout the interactions.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1_Z9SqfbsWPY4uqzokdjiI9iflwZcZxAc/view?usp=drive_link', 'image_index': 1, 'image_extension': '.png', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmp69wtzm4y_20250710_191251_1.png', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '9f458fe8-62f7-45d7-a7b3-9683a5c1fd9a', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/table]
+Content: Crypto Service	Manages encryption keys, integrates with HSMs; high complexity due to key lifecycle, rotation, audit trails, and legal compliance.
+Auth DB	Stores hashed credentials, token state, keys; requires extremely secure storage, encryption, and limited administrative access.
+MFA DB	Stores device bindings, OTP states; requires synchronized expiry management and auditability of factor usage.
+Identity DB	Stores PII & KYC; tokenization, field-level encryption, and secure access layers make implementation non-trivial.
+RBAC DB	Stores role assignments and permission mappings; complexity grows with fine-grained, hierarchical access models.
+Federation DB	Stores third-party identity mapping; requires careful data minimization, token exchange mappings, and federated logout support.
+Session DB	Short-lived session tokens & blacklists; highly read/write intensive, often requires in-memory caching layer (e.g., Redis).
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'table', 'columns': ['Component', 'Description (with technical details & complexities)'], 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'b882ff87-a232-4486-a504-c185a1d55113', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+Enterprise-grade security involves a comprehensive approach to protecting an organization's digital assets, focusing on several key components and services. According to the content from the provided files, the security architecture includes:
+
+1. **Auth Service**: This service is compliant with OAuth2.0 and OpenID Connect, issuing access tokens that require secure storage, a Public Key Infrastructure (PKI), and refresh token rotation logic. This ensures that authentication processes are robust and tokens are managed securely (source: sampleword.docx, table).
+
+2. **Multi-Factor Authentication (MFA) Service**: MFA enhances security by using One-Time Passwords (OTP), Time-based OTP (TOTP), WebAuthn, and device binding. It addresses complexities such as synchronizing OTPs, managing clock drift, and ensuring device compatibility (source: sampleword.docx, table).
+
+3. **Identity Service**: This service manages Personally Identifiable Information (PII) and Know Your Customer (KYC) data, employing tokenization and encryption-at-rest to protect sensitive data. It also ensures compliance with regulatory norms like RBI/KYC (source: sampleword.docx, table).
+
+4. **Role-Based Access Control (RBAC) Service**: RBAC enforces granular permissions through role-based and attribute-based access control. The complexity of this service increases with nested roles and dynamic policies (source: sampleword.docx, table).
+
+5. **Federation Service**: This service integrates external Identity Providers (IdPs) such as Aadhaar eKYC and enterprise IdPs, dealing with API integrations, legal contracts, and data privacy regulations (source: sampleword.docx, table).
+
+6. **Session Service**: It manages active sessions, refresh token revocation, and blacklisting, requiring low-latency access for high-volume API consumers (source: sampleword.docx, table).
+
+7. **Web Application Firewall (WAF)**: Protects against common attack vectors by filtering traffic, requiring proper rule tuning to balance security and accessibility (source: sampleword.docx, table).
+
+8. **DDoS Protection**: Absorbs traffic spikes and integrates with ISP-level defenses, crucial for large organizations (source: sampleword.docx, table).
+
+9. **Ingress Controller and API Gateway**: These components manage traffic routing and API requests, handling authentication, quotas, throttling, and analytics (source: sampleword.docx, table).
+
+10. **Service Mesh**: Manages internal traffic with features like mutual TLS (mTLS), retries,
+
+================================================================================
+Query: Dicuss the enterprise-grade security
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Slide: 7 | Title: Enterprise-Grade Security | Type: pptx/slide_content]
+Content: Enterprise-Grade Security
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 7, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Enterprise-Grade Security', '_id': 'ca2a2e27-9759-42bc-8b00-8f13c877dbcf', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/table]
+Content: Auth Service	OAuth2.0, OpenID Connect compliant identity provider issuing access tokens; requires secure token storage, PKI infrastructure, and refresh token rotation logic.
+MFA Service	Multi-Factor Authentication using OTP, TOTP, WebAuthn, device binding; complexities around synchronizing OTPs, clock drift, device compatibility.
+Identity Service	Manages PII, KYC data, tokenized sensitive data fields; requires tight access control, encryption-at-rest, and compliance with RBI/KYC norms.
+RBAC Service	Role-Based & Attribute-Based Access Control enforcing granular permissions; complexity increases exponentially with nested roles & dynamic policies.
+Federation Service	Integrates external IdPs (Aadhaar eKYC, PAN, UIDAI, enterprise IdPs); complexity lies in API integrations, legal contracts, and data privacy regulations.
+Session Service	Manages active sessions, refresh token revocation, blacklisting; requires low-latency access for high-volume API consumers.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'table', 'columns': ['Component', 'Description (with technical details & complexities)'], 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '1cb2ed84-6a3d-46df-8d34-0394bd6123fa', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sampleppt.pptx | Title: Unknown | Type: pptx/image_analysis]
+Content: The image depicts a person holding a device, likely a tablet or smartphone, against a soft-focus backdrop that features blurred, warm bokeh lights, creating a professional and somewhat sophisticated atmosphere. The individual is dressed in formal attire, which suggests a business or corporate context, hinting at themes of professionalism and technological advancement.
+
+In the foreground, multiple visual elements prominently feature, conveying a clear theme of data security and management. Central to the image are several icons that represent folders and documents. These icons are accompanied by graphical representations of padlocks, symbolizing secured files. The folder and document icons are rendered in a minimalist style, one being outlined with a solid border, while another is slightly more detailed, possibly representing different data types.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1MV8IGgKmi5h5YRNyjKS5zpRjDGuz4FCn/view?usp=drive_link', 'image_index': 2, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpju0kwb50_slide11_20250710_190812_2.png', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '69ec1ada-33a0-4156-bd6f-a0e22088611e', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/table]
+Content: Component	Description (with technical details & complexities)
+User	External users (customers, partners) and internal staff accessing services via web/mobile, needing identity assurance.
+WAF (Web Application Firewall)	Filters common attack vectors (OWASP Top 10); requires proper rule tuning to avoid blocking valid requests while mitigating attacks.
+DDoS Protection	Absorbs volumetric traffic spikes; complex to test under real load, must integrate with ISP-level defenses for large NBFCs.
+Ingress Controller	Kubernetes native ingress (NGINX/Traefik/Istio) that routes traffic inside the cluster; needs TLS termination, path-based routing, and scalability tuning.
+API Gateway	Entry point for all APIs (Apigee/Kong/Istio Gateway); handles authentication, quotas, throttling, analytics, complex routing rules.
+Service Mesh	Manages east-west traffic (Istio/Linkerd); mTLS, retries, circuit breaking, distributed tracing, but increases operational complexity.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'table', 'columns': ['Component', 'Description (with technical details & complexities)'], 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '94d66370-fb1f-486f-a440-6db57a0c6d85', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/paragraph]
+Content: Session & token handling must scale with extremely high transaction volumes.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'paragraph', 'style': 'normal', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '03b38a1f-dfa6-4b21-acb4-b533e030fe23', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+Enterprise-grade security involves implementing robust and comprehensive security measures to protect sensitive data and ensure secure access to systems. According to the context provided from the document files, several key components and services are integral to achieving enterprise-grade security:
+
+1. **Auth Service**: This service is compliant with OAuth2.0 and OpenID Connect standards, issuing access tokens. It requires secure token storage, a Public Key Infrastructure (PKI), and logic for refresh token rotation to maintain security (source: sampleword.docx, table).
+
+2. **MFA Service**: Multi-Factor Authentication (MFA) enhances security by requiring additional verification methods such as OTP, TOTP, WebAuthn, and device binding. Challenges include synchronizing OTPs, managing clock drift, and ensuring device compatibility (source: sampleword.docx, table).
+
+3. **Identity Service**: This service manages Personally Identifiable Information (PII) and Know Your Customer (KYC) data, using tokenization for sensitive data fields. It demands tight access control, encryption-at-rest, and compliance with regulatory norms like RBI/KYC (source: sampleword.docx, table).
+
+4. **RBAC Service**: Role-Based and Attribute-Based Access Control (RBAC) enforces granular permissions, with complexity increasing due to nested roles and dynamic policies (source: sampleword.docx, table).
+
+5. **Federation Service**: This service integrates external Identity Providers (IdPs) such as Aadhaar eKYC and enterprise IdPs. It involves complexities related to API integrations, legal contracts, and data privacy regulations (source: sampleword.docx, table).
+
+6. **Session Service**: Manages active sessions, refresh token revocation, and blacklisting, requiring low-latency access for high-volume API consumers (source: sampleword.docx, table).
+
+7. **Web Application Firewall (WAF)**: Protects against common attack vectors by filtering traffic, requiring careful rule tuning to balance security and accessibility (source: sampleword.docx, table).
+
+8. **DDoS Protection**: Absorbs traffic spikes and integrates with ISP-level defenses, crucial for large Non-Banking Financial Companies (NBFCs) (source: sampleword.docx, table).
+
+9. **Ingress Controller and API Gateway**: These components manage traffic routing and API access, handling authentication, quotas, and complex routing rules (source: sampleword.docx, table).
+
+10. **Service Mesh**: Manages internal traffic with features like mutual TLS, retries

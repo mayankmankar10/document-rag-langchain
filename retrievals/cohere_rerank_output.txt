@@ -1,0 +1,92 @@
+
+================================================================================
+Query: Why document overloading is slowing down your business answer this
+Top 4 reranked documents:
+
+Document 1:
+Content: Why Document Overload is Slowing Down Your Business
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '96c39c9c-7ba4-4c37-85cb-5b509bb7f1a9', '_collection_name': 'documents', 'relevance_score': 0.9992679}
+------------------------------------------------------------
+
+Document 2:
+Content: Business teams are buried in documents. The tools aren’t helping. The risks are growing.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '4d5ce26b-f3c9-4731-bf61-94575fea3e85', '_collection_name': 'documents', 'relevance_score': 0.011777843}
+------------------------------------------------------------
+
+Document 3:
+Content: Enterprises struggle with thousands of unstructured documents across formats and versions.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '5f7f6e3c-e7f3-4ae3-8e9c-446fec9620fc', '_collection_name': 'documents', 'relevance_score': 0.0043823365}
+------------------------------------------------------------
+
+Document 4:
+Content: Documents are no longer just records. They’re decisions waiting to be unlocked
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_title', 'slide_number': 11, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '15874fc9-4835-4599-b3c8-d7ed07e572bb', '_collection_name': 'documents', 'relevance_score': 0.00026323833}
+------------------------------------------------------------
+
+LLM Response:
+Document overload is slowing down your business because enterprises are overwhelmed with thousands of unstructured documents in various formats and versions. This abundance of documents makes it difficult to efficiently manage and retrieve important information. Instead of serving as simple records, these documents contain critical decisions and insights that need to be accessed and utilized. However, the sheer volume and disorganization hinder productivity, decision-making, and overall business efficiency. Additionally, the tools currently in use are not effectively addressing these challenges, leading to increased risks and further slowing down business operations.
+
+Evaluating relevance of each result using GPT-4:
+
+Result 1 Evaluation:
+Score: 1
+Reasoning: Although the document title matches the question exactly, there is no content provided in the document to answer the question. Therefore, it cannot be considered relevant as it does not provide any information or answer.
+------------------------------------------------------------
+Result 2 Evaluation:
+Score: 2
+Reasoning: The document content vaguely mentions that business teams are buried in documents, which could imply document overloading. However, it does not provide a direct explanation or answer to why document overloading is slowing down a business. Therefore, it is somewhat relevant but not very detailed or specific to the question.
+------------------------------------------------------------
+Result 3 Evaluation:
+Score: 2
+Reasoning: The document mentions the struggle of enterprises with a large number of unstructured documents, which could potentially lead to document overloading. However, it does not directly address why this would slow down a business, which is the specific information the question is asking for. Therefore, the document is somewhat relevant but not very relevant.
+------------------------------------------------------------
+Result 4 Evaluation:
+Score: 1
+Reasoning: The document content does not provide any information or insight into the concept of document overloading or how it could potentially slow down a business. Therefore, it is not relevant to the question asked.
+------------------------------------------------------------
+
+================================================================================
+Query: Why document overload is slowing down your business
+Top 4 reranked documents:
+
+Document 1:
+Content: Why Document Overload is Slowing Down Your Business
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': 'cea1e57b-1315-41cd-817d-0f8887f49c20', '_collection_name': 'documents', 'relevance_score': 0.999795}
+------------------------------------------------------------
+
+Document 2:
+Content: Business teams are buried in documents. The tools aren’t helping. The risks are growing.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': 'd3939c28-ed9d-453d-8fac-1850f8bfdb9f', '_collection_name': 'documents', 'relevance_score': 0.040999025}
+------------------------------------------------------------
+
+Document 3:
+Content: Enterprises struggle with thousands of unstructured documents across formats and versions.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': 'd3e6ec94-fbc7-43ae-bbae-834d8338b081', '_collection_name': 'documents', 'relevance_score': 0.020061802}
+------------------------------------------------------------
+
+Document 4:
+Content: Documents are no longer just records. They’re decisions waiting to be unlocked
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_title', 'slide_number': 11, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', '_id': '4c09031e-7d3f-4b56-8f78-ec164980a86e', '_collection_name': 'documents', 'relevance_score': 0.0021827165}
+------------------------------------------------------------
+
+LLM Response:
+Document overload is slowing down your business because enterprises are overwhelmed with thousands of unstructured documents across various formats and versions. This abundance of documents makes it difficult to efficiently access and manage information. The tools currently in use are not effectively helping to organize or streamline these documents, leading to inefficiencies. Additionally, documents are not just records; they contain critical decisions and insights that need to be unlocked for the business to move forward. The inability to quickly and easily access this information can hinder decision-making processes and slow down overall business operations.
+
+Evaluating relevance of each result using GPT-4:
+
+Result 1 Evaluation:
+Score: 5
+Reasoning: The document title is an exact match to the question, indicating that the content of the document will directly address the question. Therefore, it is highly relevant.
+------------------------------------------------------------
+Result 2 Evaluation:
+Score: 3
+Reasoning: The document content briefly mentions that business teams are buried in documents, which could imply that document overload is a problem. However, it does not directly address why this overload is slowing down the business, making it only somewhat relevant to the question.
+------------------------------------------------------------
+Result 3 Evaluation:
+Score: 3
+Reasoning: The document content mentions the struggle of enterprises with thousands of unstructured documents across different formats and versions, which could be a reason for slowing down a business. However, it does not directly address the question of why document overload is slowing down your business. The document could be more relevant if it provided more specific details or examples of how document overload can slow down a business.
+------------------------------------------------------------
+Result 4 Evaluation:
+Score: 1
+Reasoning: The document content does not provide any information or insight into why document overload could be slowing down a business. It only states a general idea about documents being decisions waiting to be unlocked, which does not directly address the question.
+------------------------------------------------------------
