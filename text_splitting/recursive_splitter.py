@@ -46,23 +46,24 @@ def split_documents(documents, chunk_size=1000, chunk_overlap=120):
             other_docs.append(doc)
     # PPTX: Chunk by slide, split further if needed
     for slide_number, slide_docs in pptx_slides.items():
-        slide_text = "\n".join(d.page_content.strip() for d in slide_docs if d.page_content and d.page_content.strip())
-        if not slide_text or len(slide_text.strip()) < 10:
-            continue
-        meta = dict(slide_docs[0].metadata)
-        meta["document_type"] = meta.get("file_type", "unknown")
-        meta["file_name"] = meta.get("file_name", "unknown")
-        meta["slide_number"] = slide_number
-        slide_titles = [d.page_content for d in slide_docs if "title" in d.metadata.get("layout", "").lower()]
-        meta["heading"] = slide_titles[0] if slide_titles else meta.get("slide_title", "Unknown")
-        meta["content_type"] = "slide_content"
-        # Split if too large
-        if len(slide_text) > chunk_size:
-            splitter = RecursiveCharacterTextSplitter(chunk_size=chunk_size, chunk_overlap=chunk_overlap)
-            for chunk in splitter.split_text(slide_text):
-                chunks.append(Document(page_content=chunk, metadata=meta))
-        else:
-            chunks.append(Document(page_content=slide_text, metadata=meta))
+        # Since each slide now has one comprehensive document, just use it directly
+        for slide_doc in slide_docs:
+            slide_text = slide_doc.page_content.strip()
+            if not slide_text or len(slide_text.strip()) < 10:
+                continue
+            meta = dict(slide_doc.metadata)
+            meta["document_type"] = meta.get("file_type", "pptx")
+            meta["file_name"] = meta.get("drive_file_name", "unknown")
+            meta["slide_number"] = slide_number
+            meta["heading"] = meta.get("slide_title", "Unknown")
+            meta["content_type"] = "slide_content"
+            # Split if too large
+            if len(slide_text) > chunk_size:
+                splitter = RecursiveCharacterTextSplitter(chunk_size=chunk_size, chunk_overlap=chunk_overlap)
+                for chunk in splitter.split_text(slide_text):
+                    chunks.append(Document(page_content=chunk, metadata=meta))
+            else:
+                chunks.append(Document(page_content=slide_text, metadata=meta))
     # DOCX: Chunk by section, split further if needed
     for section, docs_in_section in docx_sections.items():
         section_text = "\n".join(d.page_content.strip() for d in docs_in_section if d.page_content and d.page_content.strip())

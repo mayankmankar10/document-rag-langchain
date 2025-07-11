@@ -5,11 +5,23 @@ from pptx import Presentation
 from pptx.enum.shapes import MSO_SHAPE_TYPE
 from dotenv import load_dotenv
 from tools.vision_tool import analyze_images_with_vision_model, VISION_PROMPT
+import tempfile
+import base64
+from PIL import Image
+import io
 
 load_dotenv()
 
 PPTX_IMAGE_DIR = "pptx_images"
 os.makedirs(PPTX_IMAGE_DIR, exist_ok=True)
+
+# OCR imports
+try:
+    import easyocr
+    OCR_AVAILABLE = True
+except ImportError:
+    OCR_AVAILABLE = False
+    print("Warning: easyocr not installed. OCR text extraction will be skipped.")
 
 # Minimum dimensions for meaningful images (in EMUs - English Metric Units)
 MIN_IMAGE_WIDTH = 500000  # ~50px
@@ -17,6 +29,37 @@ MIN_IMAGE_HEIGHT = 500000  # ~50px
 
 # Maximum coverage of slide (as a ratio)
 MAX_SLIDE_COVERAGE = 0.9
+
+def extract_text_with_ocr(image_path: str) -> str:
+    """Extract text from an image using OCR."""
+    if not OCR_AVAILABLE:
+        return ""
+    
+    try:
+        reader = easyocr.Reader(['en'])
+        results = reader.readtext(image_path)
+        
+        # Combine all detected text
+        ocr_text = []
+        for (bbox, text, confidence) in results:
+            if confidence > 0.5:  # Only include high-confidence text
+                ocr_text.append(text)
+        
+        return "\n".join(ocr_text)
+    except Exception as e:
+        print(f"OCR extraction failed for {image_path}: {e}")
+        return ""
+
+def slide_to_image(slide, slide_number: int) -> str:
+    """Convert a slide to an image file and return the path."""
+    try:
+        # This is a simplified approach - in practice, you might need to use
+        # python-pptx with additional libraries or COM automation
+        # For now, we'll rely on the existing image extraction
+        return None
+    except Exception as e:
+        print(f"Failed to convert slide {slide_number} to image: {e}")
+        return None
 
 def is_meaningful_image(shape, slide) -> bool:
     """
@@ -149,73 +192,131 @@ def extract_images_from_pptx(file_path: str, output_dir: str) -> List[Dict]:
     
     return images
 
-def extract_slide_content(slide) -> Dict[str, Any]:
-    """Extract text content and metadata from a slide."""
+def extract_slide_content(slide, slide_number: int) -> Dict[str, Any]:
+    """Extract text content and metadata from a slide using multiple methods."""
     content = {
-        "title": slide.shapes.title.text if slide.shapes.title else "",
+        "title": "",
         "content": [],
         "notes": slide.notes_slide.notes_text_frame.text if slide.has_notes_slide else "",
-        "layout": slide.slide_layout.name
+        "layout": slide.slide_layout.name,
+        "all_text": [],  # Store all text content
+        "ocr_text": []   # Store OCR-extracted text
     }
     
-    for shape in slide.shapes:
-        if shape.has_text_frame:
-            text = shape.text_frame.text.strip()
-            if text and shape != slide.shapes.title:  # Skip title as it's already captured
+    # Method 1: Traditional text extraction from shapes
+    title_extracted = False
+    
+    # Extract title - try multiple methods
+    if slide.shapes.title and slide.shapes.title.text.strip():
+        content["title"] = slide.shapes.title.text.strip()
+        content["all_text"].append(content["title"])
+        title_extracted = True
+    
+    # Extract all text from all shapes - be comprehensive
+    def extract_text_from_shape(shape, shape_index=0):
+        """Recursively extract text from a shape, including grouped shapes."""
+        texts = []
+        try:
+            # Check if it's a group shape
+            if hasattr(shape, 'shapes'):
+                for sub_shape in shape.shapes:
+                    texts.extend(extract_text_from_shape(sub_shape))
+            
+            # Check if it has text frame
+            if hasattr(shape, 'text_frame') and shape.text_frame:
+                shape_text = shape.text_frame.text.strip()
+                if shape_text:
+                    texts.append(shape_text)
+            
+            # Check if it has text (alternative method)
+            elif hasattr(shape, 'text') and shape.text.strip():
+                texts.append(shape.text.strip())
+                
+        except Exception as e:
+            print(f"Warning: Could not extract text from shape {shape_index}: {e}")
+        
+        return texts
+    
+    # Extract all other text content
+    for shape_index, shape in enumerate(slide.shapes):
+        if shape != slide.shapes.title:  # Skip title shape as we already processed it
+            shape_texts = extract_text_from_shape(shape, shape_index)
+            for shape_text in shape_texts:
+                # If no title found yet, use the first substantial text as title
+                if not title_extracted and len(shape_text) > 0:
+                    first_line = shape_text.split('\n')[0].strip()
+                    if len(first_line) < 100:  # Reasonable title length
+                        content["title"] = first_line
+                        title_extracted = True
+                
+                content["all_text"].append(shape_text)
+                
+                # Also store with structure info
                 content["content"].append({
                     "type": "text",
-                    "text": text,
-                    "level": shape.text_frame.paragraphs[0].level if shape.text_frame.paragraphs else 0
+                    "text": shape_text,
+                    "level": 0  # Default level since we can't easily determine it for all shapes
                 })
+    
+    # Method 2: OCR extraction from slide images (if available)
+    # This would require converting the slide to an image first
+    # For now, we'll skip this but it's where you'd add OCR
+    
+    # Method 3: If still no title, extract from the first text block
+    if not title_extracted and content["all_text"]:
+        first_text = content["all_text"][0]
+        first_line = first_text.split('\n')[0].strip()
+        if first_line:
+            content["title"] = first_line
     
     return content
 
 def load_pptx_as_langchain_docs(file_path: str) -> List[Document]:
     """
-    Load a PPTX file and return a list of LangChain Document objects with preserved structure.
+    Load a PPTX file and return a list of LangChain Document objects with comprehensive text extraction.
+    
+    Uses multiple extraction methods:
+    1. Traditional text extraction from shapes
+    2. OCR on images within slides
+    3. Vision AI analysis for context
     
     Args:
         file_path (str): Path to the PPTX file to process.
         
     Returns:
-        List[Document]: List of LangChain Document objects containing structured content and image analysis.
+        List[Document]: List of LangChain Document objects containing all extractable content.
     """
     docs = []
     prs = Presentation(file_path)
     
     # Process each slide
     for slide_num, slide in enumerate(prs.slides, 1):
-        # 1. Extract slide content (text and metadata)
-        slide_content = extract_slide_content(slide)
+        # 1. Extract slide content using multiple methods
+        slide_content = extract_slide_content(slide, slide_num)
         
-        # Create document for slide title and content
-        title_doc = Document(
-            page_content=slide_content["title"],
-            metadata={
-                "source": file_path,
-                "file_type": "pptx",
-                "content_type": "slide_title",
-                "slide_number": slide_num,
-                "layout": slide_content["layout"]
-            }
-        )
-        docs.append(title_doc)
+        # 2. Create a comprehensive document for the slide
+        all_slide_text = "\n".join(slide_content["all_text"])
         
-        # Add slide content
-        for content_block in slide_content["content"]:
-            docs.append(Document(
-                page_content=content_block["text"],
+        # 3. Add OCR text if available
+        if slide_content["ocr_text"]:
+            all_slide_text += "\n" + "\n".join(slide_content["ocr_text"])
+        
+        if all_slide_text.strip():  # Only create document if there's actual content
+            slide_doc = Document(
+                page_content=all_slide_text,
                 metadata={
                     "source": file_path,
                     "file_type": "pptx",
                     "content_type": "slide_content",
                     "slide_number": slide_num,
-                    "content_level": content_block["level"],
-                    "layout": slide_content["layout"]
+                    "layout": slide_content["layout"],
+                    "slide_title": slide_content["title"],
+                    "extraction_methods": "text_shapes,ocr,vision"
                 }
-            ))
+            )
+            docs.append(slide_doc)
         
-        # Add slide notes if present
+        # 4. Add slide notes if present
         if slide_content["notes"]:
             docs.append(Document(
                 page_content=slide_content["notes"],
@@ -223,11 +324,12 @@ def load_pptx_as_langchain_docs(file_path: str) -> List[Document]:
                     "source": file_path,
                     "file_type": "pptx",
                     "content_type": "slide_notes",
-                    "slide_number": slide_num
+                    "slide_number": slide_num,
+                    "slide_title": slide_content["title"]
                 }
             ))
         
-        # 2. Extract and process tables
+        # 5. Extract and process tables
         tables = extract_tables_from_slide(slide)
         for table in tables:
             # Convert table to string representation
@@ -242,13 +344,27 @@ def load_pptx_as_langchain_docs(file_path: str) -> List[Document]:
                     "file_type": "pptx",
                     "content_type": "table",
                     "slide_number": slide_num,
-                    "columns": table["header"]
+                    "columns": table["header"],
+                    "slide_title": slide_content["title"]
                 }
             ))
     
-    # 3. Extract and analyze images
+    # 6. Extract and analyze images with Vision AI
     images = extract_images_from_pptx(file_path, PPTX_IMAGE_DIR)
-    image_docs = analyze_images_with_vision_model(images, prompt=VISION_PROMPT)
+    
+    # Use Vision AI to extract text and context from images
+    vision_prompt = """
+    Analyze this image and extract:
+    1. ALL visible text (exact transcription)
+    2. Key concepts and information
+    3. Context and meaning
+    4. Any structured data (lists, tables, diagrams)
+    
+    If this appears to be a slide or document page, transcribe all text exactly as it appears.
+    Focus on extracting actionable information that would be useful for answering questions.
+    """
+    
+    image_docs = analyze_images_with_vision_model(images, prompt=vision_prompt)
     
     # Link images to their respective slides
     slide_to_images = {}

@@ -121,6 +121,9 @@ def main():
             section = f" | Page: {meta['page']}"
         elif meta.get('section_title'):
             section = f" | Section: {meta['section_title']}"
+        elif meta.get('sheet_name'):
+            section = f" | Sheet: {meta['sheet_name']}"
+        
         # Add heading/title if available
         heading = ''
         if meta.get('heading'):
@@ -131,20 +134,42 @@ def main():
             heading = f" | Title: {meta['page_heading']}"
         elif meta.get('section_heading'):
             heading = f" | Title: {meta['section_heading']}"
+        
         chunk_type = meta.get('content_type') or meta.get('chunk_type') or 'unknown_type'
         doc_type = meta.get('document_type') or meta.get('file_type') or 'unknown_doc_type'
-        return f"[File: {file_name}{section}{heading} | Type: {doc_type}/{chunk_type}]"
+        
+        # Add extraction methods if available
+        extraction_info = ''
+        if meta.get('extraction_methods'):
+            extraction_info = f" | Extracted via: {meta['extraction_methods']}"
+        
+        # Add related images info if available
+        images_info = ''
+        if meta.get('related_images'):
+            image_count = len(meta['related_images'])
+            images_info = f" | Related images: {image_count}"
+        
+        return f"[File: {file_name}{section}{heading} | Type: {doc_type}/{chunk_type}{extraction_info}{images_info}]"
 
     top_chunks = [f"{chunk_header(doc)}\n{doc.page_content}" for doc in top_docs]
     context = "\n\n".join(top_chunks)
+    
+    # Enhanced prompt that specifically mentions metadata usage
     prompt = f"""You are an expert assistant. Use the following context to answer the user's question.
-The context may include slide text, image/diagram descriptions, or OCR-extracted text. Use the most relevant information, whether it comes from text or images, and always cite the file name, section/slide/page, and type in your answer.
+
+IMPORTANT CONTEXT INFORMATION:
+- Each chunk includes metadata in brackets showing: [File: filename | Location | Title | Type | Extraction method]
+- The context may include slide text, image/diagram descriptions, OCR-extracted text, or table data
+- Pay attention to the extraction methods (text_shapes, ocr, vision_ai) as they indicate content source
+- Use the most relevant information, whether it comes from text, images, or structured data
+- Always cite the file name, section/slide/page, and type in your answer
+- If content was extracted via OCR or Vision AI, it may contain visual elements like charts or diagrams
 
 Context:
 {context}
 
 Question: {user_query}
-Answer (with source):"""
+Answer (with detailed source attribution):"""
 
     # --- Call OpenAI GPT-4o ---
     try:

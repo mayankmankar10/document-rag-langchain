@@ -8,10 +8,38 @@ from dotenv import load_dotenv
 from loaders.image_extractor import extract_images_from_docx
 from tools.vision_tool import analyze_images_with_vision_model, VISION_PROMPT
 
+# OCR imports
+try:
+    import easyocr
+    OCR_AVAILABLE = True
+except ImportError:
+    OCR_AVAILABLE = False
+    print("Warning: easyocr not installed. OCR text extraction will be skipped.")
+
 load_dotenv()
 
 DOCX_IMAGE_DIR = "docx_images"
 os.makedirs(DOCX_IMAGE_DIR, exist_ok=True)
+
+def extract_text_with_ocr(image_path: str) -> str:
+    """Extract text from a DOCX image using OCR."""
+    if not OCR_AVAILABLE:
+        return ""
+    
+    try:
+        reader = easyocr.Reader(['en'])
+        results = reader.readtext(image_path)
+        
+        # Combine all detected text
+        ocr_text = []
+        for (bbox, text, confidence) in results:
+            if confidence > 0.5:  # Only include high-confidence text
+                ocr_text.append(text)
+        
+        return "\n".join(ocr_text)
+    except Exception as e:
+        print(f"OCR extraction failed for {image_path}: {e}")
+        return ""
 
 def extract_tables(doc: DocxDocument) -> List[Dict[str, Any]]:
     """Extract tables from the document with their structure preserved."""
@@ -106,14 +134,19 @@ def parse_html_content(html: str) -> List[Dict[str, Any]]:
 
 def load_docx_as_langchain_docs(file_path: str) -> List[Document]:
     """
-    Load a DOCX file and return a list of LangChain Document objects with preserved structure.
-    Uses both python-docx for direct structure access and Mammoth for semantic HTML conversion.
+    Load a DOCX file and return a list of LangChain Document objects with comprehensive text extraction.
+    
+    Uses multiple extraction methods:
+    1. Traditional text extraction via python-docx
+    2. Semantic HTML extraction via Mammoth
+    3. OCR on extracted images
+    4. Vision AI analysis for context
     
     Args:
         file_path (str): Path to the DOCX file to process.
         
     Returns:
-        List[Document]: List of LangChain Document objects containing structured content and image analysis.
+        List[Document]: List of LangChain Document objects containing all extractable content.
     """
     docs = []
     
@@ -134,7 +167,8 @@ def load_docx_as_langchain_docs(file_path: str) -> List[Document]:
                 "source": file_path,
                 "file_type": "docx",
                 "content_type": content["type"],
-                "style": content.get("style", "default")
+                "style": content.get("style", "default"),
+                "extraction_methods": "python_docx,mammoth"
             }
         ))
     
@@ -151,13 +185,44 @@ def load_docx_as_langchain_docs(file_path: str) -> List[Document]:
                 "source": file_path,
                 "file_type": "docx",
                 "content_type": "table",
-                "columns": table["header"]
+                "columns": table["header"],
+                "extraction_methods": "python_docx"
             }
         ))
     
-    # 5. Extract and analyze images
+    # 5. Extract and analyze images with comprehensive approach
     images = extract_images_from_docx(file_path, DOCX_IMAGE_DIR)
-    image_docs = analyze_images_with_vision_model(images, prompt=VISION_PROMPT)
+    
+    # Enhanced Vision AI analysis with comprehensive prompt
+    vision_prompt = """
+    Analyze this DOCX image and extract:
+    1. ALL visible text (exact transcription)
+    2. Key concepts and information
+    3. Context and meaning
+    4. Any structured data (lists, tables, diagrams, charts)
+    5. Technical diagrams or flowcharts
+    6. Any text that might be in images or graphics
+    
+    If this appears to be a document page or embedded content, transcribe all text exactly as it appears.
+    Focus on extracting actionable information that would be useful for answering questions.
+    Include any text that might be embedded in images, charts, or diagrams.
+    """
+    
+    image_docs = analyze_images_with_vision_model(images, prompt=vision_prompt)
+    
+    # 6. Add OCR text extraction to image documents
+    for img_doc in image_docs:
+        img_path = img_doc.metadata.get("image_path")
+        if img_path and os.path.exists(img_path):
+            ocr_text = extract_text_with_ocr(img_path)
+            if ocr_text:
+                # Combine vision AI analysis with OCR text
+                combined_content = f"{img_doc.page_content}\n\n[OCR Extracted Text]\n{ocr_text}"
+                img_doc.page_content = combined_content
+                img_doc.metadata["extraction_methods"] = "vision_ai,ocr"
+            else:
+                img_doc.metadata["extraction_methods"] = "vision_ai"
+    
     docs.extend(image_docs)
     
     return docs

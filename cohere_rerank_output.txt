@@ -1336,3 +1336,829 @@ Enterprise-grade security involves implementing robust and comprehensive securit
 9. **Ingress Controller and API Gateway**: These components manage traffic routing and API access, handling authentication, quotas, and complex routing rules (source: sampleword.docx, table).
 
 10. **Service Mesh**: Manages internal traffic with features like mutual TLS, retries
+
+================================================================================
+Query: discuss the enterprise-grade security guaranteed by ashnik
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Slide: 7 | Title: Enterprise-Grade Security | Type: pptx/slide_content]
+Content: Enterprise-Grade Security
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 7, 'content_level': 0, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Enterprise-Grade Security', '_id': 'ca2a2e27-9759-42bc-8b00-8f13c877dbcf', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/table]
+Content: Networking	CNI plugin (Calico, Cilium, etc.)	Pod-to-pod networking	Managed by platform team (Ashnik can augment)
+Ingress / Service Mesh	Ingress Controller (NGINX, Traefik)	Routes external traffic	Managed by platform team (Ashnik can augment)
+	Service Mesh (Istio, Linkerd)	East-west service comm	Managed by platform team (Ashnik can augment)
+Storage	CSI Drivers	Attach/detach storage	Managed via storage integrations (Ashnik can support)
+Security	RBAC, PSP, NetworkPolicy	Native security controls	Managed by platform & security team (Ashnik can support)
+Observability	Metrics-server	Cluster metrics	Managed by SRE (Ashnik)
+	Prometheus, Grafana	Monitoring stack	Managed by SRE (Ashnik)
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'table', 'columns': ['Layer', 'Component', 'Description', 'Who Manages'], 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '97385bd0-4b2e-41c4-8bfd-760682c645e8', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sampleppt.pptx | Title: Unknown | Type: pptx/image_analysis]
+Content: In the lower right corner, there is a blue triangular shape that contains a stylized logo, which appears to represent the company name "ASHNIK." The logo is designed to be simple yet memorable, adopting a modern aesthetic that aligns with the overall theme of innovation and technology. The combination of colors—different hues of blue alongside the green background—evokes a sense of professionalism and freshness.
+
+The elements are arranged to create a clear visual hierarchy, directing the viewer's eye from the softer background colors towards the more defined text and logo in the foreground. The use of color gradients adds a lively energy, suggesting creativity and forward-thinking, which may resonate with the intended audience, likely in a tech or business sector.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/10MildvCGDc4N5Qce-ST2_ixyEZQY_w42/view?usp=drive_link', 'image_index': 1, 'image_extension': '.jpg', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpju0kwb50_slide1_20250710_190812_1.jpg', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'f3788a21-87a2-4df1-a71b-de2283e625e1', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/heading2]
+Content: Ashinik’s Approach to K8s setup: Control planes managing nodes
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'heading2', 'style': 'heading 2', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '011bc110-bff1-48a8-995b-3702673cf169', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/paragraph]
+Content: Ashnik’s team can augment the capabilities that may be missing in the vanilla open source version of Kubernetes with other OSS software / services:
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'paragraph', 'style': 'normal', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '8cb54361-288b-4389-885f-32094476f5a1', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+Ashnik provides enterprise-grade security through several native security controls and managed services. According to the information from the document titled "sampleword.docx," Ashnik manages security using Role-Based Access Control (RBAC), Pod Security Policies (PSP), and Network Policies. These are native security controls that are managed by both the platform and security teams, with Ashnik offering support to augment these capabilities. This approach ensures robust security measures are in place for Kubernetes environments, enhancing the overall security posture of the enterprise systems they manage (File: sampleword.docx | Type: docx/table).
+
+================================================================================
+Query: Discuss the approach from chaos to clarity
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Slide: 3 | Type: pptx/slide_content]
+Content: Our Approach: From Chaos to Clarity
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 3, 'layout': 'TITLE_ONLY', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': '', '_id': 'edf59430-1587-43eb-a825-6bc630461b45', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sampleppt.pptx | Title: Unknown | Type: pptx/image_analysis]
+Content: The layout has a clear flow, moving from the concept of "Dark Data Silos" at the far left to "Smart Knowledge Assets" at the far right. The dark data silos imply unutilized or underutilized data resources, while smart knowledge assets refer to the effective management and deployment of information. The graphic features subtle arrows or directional cues that could suggest a flow of information or processes from left to right, symbolizing the transformation from unstructured or lost data into valuable, actionable knowledge.
+
+The color scheme transitions from darker shades on the left to lighter blues on the right, visually indicating progress or enhancement. This gradient may also reflect a shift from confusion or obscurity (dark data silos) to clarity and efficiency (smart knowledge assets). The use of bold, legible text and clear icons reinforces the message that AI can bridge the gap between current data challenges and optimized knowledge management.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/17GWyuAnFUbvlzMqw-MHVpuz97K-9_Onj/view?usp=drive_link', 'image_index': 2, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpqeke1kn__slide10_20250711_133856_2.png', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'f49c5917-f601-45ee-b453-15989e3c9b70', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sample.pdf | Title: Unknown | Type: pdf/image_analysis]
+Content: Overall, the image conveys a structured approach to combining geometric data (coordinates, shapes) with textual information (text blocks) in a layout context. Its design communicates clarity and the relationship between graphical elements and their associated data, suggesting an instructional or informative purpose aimed at developing an understanding of how to manage layouts in a digital framework. The use of colors, shapes, and labels enhances the visualization, making it easier to grasp the concepts of coordinates, text attributes, and layout composition.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1Kl_9r6MF7XBEKl4q6-5Ld9FYbZkpy2Qu/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmpajvm9bho_20250711_134351_0.png', 'document_type': 'pdf', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'a2d5f8fe-6f76-4d49-8cae-5e930abb5333', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sample.pdf | Title: Unknown | Type: pdf/image_analysis]
+Content: The second section focuses on the recreated document, which demonstrates a structured text format that aims to optimize OCR accuracy. Here, the text appears organized into clearer, denser sections that are easier for OCR technologies to interpret correctly. This version adopts a more uniform height layout, referred to as the "Maximum Allowed Height," indicating an effort to regulate spacing for improved legibility.
+
+In terms of visual hierarchy, the structure of both sections is crucial. Section (a) shows a less organized approach with text interspersed throughout various boxes, while section (b) represents a more systematic approach that groups text neatly without excessive fragmentation. The flow of information in section (a) can be confusing, primarily due to the overlapping elements and varied reading order, while section (b) presents a clear linear format, promoting better reading and scanning.
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1rh2gONPEmh0pMhldliDyJUekBhPE-_v6/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmpajvm9bho_20250711_134351_2.png', 'document_type': 'pdf', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'ee0cbe97-12e5-47f1-8505-b40152056089', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/heading1]
+Content: Conceptual View
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'heading1', 'style': 'heading 1', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'e2c03ee7-ee67-4525-80d1-fced83d03cce', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+The approach from chaos to clarity is illustrated in the presentation slide from "sampleppt.pptx" (Slide 3). The slide describes a transformation process that moves from "Dark Data Silos" to "Smart Knowledge Assets." This approach involves transitioning from unutilized or underutilized data resources (dark data silos) to effectively managed and deployed information (smart knowledge assets). The visual elements, such as arrows and a color gradient from dark to light, symbolize the flow and progress from confusion or obscurity to clarity and efficiency. The use of bold text and clear icons further emphasizes the role of AI in bridging the gap between current data challenges and optimized knowledge management. This structured transformation highlights the importance of converting chaotic, unstructured data into valuable, actionable knowledge. (Source: sampleppt.pptx | Slide: 3 | Type: pptx/slide_content and pptx/image_analysis)
+
+================================================================================
+Query: discuss the approach from chaos to clarity
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Slide: 3 | Title: Our Approach: From Chaos to Clarity | Type: pptx/slide_content]
+Content: Our Approach: From Chaos to Clarity
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 3, 'layout': 'TITLE_ONLY', 'slide_title': 'Our Approach: From Chaos to Clarity', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'sampleppt.pptx', 'heading': 'Our Approach: From Chaos to Clarity', '_id': '250a0588-8bce-4fb1-b3a0-ddf0b67b4db3', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/heading1]
+Content: Conceptual View
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'heading1', 'style': 'heading 1', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '779e2407-6146-47e7-8006-8dd8fba0be05', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sampleppt.pptx | Title: Unknown | Type: pptx/image_analysis]
+Content: The simplicity of the image suggests a focus on fundamental concepts rather than intricate details, making it relatable for audiences who may not possess extensive technical background. It can serve to inform users about the essential components involved in data handling—namely, local database storage and cloud-based solutions.
+
+The lack of directional cues or additional elements means that there are no explicit flow or interaction sequences depicted, and the relationships between the database and the cloud are implicit rather than explicit. 
+
+Overall, the purpose of this image is likely to communicate the coexistence of traditional data storage methods alongside modern cloud solutions, perhaps to facilitate a discussion about the evolution of data management practices or to outline the options available for businesses seeking to enhance their data handling capabilities. The minimalist design reinforces clarity, allowing for quick understanding without overwhelming the viewer with complexity.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1NNz18tYzdFMvYAaFLJGWARuxbUk18xZS/view?usp=drive_link', 'image_index': 18, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpx5qhjwfz_slide5_20250711_142050_18.png', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'b4c9e272-7df4-45da-8da5-26c350749188', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sampleppt.pptx | Slide: 2 | Title: Why Document Overload is Slowing Down Your Business | Type: pptx/slide_content]
+Content: Why Document Overload is Slowing Down Your Business
+Document Chaos
+Enterprises struggle with thousands of unstructured documents across formats and versions.
+Hidden Information
+Storage doesn't equal searchability. Critical insights remain buried in document silos.
+Inadequate Tools
+Traditional DMS and CRM systems weren't built for deep document intelligence.
+Business Impact
+The result: missed context, delays, rework, and compliance risks.
+Business teams are buried in documents. The tools aren’t helping. The risks are growing.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'layout': 'TITLE_ONLY', 'slide_title': 'Why Document Overload is Slowing Down Your Business', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'sampleppt.pptx', 'heading': 'Why Document Overload is Slowing Down Your Business', '_id': 'c5ed918d-b82f-4779-9271-3233a94c00fd', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/heading2]
+Content: Ashinik’s Approach to K8s setup: Control planes managing nodes
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'heading2', 'style': 'heading 2', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '05d3ec96-39ff-43db-8c06-83dff2efd373', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+The approach from chaos to clarity is discussed in the context of a presentation slide titled "Our Approach: From Chaos to Clarity" from the file `sampleppt.pptx` on slide 3. This slide likely outlines a strategy or methodology aimed at transforming a disorganized or complex situation into one that is clear and manageable. While the specific details of the approach are not provided in the text, the title suggests a focus on simplifying processes, organizing information, or implementing systems that enhance understanding and efficiency. The overall goal is to move from a state of confusion or disorder to one of clarity and order.
+
+================================================================================
+Query: Discuss why document overload is slowing down the business
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Slide: 2 | Title: Why Document Overload is Slowing Down Your Business | Type: pptx/slide_content]
+Content: Why Document Overload is Slowing Down Your Business
+Document Chaos
+Enterprises struggle with thousands of unstructured documents across formats and versions.
+Hidden Information
+Storage doesn't equal searchability. Critical insights remain buried in document silos.
+Inadequate Tools
+Traditional DMS and CRM systems weren't built for deep document intelligence.
+Business Impact
+The result: missed context, delays, rework, and compliance risks.
+Business teams are buried in documents. The tools aren’t helping. The risks are growing.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'layout': 'TITLE_ONLY', 'slide_title': 'Why Document Overload is Slowing Down Your Business', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'sampleppt.pptx', 'heading': 'Why Document Overload is Slowing Down Your Business', '_id': 'c5ed918d-b82f-4779-9271-3233a94c00fd', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sampleppt.pptx | Title: Unknown | Type: pptx/image_analysis]
+Content: The image depicts a man who appears to be overwhelmed and stressed, surrounded by stacks of papers, suggesting a work-related environment. He has a neatly groomed beard and is dressed in a formal blue shirt with a dark vest, which indicates a professional setting. His facial expression conveys frustration or anxiety, with his hands pressed against his temples, hinting at a feeling of being burdened by responsibilities or tasks at hand.
+
+In the background, a clutter of papers and folders is visible, with some files stacked neatly while others are more haphazardly organized, evoking a sense of disarray. The papers vary in color, featuring light blue and beige tones, which may represent different documents or types of work he is dealing with. The overall disorganized state of the papers reinforces the man's sense of overwhelm.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1MOYilungc51A5FT5JllkQhTp00KlZ6C1/view?usp=drive_link', 'image_index': 3, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpx5qhjwfz_slide2_20250711_142050_3.png', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '21473efb-60f5-43b4-8d9b-bdfb00b7fa1d', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sampleppt.pptx | Slide: 11 | Title: Documents are no longer just records. They’re decisions waiting to be unlocked | Type: pptx/slide_content]
+Content: Documents are no longer just records. They’re decisions waiting to be unlocked
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 11, 'layout': 'TITLE_ONLY', 'slide_title': 'Documents are no longer just records. \x0bThey’re decisions waiting to be unlocked', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'sampleppt.pptx', 'heading': 'Documents are no longer just records. \x0bThey’re decisions waiting to be unlocked', '_id': 'fedbeed1-d393-424a-8c09-121987f3008c', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sampleppt.pptx | Slide: 1 | Title: GenAI-Powered Document Intelligence Platform | Type: pptx/slide_content]
+Content: GenAI-Powered Document Intelligence Platform
+Turn scattered documents into strategic insights—instantly, securely, and at scale.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 1, 'layout': 'Slide 1 master', 'slide_title': 'GenAI-Powered Document Intelligence Platform', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'sampleppt.pptx', 'heading': 'GenAI-Powered Document Intelligence Platform', '_id': '55138046-b02f-4dcc-b0f2-ead0fbb5421e', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/heading2]
+Content: Technical Complexity Drivers
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'heading2', 'style': 'heading 2', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '684c50fc-c0a3-4bd0-a3a1-86f37292aad6', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+Document overload is slowing down businesses due to several key factors. First, enterprises are dealing with "Document Chaos," as they struggle with managing thousands of unstructured documents across various formats and versions. This chaos makes it difficult to find and utilize critical information effectively. Additionally, simply storing documents does not ensure they are searchable, leading to "Hidden Information" where essential insights remain buried in document silos. Traditional Document Management Systems (DMS) and Customer Relationship Management (CRM) systems are inadequate for providing deep document intelligence, which exacerbates the problem. The business impact of these issues includes missed context, delays, rework, and compliance risks, as business teams are overwhelmed by documents and the tools available are not sufficient to mitigate these risks (source: sampleppt.pptx, Slide 2, Title: Why Document Overload is Slowing Down Your Business).
+
+================================================================================
+Query: discuss the approach from choas to clarity
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Slide: 3 | Title: Our Approach: From Chaos to Clarity | Type: pptx/slide_content | Extracted via: text_shapes,ocr,vision]
+Content: Our Approach: From Chaos to Clarity
+AI-Powered Insights
+Users "talk to documents" and get
+contextual answers instantly
+AI Enrichment
+Build embeddings and enable
+semantic understanding
+Document Centralization
+Apply metadata and normalize formats
+across all documents
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 3, 'layout': 'TITLE_ONLY', 'slide_title': 'Our Approach: From Chaos to Clarity', 'extraction_methods': 'text_shapes,ocr,vision', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'sampleppt.pptx', 'heading': 'Our Approach: From Chaos to Clarity', '_id': '4e554914-420f-4fc0-9cdf-45391d7ca14b', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sampleppt.pptx | Slide: 2 | Title: Why Document Overload is Slowing Down Your Business | Type: pptx/slide_content | Extracted via: text_shapes,ocr,vision]
+Content: Why Document Overload is Slowing Down Your Business
+Document Chaos
+Enterprises struggle with thousands of unstructured documents across formats and versions.
+Hidden Information
+Storage doesn't equal searchability. Critical insights remain buried in document silos.
+Inadequate Tools
+Traditional DMS and CRM systems weren't built for deep document intelligence.
+Business Impact
+The result: missed context, delays, rework, and compliance risks.
+Business teams are buried in documents. The tools aren’t helping. The risks are growing.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'layout': 'TITLE_ONLY', 'slide_title': 'Why Document Overload is Slowing Down Your Business', 'extraction_methods': 'text_shapes,ocr,vision', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'sampleppt.pptx', 'heading': 'Why Document Overload is Slowing Down Your Business', '_id': '609204a3-e454-4c0c-a72a-4598d4120fff', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/heading1 | Extracted via: python_docx,mammoth]
+Content: Conceptual View
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'heading1', 'style': 'heading 1', 'extraction_methods': 'python_docx,mammoth', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '3479a4a1-af41-4a53-908f-f00bc6d4f8e5', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/heading2 | Extracted via: python_docx,mammoth]
+Content: Ashinik’s Approach to K8s setup: Control planes managing nodes
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'heading2', 'style': 'heading 2', 'extraction_methods': 'python_docx,mammoth', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'cf73e1a1-cf97-4822-8118-5584d8224234', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sampleimage.png | Title: Unknown | Type: raw_image/image_analysis]
+Content: Following the file type check is a text extraction process, which is crucial for transforming the content of the document into a machine-readable format. If the document is an image or another format that requires Optical Character Recognition (OCR), the flow then leads to a yellow box labeled "OCR via Tesseract (if needed)," indicating that Tesseract is utilized to convert the images of text into actual text data. This step emphasizes the conditional nature of this operation, depending on the earlier file type check.
+
+Next, the processed text undergoes a "Chunking" process, where the text is divided into manageable pieces, roughly around 200 words each. This step likely aims to enhance readability and facilitate further processing. After chunking, the workflow follows to add metadata associated with each chunk, such as a document ID and chunk ID, which are essential for tracking and organizing the data effectively.
+Metadata: {'source': 'https://drive.google.com/file/d/1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ/view?usp=drive_link', 'file_type': 'raw_image', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1_K3NazzxDa2wRNq3MHz_SaKlgmSN6QkM/view?usp=drive_link', 'image_index': 0, 'image_extension': 'png', 'image_format': 'png', 'image_mode': 'RGBA', 'image_width': 1982, 'image_height': 1272, 'aspect_ratio': 1.56, 'file_size': 176287, 'created_at': '2025-07-11T15:31:52.679924', 'modified_at': '2025-07-11T15:31:52.681207', 'drive_file_id': '1bSdbXhh0HH4ubHptY_Uaz-5OHSD8BZsJ', 'drive_file_name': 'sampleimage.png', 'image_file_name': 'tmpc_5ipszf.png', 'document_type': 'raw_image', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '5b11767f-c8d5-44e7-a120-92ba739f752a', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+The approach from "Chaos to Clarity" is outlined in the presentation slide titled "Our Approach: From Chaos to Clarity" from the file `sampleppt.pptx`, specifically on slide 3. This approach involves several key strategies:
+
+1. **AI-Powered Insights**: This involves enabling users to "talk to documents" to receive contextual answers instantly. This suggests the use of AI to facilitate interactive and intuitive document querying.
+
+2. **AI Enrichment**: The approach includes building embeddings and enabling semantic understanding. This likely refers to using AI techniques to enhance the document data, making it more meaningful and accessible through advanced processing methods.
+
+3. **Document Centralization**: This strategy focuses on applying metadata and normalizing formats across all documents. The goal here is to create a unified and organized document repository, which simplifies access and management.
+
+These strategies collectively aim to transform the chaotic state of document management into a more structured and clear system, leveraging AI technologies to improve efficiency and accessibility. This information was extracted using a combination of text_shapes, OCR, and vision methods, indicating a comprehensive analysis of both text and visual elements on the slide.
+
+================================================================================
+Query: Discuss the reason why document overload is slowing down the business
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Slide: 2 | Title: Why Document Overload is Slowing Down Your Business | Type: pptx/slide_content | Extracted via: text_shapes,ocr,vision]
+Content: Why Document Overload is Slowing Down Your Business
+Document Chaos
+Enterprises struggle with thousands of unstructured documents across formats and versions.
+Hidden Information
+Storage doesn't equal searchability. Critical insights remain buried in document silos.
+Inadequate Tools
+Traditional DMS and CRM systems weren't built for deep document intelligence.
+Business Impact
+The result: missed context, delays, rework, and compliance risks.
+Business teams are buried in documents. The tools aren’t helping. The risks are growing.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 2, 'layout': 'TITLE_ONLY', 'slide_title': 'Why Document Overload is Slowing Down Your Business', 'extraction_methods': 'text_shapes,ocr,vision', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'sampleppt.pptx', 'heading': 'Why Document Overload is Slowing Down Your Business', '_id': '609204a3-e454-4c0c-a72a-4598d4120fff', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sampleppt.pptx | Slide: 11 | Title: Documents are no longer just records. They’re decisions waiting to be unlocked | Type: pptx/slide_content | Extracted via: text_shapes,ocr,vision]
+Content: Documents are no longer just records. They’re decisions waiting to be unlocked
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 11, 'layout': 'TITLE_ONLY', 'slide_title': 'Documents are no longer just records. \x0bThey’re decisions waiting to be unlocked', 'extraction_methods': 'text_shapes,ocr,vision', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'sampleppt.pptx', 'heading': 'Documents are no longer just records. \x0bThey’re decisions waiting to be unlocked', '_id': 'cd4c333f-e303-4e8a-82e7-84de7badbd32', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sampleppt.pptx | Slide: 10 | Title: Why This Matters Now | Type: pptx/slide_content | Extracted via: text_shapes,ocr,vision]
+Content: Why This Matters Now
+AI adoption is accelerating, but documents remain dark data
+Regulatory complexity and compliance needs are growing
+Talent is stretched—this augments them, not replaces them
+Early adopters are creating competitive advantage by making their knowledge assets searchable and smart
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 10, 'layout': 'TITLE_ONLY', 'slide_title': 'Why This Matters Now', 'extraction_methods': 'text_shapes,ocr,vision', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'sampleppt.pptx', 'heading': 'Why This Matters Now', '_id': '2038af34-ac01-4b40-8af6-6ea81410570f', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sample.pdf | Page: 1 | Title: Unknown | Type: pdf/text | Extracted via: pdfplumber,vision_ai,ocr]
+Content: the technical background to implement them from scratch. 2) Document images
+contain diverse and disparate patterns across domains, and customized training
+is often required to achieve a desirable detection accuracy. Currently there is no
+full-fledged infrastructure for easily curating the target document image datasets
+and fine-tuning or re-training the models. 3) DIA usually requires a sequence of
+modelsandotherprocessingtoobtainthefinaloutputs.Oftenresearchteamsuse
+DL models and then perform further document analyses in separate processes,
+and these pipelines are not documented in any central location (and often not
+documented at all). This makes it difficult for research teams to learn about how
+full pipelines are implemented and leads them to invest significant resources in
+reinventing the DIA wheel.
+LayoutParserprovidesaunifiedtoolkittosupportDL-baseddocumentimage
+analysisandprocessing.Toaddresstheaforementionedchallenges,LayoutParser
+is built with the following components:
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmpb4e65nm5.pdf', 'page': 1, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'file_type': 'pdf', 'extraction_methods': 'pdfplumber,vision_ai,ocr', 'content_type': 'text', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'document_type': 'pdf', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '0e168741-5281-431a-9e39-16cfa4697e8e', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sampleppt.pptx | Slide: 1 | Title: GenAI-Powered Document Intelligence Platform | Type: pptx/slide_content | Extracted via: text_shapes,ocr,vision]
+Content: GenAI-Powered Document Intelligence Platform
+Turn scattered documents into strategic insights—instantly, securely, and at scale.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 1, 'layout': 'Slide 1 master', 'slide_title': 'GenAI-Powered Document Intelligence Platform', 'extraction_methods': 'text_shapes,ocr,vision', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'sampleppt.pptx', 'heading': 'GenAI-Powered Document Intelligence Platform', '_id': 'fb8d7518-b0b6-4d85-be50-2c69297098e3', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+Document overload is slowing down businesses due to several key factors:
+
+1. **Document Chaos**: Enterprises are struggling with managing thousands of unstructured documents across various formats and versions. This chaos makes it difficult to organize and retrieve necessary information efficiently.
+
+2. **Hidden Information**: Simply storing documents does not make them easily searchable. Critical insights often remain buried within document silos, making it challenging for businesses to access and utilize important information when needed.
+
+3. **Inadequate Tools**: Traditional Document Management Systems (DMS) and Customer Relationship Management (CRM) systems are not designed for deep document intelligence. They lack the capability to effectively manage and analyze the vast amounts of unstructured data contained in documents.
+
+4. **Business Impact**: The consequences of document overload include missed context, delays in decision-making, rework due to inaccessible information, and increased compliance risks. These issues collectively hinder business efficiency and effectiveness.
+
+This information is sourced from the slide titled "Why Document Overload is Slowing Down Your Business" in the file `sampleppt.pptx`, Slide 2, extracted via text_shapes, ocr, and vision.
+
+================================================================================
+Query: Discuss what business users gain from the ppt
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Slide: 4 | Title: What Business Users Gain | Type: pptx/slide_content | Extracted via: text_shapes,ocr,vision]
+Content: What Business Users Gain
+Legal Teams
+Detect missing contract sections
+Identify compliance risks automatically
+Find all GDPR clauses instantly
+Operations
+Extract process gaps
+Identify compliance risks automatically
+Summarize 100-page reports in seconds
+HR & Procurement
+Trace outdated clauses
+Enhance audit efficiency
+Classify policies intelligently
+CxOs
+Spot compliance, cost or risk hotspots
+Accelerate decisions through instant insight, not guesswork
+Gain a bird’s-eye view across document landscape
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 4, 'layout': 'TITLE_ONLY', 'slide_title': 'What Business Users Gain', 'extraction_methods': 'text_shapes,ocr,vision', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'sampleppt.pptx', 'heading': 'What Business Users Gain', '_id': 'c46e23ed-49cc-4fe9-bf31-f3b1c97b5c92', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sampleppt.pptx | Title: Unknown | Type: pptx/image_analysis]
+Content: 1. ALL visible text:
+   Unlock Knowledge Assets with AI
+   Make Knowledge Searchable
+   Index documents for easy access
+   Augment Existing Talent
+   AI assists, doesn't replace, experts
+   Ensure Regulatory Compliance
+   AI aids in meeting regulations
+   Dark Data Silos
+   AI-Powered Knowledge Search
+   Smart Knowledge Assets
+
+2. Key concepts and information:
+   - Emphasizes the use of AI to unlock and manage knowledge assets.
+   - Highlights three main points: making knowledge searchable, augmenting existing talent, and ensuring regulatory compliance.
+   - Dark data silos represent unutilized data, while smart knowledge assets denote optimized data usage.
+
+3. Context and meaning:
+   - The image outlines a framework for leveraging AI to enhance knowledge management within organizations.
+   - It suggests that AI can facilitate document accessibility, support human expertise, and help comply with regulations.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/17Jn3k67N2HPbnRLBV5-A0w8k-0H-YgFW/view?usp=drive_link', 'image_index': 2, 'image_extension': '.png', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'image_file_name': 'tmpryfce5m5_slide10_20250711_153234_2.png', 'document_type': 'pptx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'f3ed093e-2b21-4920-8674-0b3d66f48049', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/heading1 | Extracted via: python_docx,mammoth]
+Content: Conceptual View
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'heading1', 'style': 'heading 1', 'extraction_methods': 'python_docx,mammoth', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '3479a4a1-af41-4a53-908f-f00bc6d4f8e5', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sampleppt.pptx | Slide: 3 | Title: Our Approach: From Chaos to Clarity | Type: pptx/slide_content | Extracted via: text_shapes,ocr,vision]
+Content: Our Approach: From Chaos to Clarity
+AI-Powered Insights
+Users "talk to documents" and get
+contextual answers instantly
+AI Enrichment
+Build embeddings and enable
+semantic understanding
+Document Centralization
+Apply metadata and normalize formats
+across all documents
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 3, 'layout': 'TITLE_ONLY', 'slide_title': 'Our Approach: From Chaos to Clarity', 'extraction_methods': 'text_shapes,ocr,vision', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'sampleppt.pptx', 'heading': 'Our Approach: From Chaos to Clarity', '_id': '4e554914-420f-4fc0-9cdf-45391d7ca14b', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sample.pdf | Page: 9 | Title: Unknown | Type: pdf/text | Extracted via: pdfplumber,vision_ai,ocr]
+Content: Beyond DL models, LayoutParser also promotes the sharing of entire doc-
+ument digitization pipelines. For example, sometimes the pipeline requires the
+combinationofmultipleDLmodelstoachievebetteraccuracy.Currently,pipelines
+are mainly described in academic papers and implementations are often not pub-
+licly available. To this end, the LayoutParser community platform also enables
+the sharing of layout pipelines to promote the discussion and reuse of techniques.
+For each shared pipeline, it has a dedicated project page, with links to the source
+code, documentation, and an outline of the approaches. A discussion panel is
+provided for exchanging ideas. Combined with the core LayoutParser library,
+users can easily build reusable components based on the shared pipelines and
+apply them to solve their unique problems.
+5 Use Cases
+Thecoreobjectiveof LayoutParseristomakeiteasiertocreatebothlarge-scale
+andlight-weightdocumentdigitizationpipelines.Large-scaledocumentprocessing
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmpb4e65nm5.pdf', 'page': 9, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'file_type': 'pdf', 'extraction_methods': 'pdfplumber,vision_ai,ocr', 'content_type': 'text', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'document_type': 'pdf', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'afd16e9b-8cff-4f24-8a4e-1c9f7e8369e3', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+Business users gain several advantages from the AI-powered solutions described in the presentation. These benefits are tailored to different departments within an organization:
+
+1. **Legal Teams**:
+   - **Detect Missing Contract Sections**: AI helps in identifying any missing parts of contracts, ensuring completeness and compliance.
+   - **Identify Compliance Risks Automatically**: AI can automatically spot potential compliance issues, reducing the risk of legal complications.
+   - **Find All GDPR Clauses Instantly**: AI enables quick identification of GDPR-related clauses, facilitating adherence to data protection regulations.
+
+2. **Operations**:
+   - **Extract Process Gaps**: AI assists in identifying inefficiencies or gaps in operational processes.
+   - **Identify Compliance Risks Automatically**: Similar to legal teams, operations can also benefit from automatic detection of compliance risks.
+   - **Summarize 100-Page Reports in Seconds**: AI can quickly condense lengthy reports, saving time and improving decision-making efficiency.
+
+3. **HR & Procurement**:
+   - **Trace Outdated Clauses**: AI helps in finding and updating outdated contractual clauses.
+   - **Enhance Audit Efficiency**: AI improves the efficiency of audits by streamlining the review process.
+   - **Classify Policies Intelligently**: AI aids in the intelligent classification of policies, ensuring they are organized and accessible.
+
+4. **CxOs (Chief Experience Officers)**:
+   - **Spot Compliance, Cost, or Risk Hotspots**: AI provides insights into areas of potential concern, allowing for proactive management.
+   - **Accelerate Decisions Through Instant Insight, Not Guesswork**: AI delivers immediate insights, facilitating faster and more informed decision-making.
+   - **Gain a Bird’s-Eye View Across Document Landscape**: AI offers a comprehensive overview of documents, enhancing strategic planning and oversight.
+
+These insights are derived from the slide titled "What Business Users Gain" in the presentation file [File: sampleppt.pptx | Slide: 4 | Title: What Business Users Gain | Type: pptx/slide_content | Extracted via: text_shapes,ocr,vision].
+
+================================================================================
+Query: discuss the enterprise-grade security
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Slide: 7 | Title: Enterprise-Grade Security | Type: pptx/slide_content | Extracted via: text_shapes,ocr,vision]
+Content: Enterprise-Grade Security
+Private Deployment
+Documents stay fully on-prem or in your private cloud.
+Access Control
+Role-based access with granular user-level permissions.
+Data Protection
+End-to-end encryption with comprehensive audit trail logging.
+Privacy Guaranteed
+No external data sharing unless explicitly configured by you.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 7, 'layout': 'TITLE_ONLY', 'slide_title': 'Enterprise-Grade Security', 'extraction_methods': 'text_shapes,ocr,vision', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'sampleppt.pptx', 'heading': 'Enterprise-Grade Security', '_id': 'c5636767-9aa8-4395-9a7f-59336161aed6', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/image_analysis | Extracted via: vision_ai,ocr]
+Content: 1. ALL visible text (exact transcription):
+- User (Customer / Partner / Internal Staff)
+- Web Application Firewall (CloudArmor / AWS WAF / Azure WAF)
+- DDoS Protection (Cloud Armor / AWS Shield)
+- Ingress Controller (NGINX / Traefik / Istio Gateway)
+- API Gateway (Apigee / Kong / Istio Ingress Gateway)
+- Service Mesh (Istio mTLS, Sidecars, Envoy Proxies)
+- Monitoring: Prometheus / Grafana / OpenTelemetry
+- Central Logging: EFK / Loki / Cloud Logging
+- Tracing: Jaeger / Zipkin / Tempo
+- Security Information & Event Management (Splunk / Elastic SIEM / Azure Sentinel)
+- Multi-Factor Auth Service (OTP / Device Binding / TOTP / Email)
+- Identity Service (KYC / CKYC / PAN / Aadhar Vault)
+- Authorization Service (RBAC, ABAC, Policies, PDP)
+- Federation Service (Aadhaar e-KYC, UIDAI, Third Party IdPs)
+- Session Service (Token Lifecycle Management)
+- Audit Service (Immutable Logs, Compliance, Regulator Access)
+- Notification Service (Email / SMS / Push / WhatsApp)
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1B8x_N1lF35dwD8qEAtLDL2tZisUpnSVQ/view?usp=drive_link', 'image_index': 1, 'image_extension': '.png', 'extraction_methods': 'vision_ai,ocr', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmpv5z4po14_20250711_153738_1.png', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'c4115962-cf3f-4059-9bd2-4b6ca6186b81', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/image_analysis | Extracted via: vision_ai,ocr]
+Content: 2. Key concepts and information:
+- The diagram outlines a comprehensive security infrastructure involving user access, application firewalls, DDoS protection, and various service layers (such as API gateways and service meshes).
+- There are multiple services dedicated to authentication, authorization, monitoring, auditing, and compliance management.
+
+3. Context and meaning:
+- This document likely pertains to a technical architecture for a secure application or service platform.
+- It emphasizes the need for robust security measures, monitoring, and compliance with regulations in a digital environment.
+
+4. Any structured data (lists, tables, diagrams, charts):
+- The content is organized in a flowchart-style layout showing the relationship among different security services and components.
+
+5. Technical diagrams or flowcharts:
+- The structure represents a flowchart indicating how various security measures and services are interconnected within a system but lacks specific diagrams or additional visual elements.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1B8x_N1lF35dwD8qEAtLDL2tZisUpnSVQ/view?usp=drive_link', 'image_index': 1, 'image_extension': '.png', 'extraction_methods': 'vision_ai,ocr', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmpv5z4po14_20250711_153738_1.png', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '51c7c465-bbcc-406d-b6f8-609c8b3fcd7e', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/table | Extracted via: python_docx]
+Content: Auth Service	OAuth2.0, OpenID Connect compliant identity provider issuing access tokens; requires secure token storage, PKI infrastructure, and refresh token rotation logic.
+MFA Service	Multi-Factor Authentication using OTP, TOTP, WebAuthn, device binding; complexities around synchronizing OTPs, clock drift, device compatibility.
+Identity Service	Manages PII, KYC data, tokenized sensitive data fields; requires tight access control, encryption-at-rest, and compliance with RBI/KYC norms.
+RBAC Service	Role-Based & Attribute-Based Access Control enforcing granular permissions; complexity increases exponentially with nested roles & dynamic policies.
+Federation Service	Integrates external IdPs (Aadhaar eKYC, PAN, UIDAI, enterprise IdPs); complexity lies in API integrations, legal contracts, and data privacy regulations.
+Session Service	Manages active sessions, refresh token revocation, blacklisting; requires low-latency access for high-volume API consumers.
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'table', 'columns': ['Component', 'Description (with technical details & complexities)'], 'extraction_methods': 'python_docx', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '205931c3-6f53-4a65-8a35-282662c68a63', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sampleword.docx | Title: Unknown | Type: docx/image_analysis | Extracted via: vision_ai,ocr]
+Content: [OCR Extracted Text]
+Auth Service (OAuth2
+auth-db (Encrypted RDS
+OpenlD Connect
+SSO)
+CloudSQL)
+Multi-Factor Auth Service
+(OTP
+Devce Binding
+DB: mfa-db (Encrypted}
+TOTP
+Email)
+Identity Service {KYC
+DB: identity-db
+Encrypted
+CKYC
+PAN
+Aadhaar Vault}
+Tokenized Sensitive Fields)
+Authorization Service (RBAC_
+DB: rbac-db (Encrypted}
+Policies, PDP}
+Federation Service (Aadhaar]
+DB: federation-db
+e-KYC,
+UIDAI; Third Party
+IdPs)
+Session Service
+Token
+session-db (Encrypted
+Lifecycle Management}
+Short
+Audit Service (Immutable
+Long-term Audit Storage
+Service Mesh (Istio mTLS_
+DB: audit-db (Immutable,
+og5, Compliance,
+Regulator
+Immutable Object Storage
+Sidecars, Envoy Proxies)
+Write-Once=
+Access_
+Glacier}
+Monitoring: Prometheus
+Grafana
+OpenTelemetry
+Natificatian Service (Email
+DB: notificatian-db
+SMS
+Push
+WhatsApp)
+Web Application Firewall
+{Customer
+Partner
+DDoS Protection (Cloud
+Ingress Cantroller (NGINX
+API Gateway (Apigee
+KongL
+Centra
+ing: EFK
+Loki
+CloudArmor
+AWVS WAF
+Internal Staff)
+Armor
+AWS Shield}
+Traefik
+Metadata: {'source': 'https://drive.google.com/file/d/1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F/view?usp=drive_link', 'file_type': 'docx', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1B8x_N1lF35dwD8qEAtLDL2tZisUpnSVQ/view?usp=drive_link', 'image_index': 1, 'image_extension': '.png', 'extraction_methods': 'vision_ai,ocr', 'drive_file_id': '1Tiw7ttWJU9v_p-V2KargNEjfmWNblK3F', 'drive_file_name': 'sampleword.docx', 'image_file_name': 'tmpv5z4po14_20250711_153738_1.png', 'document_type': 'docx', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '881009f1-0e2c-46cd-bdbf-cabe135907c7', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+Enterprise-grade security, as outlined in the provided context, encompasses several key components designed to ensure robust protection for digital environments. Here are the main elements:
+
+1. **Private Deployment**: Documents are maintained either fully on-premises or within a private cloud, ensuring that sensitive data remains within controlled environments. This approach minimizes exposure to external threats and enhances data sovereignty. [File: sampleppt.pptx | Slide: 7 | Title: Enterprise-Grade Security | Type: pptx/slide_content]
+
+2. **Access Control**: The system employs role-based access with granular user-level permissions. This means that users are granted access based on their roles, and permissions can be finely tuned to ensure that individuals only have access to the information necessary for their role. [File: sampleppt.pptx | Slide: 7 | Title: Enterprise-Grade Security | Type: pptx/slide_content]
+
+3. **Data Protection**: End-to-end encryption is implemented alongside comprehensive audit trail logging. This ensures that data is protected during transmission and storage, and that all access and modifications are logged for accountability and compliance purposes. [File: sampleppt.pptx | Slide: 7 | Title: Enterprise-Grade Security | Type: pptx/slide_content]
+
+4. **Privacy Guaranteed**: There is no external data sharing unless explicitly configured by the user, ensuring that privacy is maintained and data is not inadvertently exposed to third parties. [File: sampleppt.pptx | Slide: 7 | Title: Enterprise-Grade Security | Type: pptx/slide_content]
+
+5. **Comprehensive Security Infrastructure**: The document from the Word file outlines a detailed security infrastructure involving multiple layers and services. This includes application firewalls, DDoS protection, API gateways, service meshes, and various authentication and authorization services. These components work together to provide a multi-layered defense strategy. [File: sampleword.docx | Title: Unknown | Type: docx/image_analysis]
+
+6. **Authentication and Authorization Services**: The system supports OAuth2.0 and OpenID Connect for identity management, multi-factor authentication (MFA) for enhanced security, and role-based access control (RBAC) for enforcing permissions. These services ensure secure user authentication and authorization processes. [File: sampleword.docx | Title: Unknown | Type: docx/table | Extracted via: python_docx]
+
+7. **Monitoring and Compliance**: Monitoring tools like Prometheus and Grafana, along with logging and tracing services, are used to
+
+================================================================================
+Query: discuss the 2-week pilot program
+Top 5 reranked documents:
+
+Document 1:
+Source: [File: sampleppt.pptx | Slide: 8 | Title: 2-Week Pilot Program | Type: pptx/slide_content | Extracted via: text_shapes,ocr,vision]
+Content: 2-Week Pilot Program
+Outcome: A no-risk way to evaluate GenAI’s impact on your document workflows.
+You Provide
+~50 sample documents and specific use cases you want to solve.
+We Deploy
+Working AI interface with semantic search and document chat capabilities.
+You Receive
+Functional POC, detailed analysis report, and concrete ROI estimations.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 8, 'layout': 'TITLE_ONLY', 'slide_title': '2-Week Pilot Program', 'extraction_methods': 'text_shapes,ocr,vision', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'sampleppt.pptx', 'heading': '2-Week Pilot Program', '_id': 'efad1e8f-7a43-47e3-b8d7-4446077174ea', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 2:
+Source: [File: sampleppt.pptx | Slide: 9 | Title: You May Be Wondering... | Type: pptx/slide_content | Extracted via: text_shapes,ocr,vision]
+Content: You May Be Wondering...
+Question
+Answer
+Do we need to replace our DMS?
+No. This works alongside your existing systems.
+Is our data safe?
+100%. All data stays within your control.
+Will AI fabricate content?
+No. Answers are grounded in your documents with traceable sources.
+Do we need to tag each file?
+Not at all. AI handles semantic understanding.
+Can we try it on our data?
+Yes. We offer a secure, quick-start pilot.
+Metadata: {'source': 'https://drive.google.com/file/d/1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud/view?usp=drive_link', 'file_type': 'pptx', 'content_type': 'slide_content', 'slide_number': 9, 'layout': 'TITLE_ONLY', 'slide_title': 'You May Be Wondering...', 'extraction_methods': 'text_shapes,ocr,vision', 'drive_file_id': '1bN5ZhhWCTSKRtzGZpi43PlWqCFEik1Ud', 'drive_file_name': 'sampleppt.pptx', 'document_type': 'pptx', 'file_name': 'sampleppt.pptx', 'heading': 'You May Be Wondering...', '_id': '6332a99c-c641-476d-8f43-8d6a28c9338b', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 3:
+Source: [File: sample.pdf | Title: Unknown | Type: pdf/image_analysis | Extracted via: vision_ai,ocr]
+Content: [OCR Extracted Text]
+Anonymous ICDAR 2021 Submission
+Anonvmous
+ICDAR
+2021
+Submission
+Figure
+Model Customization
+Document Images
+Community Platform
+Efficient Data Annotation
+DIA Model Hub
+Customized Model Training
+Layout Detection Models
+DIA Pipeline Sharing
+OCR Module
+Layout Data Structure
+Storage & Visualization
+The Core LayoutParser Library
+The overall archltecture ot Layoutparser
+FOr an mput document lmage
+Fig:
+The
+overall
+architecture
+LavoutParser.
+For
+d
+input
+document
+image_
+a set of off-the-shelf tools for layout
+the
+LavoutParser
+library
+provides
+set
+nf
+nff-the-shelf
+tools
+for
+layout
+carefully designed layout
+detection,
+OCR
+isualization
+and
+storage
+backed
+bv
+carefully
+designed
+lavout
+data
+structure. LayoutParser also supports high level of customization
+via
+data
+structure
+LavoutParser
+also
+supports
+high
+level
+nf
+customization
+g
+efficient layout data annotation and model training functions that improves
+efficient
+layout
+data
+annotation
+and
+model
+training
+finctions
+that
+improves
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1ZCP2AmdPYkNbxoP17ZTvRl4MLTh0CtzB/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'extraction_methods': 'vision_ai,ocr', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmpb4e65nm5_20250711_153449_1.png', 'document_type': 'pdf', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '3b05ba51-2346-4997-990f-096e6f8875e9', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 4:
+Source: [File: sample.pdf | Title: Unknown | Type: pdf/image_analysis | Extracted via: vision_ai,ocr]
+Content: efficient
+layout
+data
+annotation
+and
+model
+training
+finctions
+that
+improves
+model accuracy on the target samples_
+The community platform enables thel
+model
+accuracv
+the
+target
+samples.
+The
+community
+platform
+enables
+the
+easy share of DIA models and even
+whole digitization pipelines to promote
+easv
+share
+nfl
+DTA
+models
+and
+evein
+whole
+digitization
+pipelines
+promote
+reusability and reproducibility:
+A collection of detailed documentations, tutorials
+reusability
+collection
+nfl detailed
+documentations_
+tutorials
+and exemplar projects makes LayoutParser easy to learn and use.
+and
+exemplar
+projects
+makes
+LavoutParser
+easv
+to
+learn
+and
+Text utParser
+is also highly customizable, integrated with functions for layout]
+LavoutParser
+is also
+highly
+customizable,
+integrated
+with
+functions
+for
+layout
+data annotation and model training: We provide detailed descriptions for each
+data
+annotation
+and
+model
+We
+provide
+detailed
+descriptions
+for] each
+comnonent
+as
+follows
+component
+follows
+3.1Titlelyout Detection Models
+3.1
+Layout
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_type': 'pdf', 'content_type': 'image_analysis', 'image_path': 'https://drive.google.com/file/d/1ZCP2AmdPYkNbxoP17ZTvRl4MLTh0CtzB/view?usp=drive_link', 'image_index': 0, 'image_extension': '.png', 'extraction_methods': 'vision_ai,ocr', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'image_file_name': 'tmpb4e65nm5_20250711_153449_1.png', 'document_type': 'pdf', 'file_name': 'unknown', 'heading': 'Unknown', '_id': '7b6e7a6f-6bdf-4dee-86d5-0a2c52b3762c', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+Document 5:
+Source: [File: sample.pdf | Page: 9 | Title: Unknown | Type: pdf/text | Extracted via: pdfplumber,vision_ai,ocr]
+Content: Beyond DL models, LayoutParser also promotes the sharing of entire doc-
+ument digitization pipelines. For example, sometimes the pipeline requires the
+combinationofmultipleDLmodelstoachievebetteraccuracy.Currently,pipelines
+are mainly described in academic papers and implementations are often not pub-
+licly available. To this end, the LayoutParser community platform also enables
+the sharing of layout pipelines to promote the discussion and reuse of techniques.
+For each shared pipeline, it has a dedicated project page, with links to the source
+code, documentation, and an outline of the approaches. A discussion panel is
+provided for exchanging ideas. Combined with the core LayoutParser library,
+users can easily build reusable components based on the shared pipelines and
+apply them to solve their unique problems.
+5 Use Cases
+Thecoreobjectiveof LayoutParseristomakeiteasiertocreatebothlarge-scale
+andlight-weightdocumentdigitizationpipelines.Large-scaledocumentprocessing
+Metadata: {'source': 'https://drive.google.com/file/d/1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC/view?usp=drive_link', 'file_path': 'C:\\Users\\91983\\AppData\\Local\\Temp\\tmpb4e65nm5.pdf', 'page': 9, 'total_pages': 16, 'Author': '', 'CreationDate': 'D:20210622012710Z', 'Creator': 'LaTeX with hyperref', 'Keywords': '', 'ModDate': 'D:20210622012710Z', 'PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2', 'Producer': 'pdfTeX-1.40.21', 'Subject': '', 'Title': '', 'Trapped': 'False', 'file_type': 'pdf', 'extraction_methods': 'pdfplumber,vision_ai,ocr', 'content_type': 'text', 'drive_file_id': '1bV2Q9pdnoBLyUctN-argRWHZXpFtQ8AC', 'drive_file_name': 'sample.pdf', 'document_type': 'pdf', 'file_name': 'unknown', 'heading': 'Unknown', '_id': 'afd16e9b-8cff-4f24-8a4e-1c9f7e8369e3', '_collection_name': 'documents'}
+------------------------------------------------------------
+
+LLM Response (with source):
+The 2-week pilot program is designed as a no-risk way to evaluate the impact of GenAI on document workflows. During this program, participants are expected to provide approximately 50 sample documents along with specific use cases they wish to address. In return, the program deploys a working AI interface equipped with semantic search and document chat capabilities. Participants will receive a functional proof of concept (POC), a detailed analysis report, and concrete return on investment (ROI) estimations. This program allows organizations to assess the benefits of AI integration without the need to replace their existing document management systems, ensuring data safety and providing traceable, document-grounded answers. Additionally, there is no requirement for manual tagging of files, as the AI handles semantic understanding. The program also offers a secure, quick-start pilot to test the AI on the participant's data. 
+
+This information is sourced from the slide titled "2-Week Pilot Program" in the file "sampleppt.pptx" on slide 8, extracted via text_shapes, ocr, and vision.
