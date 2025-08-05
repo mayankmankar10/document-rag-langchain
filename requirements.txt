@@ -43,3 +43,12 @@ fastembed==0.7.1
 cohere==5.15.0
 
 easyocr
+
+# Web API and Server
+fastapi==0.115.0
+uvicorn[standard]==0.32.1
+websockets==13.0
+pydantic>=2.7.4
+
+# Additional ML for reranking and search
+rank-bm25==0.2.2
