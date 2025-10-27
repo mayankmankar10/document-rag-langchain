@@ -1,6 +1,6 @@
 # Core Dependencies
 langchain==0.3.25
-langchain-core==0.3.65
+langchain-core>=0.3.66
 langchain-community==0.3.25  # For PDFPlumber loader
 requests==2.32.4   # For API calls
 
@@ -16,7 +16,7 @@ beautifulsoup4==4.13.4  # For HTML parsing
 pdfplumber==0.11.7  # For PDF text extraction
 
 # Machine Learning and Vision
-openai==1.12.0   # For Vision API
+openai>=1.86.0   # For Vision API - compatible with langchain-openai
 
 # Utilities
 #python-magic==0.4.27  # For file type detection
